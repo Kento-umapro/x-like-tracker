@@ -7091,7 +7091,24 @@
           "f": 1079
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "foryou": 75,
+      "following": 25,
+      "search": 0,
+      "followers": 1078,
+      "followingCount": 1053,
+      "likesReceived": 0,
+      "runs": [
+        {
+          "t": "08:08",
+          "fy": 75,
+          "fl": 25,
+          "f": 1078
+        }
+      ]
     }
   ],
-  "updated": "2026-11-28 22:09"
+  "updated": "2026-11-29 08:08"
 }
