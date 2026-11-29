@@ -340,7 +340,7 @@ footer{display:flex; justify-content:center; padding-top:6px}
     <span class="lab">更新のしかた</span>
     <ul>
       <li>「自動いいね」を回すたびに、その日の件数とフォロワー数が追記されます。同じ日に複数回まわした分は合算されます。</li>
-      <li>記録の実体は <code>data.json</code>、追記は <code>python3 log.py --foryou 100 --following 50 --followers 447</code></li>
+      <li>記録の実体は <code>data.json</code>、追記は <code>node log.js --dir kanematsu --search 30 --q クレーンゲーム --followers 2</code></li>
       <li>フォロワーの前日比は、2日目以降から表示されます。</li>
       <li><b>フォロー転換率</b> ＝ フォロワー増加数 ÷ おすすめでいいねした数。<b>いいね返し率</b> ＝ その日の投稿（朝7時・夕方17時ごろの2本）が受け取ったいいね ÷ その日に送ったいいね総数。今日の分の被いいねはまだ伸びるので「集計中」、確定は前日までです。</li>
       <li><b>ソース別の反応</b>は、各ラン直後に実測したフォロワー数の増分を、そのランのいいね件数比で「おすすめ／フォロー中／検索:◯◯」に割り当てた目安です。いいね→フォローは半日〜1日遅れて効くことがあるので、傾向を見る参考値として使ってください。</li>
@@ -353,7 +353,7 @@ footer{display:flex; justify-content:center; padding-top:6px}
 </div>
 
 <script>
-const DATA = {"account":"kane_matsu_jp","displayName":"かね松 クレーンゲーム景品の食品問屋","days":[{"date":"2026-11-29","foryou":4,"following":0,"search":90,"followers":2,"followingCount":3,"runs":[{"t":"17:20","fy":4,"fl":0,"f":2},{"t":"17:55","fy":0,"fl":0,"s":20,"q":"クレーンゲーム","f":2},{"t":"18:00","fy":0,"fl":0,"s":10,"q":"ゲームセンター","f":2},{"t":"18:05","fy":0,"fl":0,"s":10,"q":"ビジネス","f":2},{"t":"18:50","fy":0,"fl":0,"s":30,"q":"クレーンゲーム","f":2},{"t":"18:50","fy":0,"fl":0,"s":10,"q":"ゲームセンター","f":2},{"t":"18:50","fy":0,"fl":0,"s":10,"q":"ビジネス","f":2}]}],"updated":"2026-11-29 18:50"};
+const DATA = {"account":"kane_matsu_jp","displayName":"かね松 クレーンゲーム景品の食品問屋","days":[{"date":"2026-11-29","foryou":4,"following":0,"search":90,"followers":2,"followingCount":3,"runs":[{"t":"17:20","fy":4,"fl":0,"f":2},{"t":"17:55","fy":0,"fl":0,"s":20,"q":"クレーンゲーム","f":2},{"t":"18:00","fy":0,"fl":0,"s":10,"q":"ゲームセンター","f":2},{"t":"18:05","fy":0,"fl":0,"s":10,"q":"ビジネス","f":2},{"t":"19:45","fy":0,"fl":0,"s":50,"qs":{"クレーンゲーム":30,"ゲームセンター":10,"ビジネス":10},"f":2}]}],"updated":"2026-11-29 18:55"};
 
 const days = (DATA.days || []).slice().sort((a,b) => a.date < b.date ? -1 : 1);
 const DOW = ["日","月","火","水","木","金","土"];
@@ -495,13 +495,18 @@ $("totals").innerHTML = days.length ? [
   host.innerHTML = s + '</svg>';
 })();
 
+/* 1ランの検索内訳: qs があればワード別、無ければ従来の s/q */
+const qlist = r => r.qs ? Object.entries(r.qs) : (r.s ? [[r.q || "?", r.s]] : []);
+/* 起点フォロワー: 最初に記録したフォロワー数 */
+const firstF = (() => { for (const d of days) { for (const r of (d.runs||[])) if (typeof r.f === "number") return r.f; if (typeof d.followers === "number") return d.followers; } return 0; })();
+
 /* ── run log ── */
 $("runlog").innerHTML = days.slice().reverse().map(d => {
   const chips = (d.runs || []).map(r =>
     '<span class="runchip' + (r.w ? ' warn' : '') + '"><b>' + r.t + '</b>' +
     (r.fy ? '<i class="fy">' + r.fy + '</i>' : '') +
     (r.fl ? '<i class="fl">' + r.fl + '</i>' : '') +
-    (r.s ? '<i class="sq">' + r.s + (r.q ? ':' + r.q : '') + '</i>' : '') + '</span>'
+    qlist(r).map(([q, n]) => '<i class="sq">' + n + ':' + q + '</i>').join('') + '</span>'
   ).join('');
   return '<div class="runday"><span class="rd">' + mmdd(d.date) + '<small>' + dow(d.date) + '曜・' +
     ((d.runs||[]).length) + 'ラン</small></span>' + (chips || '<span class="lab">記録なし</span>') + '</div>';
@@ -540,7 +545,7 @@ $("rows").innerHTML = days.slice().reverse().map((d, i) => {
   };
   let prevF = days.length && typeof days[0].followers === "number" && days[0].runs && days[0].runs.length && typeof days[0].runs[0].f === "number"
     ? null : null;
-  prevF = 447;
+  prevF = firstF;
   allRuns.forEach(r => {
     const likes = (r.fy||0) + (r.fl||0) + (r.s||0);
     if (!likes) return;
@@ -549,7 +554,7 @@ $("rows").innerHTML = days.slice().reverse().map((d, i) => {
     const parts = [];
     if (r.fy) parts.push(["おすすめ", r.fy]);
     if (r.fl) parts.push(["フォロー中", r.fl]);
-    if (r.s) parts.push(["検索:" + (r.q||"?"), r.s]);
+    qlist(r).forEach(([q, n]) => parts.push(["検索:" + q, n]));
     parts.forEach(([key, n]) => {
       const share = (delta === null) ? null : delta * n / likes;
       add(key, n, share);
@@ -574,7 +579,7 @@ $("rows").innerHTML = days.slice().reverse().map((d, i) => {
     a.runs += 1; a.likes += likes; a.recv += recv;
     if (delta !== null){ a.delta += delta; a.hasF = true; }
   };
-  let prevF = 447;
+  let prevF = firstF;
   days.forEach(d => {
     const dayLikes = (d.foryou||0) + (d.following||0) + (d.search||0);
     const dayRecv  = (typeof d.likesReceived === "number") ? d.likesReceived : 0;
@@ -587,7 +592,7 @@ $("rows").innerHTML = days.slice().reverse().map((d, i) => {
       const share = r.s / likes;              // このランの中で検索が占める割合
       const dShare = (delta === null) ? null : delta * share;
       const rShare = dayLikes ? dayRecv * (r.s / dayLikes) : 0;
-      add(r.q || "?", r.s, dShare, rShare);
+      qlist(r).forEach(([q, n]) => add(q, n, (delta === null) ? null : delta * n / likes, dayLikes ? dayRecv * (n / dayLikes) : 0));
     });
   });
   const rows = Object.entries(agg).sort((a,b) => b[1].likes - a[1].likes).map(([q, v]) => {

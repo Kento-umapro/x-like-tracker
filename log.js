@@ -42,11 +42,23 @@ if (num("followers") != null) row.followers = num("followers");
 if (num("following-count") != null) row.followingCount = num("following-count");
 if (num("received") != null) row.likesReceived = num("received");
 if (!flag("no-run") && !flag("replace") && (fy || fl || s)) {
-  const run = { t: opt("time") || nowHM, fy, fl };
-  if (s) { run.s = s; run.q = opt("q") || "?"; }
+  // 同じ時刻のランがあれば1マスにまとめる（検索はワード別に qs へ）
+  const t = opt("time") || nowHM;
+  row.runs = row.runs || [];
+  let run = row.runs.find((r) => r.t === t);
+  if (!run) { run = { t, fy: 0, fl: 0 }; row.runs.push(run); }
+  run.fy = (run.fy || 0) + fy;
+  run.fl = (run.fl || 0) + fl;
+  if (s) {
+    if (run.q && !run.qs) { run.qs = { [run.q]: run.s }; delete run.q; }
+    run.s = (run.s || 0) + s;
+    const q = opt("q") || "?";
+    if (run.qs) run.qs[q] = (run.qs[q] || 0) + s;
+    else if (run.s === s) run.q = q;
+    else run.qs = { [q]: s };
+  }
   if (num("followers") != null) run.f = num("followers");
   if (flag("warn")) run.w = 1;
-  (row.runs = row.runs || []).push(run);
 }
 days.sort((a, b) => (a.date < b.date ? -1 : 1));
 d.updated = today + " " + nowHM;
