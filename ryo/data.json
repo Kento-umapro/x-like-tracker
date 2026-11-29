@@ -6531,10 +6531,10 @@
     },
     {
       "date": "2026-11-29",
-      "foryou": 371,
-      "following": 125,
+      "foryou": 446,
+      "following": 150,
       "search": 0,
-      "followers": 873,
+      "followers": 875,
       "followingCount": null,
       "runs": [
         {
@@ -6566,9 +6566,15 @@
           "fy": 75,
           "fl": 25,
           "f": 873
+        },
+        {
+          "t": "13:22",
+          "fy": 75,
+          "fl": 25,
+          "f": 875
         }
       ]
     }
   ],
-  "updated": "2026-11-29 12:32"
+  "updated": "2026-11-29 13:33"
 }
