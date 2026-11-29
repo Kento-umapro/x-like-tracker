@@ -5479,11 +5479,11 @@
     },
     {
       "date": "2026-11-29",
-      "foryou": 268,
+      "foryou": 297,
       "following": 0,
-      "search": 444,
-      "followers": 410,
-      "followingCount": 478,
+      "search": 480,
+      "followers": 411,
+      "followingCount": 479,
       "runs": [
         {
           "t": "07:54",
@@ -5556,9 +5556,17 @@
           "s": 37,
           "q": "図面・CAD",
           "f": 410
+        },
+        {
+          "t": "16:59",
+          "fy": 29,
+          "fl": 0,
+          "s": 36,
+          "q": "図面・CAD",
+          "f": 411
         }
       ]
     }
   ],
-  "updated": "2026-11-29 16:00"
+  "updated": "2026-11-29 16:59"
 }
