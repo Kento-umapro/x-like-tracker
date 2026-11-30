@@ -1,5 +1,28 @@
 {
   "account": "minakawa_prize",
   "displayName": "ミナカワ 食品・飲料のクレーンゲーム景品卸",
-  "days": []
+  "days": [
+    {
+      "date": "2026-11-30",
+      "foryou": 0,
+      "following": 1,
+      "search": 30,
+      "followers": 1,
+      "followingCount": 1,
+      "runs": [
+        {
+          "t": "15:15",
+          "fy": 0,
+          "fl": 1,
+          "s": 30,
+          "f": 1,
+          "qs": {
+            "クレーンゲーム": 15,
+            "景品": 15
+          }
+        }
+      ]
+    }
+  ],
+  "updated": "2026-11-30 15:30"
 }
