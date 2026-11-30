@@ -68,10 +68,10 @@
     },
     {
       "date": "2026-11-30",
-      "foryou": 80,
-      "following": 63,
+      "foryou": 160,
+      "following": 64,
       "search": 494,
-      "followers": 5,
+      "followers": 6,
       "followingCount": 34,
       "runs": [
         {
@@ -181,9 +181,15 @@
           "fy": 80,
           "fl": 8,
           "f": 5
+        },
+        {
+          "t": "19:45",
+          "fy": 80,
+          "fl": 1,
+          "f": 6
         }
       ]
     }
   ],
-  "updated": "2026-11-30 19:09"
+  "updated": "2026-11-30 20:07"
 }
