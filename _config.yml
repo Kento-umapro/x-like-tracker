@@ -9,6 +9,7 @@ exclude:
   - data.json
   - ryo/data.json
   - kanematsu/data.json
+  - minakawa/data.json
   - log.js
   - build.py
   - log.py
