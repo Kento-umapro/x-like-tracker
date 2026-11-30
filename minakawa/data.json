@@ -4,10 +4,10 @@
   "days": [
     {
       "date": "2026-11-30",
-      "foryou": 40,
+      "foryou": 80,
       "following": 2,
       "search": 110,
-      "followers": 1,
+      "followers": 2,
       "followingCount": 1,
       "runs": [
         {
@@ -59,9 +59,15 @@
           "fy": 40,
           "fl": 0,
           "f": 1
+        },
+        {
+          "t": "20:15",
+          "fy": 40,
+          "fl": 0,
+          "f": 2
         }
       ]
     }
   ],
-  "updated": "2026-11-30 19:25"
+  "updated": "2026-11-30 20:25"
 }
