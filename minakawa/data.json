@@ -79,7 +79,23 @@
           "f": 2
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "foryou": 40,
+      "following": 0,
+      "search": 0,
+      "followers": 3,
+      "followingCount": 1,
+      "runs": [
+        {
+          "t": "06:15",
+          "fy": 40,
+          "fl": 0,
+          "f": 3
+        }
+      ]
     }
   ],
-  "updated": "2026-11-30 22:25"
+  "updated": "2026-12-01 06:25"
 }
