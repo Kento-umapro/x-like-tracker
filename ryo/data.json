@@ -6819,7 +6819,23 @@
           "f": 872
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "foryou": 75,
+      "following": 25,
+      "search": 0,
+      "followers": 871,
+      "followingCount": null,
+      "runs": [
+        {
+          "t": "07:20",
+          "fy": 75,
+          "fl": 25,
+          "f": 871
+        }
+      ]
     }
   ],
-  "updated": "2026-12-01 23:30"
+  "updated": "2026-12-02 07:30"
 }
