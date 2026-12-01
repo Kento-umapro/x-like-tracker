@@ -7230,10 +7230,10 @@
     },
     {
       "date": "2026-12-01",
-      "foryou": 675,
-      "following": 225,
+      "foryou": 750,
+      "following": 250,
       "search": 0,
-      "followers": 1086,
+      "followers": 1085,
       "followingCount": 1073,
       "likesReceived": 0,
       "runs": [
@@ -7290,9 +7290,15 @@
           "fy": 75,
           "fl": 25,
           "f": 1086
+        },
+        {
+          "t": "23:08",
+          "fy": 75,
+          "fl": 25,
+          "f": 1085
         }
       ]
     }
   ],
-  "updated": "2026-12-01 21:07"
+  "updated": "2026-12-01 23:08"
 }
