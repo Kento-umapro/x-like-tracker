@@ -6727,10 +6727,10 @@
     },
     {
       "date": "2026-12-01",
-      "foryou": 164,
-      "following": 75,
+      "foryou": 238,
+      "following": 100,
       "search": 0,
-      "followers": 872,
+      "followers": 873,
       "followingCount": null,
       "runs": [
         {
@@ -6751,9 +6751,15 @@
           "fy": 75,
           "fl": 25,
           "f": 872
+        },
+        {
+          "t": "13:21",
+          "fy": 74,
+          "fl": 25,
+          "f": 873
         }
       ]
     }
   ],
-  "updated": "2026-12-01 12:30"
+  "updated": "2026-12-01 13:34"
 }
