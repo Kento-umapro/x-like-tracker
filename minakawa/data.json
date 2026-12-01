@@ -82,11 +82,11 @@
     },
     {
       "date": "2026-12-01",
-      "foryou": 360,
-      "following": 4,
+      "foryou": 400,
+      "following": 5,
       "search": 0,
       "followers": 8,
-      "followingCount": 3,
+      "followingCount": 7,
       "runs": [
         {
           "t": "06:15",
@@ -141,9 +141,15 @@
           "fy": 40,
           "fl": 0,
           "f": 8
+        },
+        {
+          "t": "15:15",
+          "fy": 40,
+          "fl": 1,
+          "f": 8
         }
       ]
     }
   ],
-  "updated": "2026-12-01 14:25"
+  "updated": "2026-12-01 15:25"
 }
