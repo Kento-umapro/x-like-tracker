@@ -194,8 +194,8 @@
     },
     {
       "date": "2026-12-02",
-      "foryou": 80,
-      "following": 1,
+      "foryou": 160,
+      "following": 2,
       "search": 0,
       "followers": 10,
       "followingCount": 10,
@@ -205,9 +205,15 @@
           "fy": 80,
           "fl": 1,
           "f": 10
+        },
+        {
+          "t": "07:15",
+          "fy": 80,
+          "fl": 1,
+          "f": 10
         }
       ]
     }
   ],
-  "updated": "2026-12-02 06:33"
+  "updated": "2026-12-02 07:41"
 }
