@@ -249,7 +249,15 @@
           "f": 11
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "foryou": 0,
+      "following": 0,
+      "search": 0,
+      "followers": 11,
+      "followingCount": 10
     }
   ],
-  "updated": "2026-12-02 22:25"
+  "updated": "2026-12-03 07:26"
 }
