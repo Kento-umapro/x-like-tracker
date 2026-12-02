@@ -1,0 +1,2108 @@
+{
+ "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
+ "perStep": 10,
+ "nextAt": 40,
+ "history": [],
+ "list": [
+  {
+   "n": 1,
+   "cat": "クレーンゲーム専門店",
+   "name": "結屋 新世界店【クレーンゲーム専門店】",
+   "handle": "musubiya_games",
+   "status": "pending"
+  },
+  {
+   "n": 2,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム倉庫 前橋店",
+   "handle": "cranegame_mebs",
+   "status": "pending"
+  },
+  {
+   "n": 3,
+   "cat": "クレーンゲーム専門店",
+   "name": "iクレーン龍ケ崎店 クレーンゲーム専門店",
+   "handle": "ryugasaki_0325",
+   "status": "pending"
+  },
+  {
+   "n": 4,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレマ統括店長＠クレーンマート公式",
+   "handle": "cranemart_info",
+   "status": "pending"
+  },
+  {
+   "n": 5,
+   "cat": "クレーンゲーム専門店",
+   "name": "結屋大和郡山店【クレーンゲーム専門店】",
+   "handle": "musubiya_nara",
+   "status": "pending"
+  },
+  {
+   "n": 6,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム倉庫岩槻店",
+   "handle": "CGS_iwatsuki",
+   "status": "pending"
+  },
+  {
+   "n": 7,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム専門店万代BiVi新さっぽろ店【公式】",
+   "handle": "mandai_BiVi_SS",
+   "status": "pending"
+  },
+  {
+   "n": 8,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム倉庫熊谷店",
+   "handle": "amusekumagaya",
+   "status": "pending"
+  },
+  {
+   "n": 9,
+   "cat": "クレーンゲーム専門店",
+   "name": "iクレーン相模原店【クレーンゲーム専門店】",
+   "handle": "icrane_sagami",
+   "status": "pending"
+  },
+  {
+   "n": 10,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム専門店iクレーン越谷店",
+   "handle": "ufo_koshigaya",
+   "status": "pending"
+  },
+  {
+   "n": 11,
+   "cat": "クレーンゲーム専門店",
+   "name": "iクレーン会津若松店 東北最大級クレーンゲーム専門店",
+   "handle": "ufo_aizu",
+   "status": "pending"
+  },
+  {
+   "n": 12,
+   "cat": "クレーンゲーム専門店",
+   "name": "ACE GAME FIELD 神戸ハーバランド店【クレーンゲーム専門店】",
+   "handle": "ACEGAMEFIELD2",
+   "status": "pending"
+  },
+  {
+   "n": 13,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム専門店・遊戯場",
+   "handle": "yuugijo",
+   "status": "pending"
+  },
+  {
+   "n": 14,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンパーク クレパ八街店",
+   "handle": "crapa211101",
+   "status": "pending"
+  },
+  {
+   "n": 15,
+   "cat": "クレーンゲーム専門店",
+   "name": "ACE GAME FIELD 三宮店【クレーンゲーム専門店】",
+   "handle": "ACEGAMEFIELD",
+   "status": "pending"
+  },
+  {
+   "n": 16,
+   "cat": "クレーンゲーム専門店",
+   "name": "ACE GAME FIELD 宝塚店【クレーンゲーム専門店】",
+   "handle": "ACEGAMEFIELD4",
+   "status": "pending"
+  },
+  {
+   "n": 17,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンパーク　クレパ新発田店",
+   "handle": "crapa221216",
+   "status": "pending"
+  },
+  {
+   "n": 18,
+   "cat": "クレーンゲーム専門店",
+   "name": "トレトレ倉庫宮崎店［クレーンゲーム専門店］",
+   "handle": "tore2_miyazaki",
+   "status": "pending"
+  },
+  {
+   "n": 19,
+   "cat": "クレーンゲーム専門店",
+   "name": "【公式】わくわくクレーンゲーム王国上大岡店",
+   "handle": "crane_oukoku",
+   "status": "pending"
+  },
+  {
+   "n": 20,
+   "cat": "クレーンゲーム専門店",
+   "name": "ACE GAME FIELD 神戸ハーバーセンター店【クレーンゲーム専門店】",
+   "handle": "ACEGAMEFIELD3",
+   "status": "pending"
+  },
+  {
+   "n": 21,
+   "cat": "クレーンゲーム専門店",
+   "name": "iクレーン三条店│クレーンゲーム専門店",
+   "handle": "sanjo_i_crane",
+   "status": "pending"
+  },
+  {
+   "n": 22,
+   "cat": "クレーンゲーム専門店",
+   "name": "大阪クレーンエース 光明池店",
+   "handle": "oca_kmi",
+   "status": "pending"
+  },
+  {
+   "n": 23,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンパーク　クレパ砺波店",
+   "handle": "CrapaTonami",
+   "status": "pending"
+  },
+  {
+   "n": 24,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム専門店ゲームパニック心斎橋",
+   "handle": "GP_SHINSAIBASHI",
+   "status": "pending"
+  },
+  {
+   "n": 25,
+   "cat": "クレーンゲーム専門店",
+   "name": "ハピピランド日向店（クレーンゲーム専門店）",
+   "handle": "hapipiland_1024",
+   "status": "pending"
+  },
+  {
+   "n": 26,
+   "cat": "クレーンゲーム専門店",
+   "name": "ゲッチュ堺店【クレーンゲーム専門店】",
+   "handle": "GECCHU_SAKAI",
+   "status": "pending"
+  },
+  {
+   "n": 27,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム専門店 GAME PANIC川越店",
+   "handle": "GP_kawagoe",
+   "status": "pending"
+  },
+  {
+   "n": 28,
+   "cat": "クレーンゲーム専門店",
+   "name": "わくわくクレーンゲーム王国 新横浜店 -鬼滅の刃・フィギュアいっぱい-",
+   "handle": "crane_oukoku_sy",
+   "status": "pending"
+  },
+  {
+   "n": 29,
+   "cat": "クレーンゲーム専門店",
+   "name": "千葉クレーンエース 成東店",
+   "handle": "cca_nrt",
+   "status": "pending"
+  },
+  {
+   "n": 30,
+   "cat": "クレーンゲーム専門店",
+   "name": "ハンターズ堺三国ケ丘店【クレーンゲーム専門店】",
+   "handle": "Asobikuru_miku",
+   "status": "pending"
+  },
+  {
+   "n": 31,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム専門店 Help",
+   "handle": "helpAkiba",
+   "status": "pending"
+  },
+  {
+   "n": 32,
+   "cat": "クレーンゲーム専門店",
+   "name": "キングマート＠クレーンゲーム専門店準備中",
+   "handle": "kingmart_12",
+   "status": "pending"
+  },
+  {
+   "n": 33,
+   "cat": "クレーンゲーム専門店",
+   "name": "クレーンゲーム専門店 トレッタ",
+   "handle": "iKaKYTXHP4raa6b",
+   "status": "pending"
+  },
+  {
+   "n": 34,
+   "cat": "クレーンゲーム専門店",
+   "name": "i クレーン新発田店 クレーンゲームの聖地",
+   "handle": "ufo_shibata",
+   "status": "pending"
+  },
+  {
+   "n": 35,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "おたちゅう新潟本店クレーンゲームステーション",
+   "handle": "ufo_niigata",
+   "status": "pending"
+  },
+  {
+   "n": 36,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "千葉鑑定団酒々井店内クレーンゲームコーナー",
+   "handle": "Chibakan_Prize",
+   "status": "pending"
+  },
+  {
+   "n": 37,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "おたちゅう長岡店クレーンゲーム",
+   "handle": "otachu_ngk_p",
+   "status": "pending"
+  },
+  {
+   "n": 38,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "千葉鑑定団松戸店クレーンゲーム",
+   "handle": "matsukancrane",
+   "status": "pending"
+  },
+  {
+   "n": 39,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ぐるぐる大帝国入間店クレーンゲーム",
+   "handle": "irumaplize",
+   "status": "pending"
+  },
+  {
+   "n": 40,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "おたちゅう上越店クレーンゲームコーナー 高田公園から徒歩約5分",
+   "handle": "JoetsuPrize",
+   "status": "pending"
+  },
+  {
+   "n": 41,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ぐるぐる大帝国館林店クレーンゲーム",
+   "handle": "GuruTateTorerun",
+   "status": "pending"
+  },
+  {
+   "n": 42,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "アソベース豊川店 クレーンゲーム",
+   "handle": "asobase_prize",
+   "status": "pending"
+  },
+  {
+   "n": 43,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "マンガ倉庫古賀店公式アミューズメント/クレーンゲーム/ガチャポン",
+   "handle": "mansou_k_amuse",
+   "status": "pending"
+  },
+  {
+   "n": 44,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "茨城鑑定団　神栖店【クレーンゲーム】",
+   "handle": "ibakan_amuse",
+   "status": "pending"
+  },
+  {
+   "n": 45,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "千葉鑑定団八千代店クレーンゲーム",
+   "handle": "yachikan_amuse",
+   "status": "pending"
+  },
+  {
+   "n": 46,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ぐるぐる大帝国結城店 クレーンゲーム",
+   "handle": "yuukicranegame",
+   "status": "pending"
+  },
+  {
+   "n": 47,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "千葉鑑定団東金店クレーンゲーム",
+   "handle": "toukanamuse",
+   "status": "pending"
+  },
+  {
+   "n": 48,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ぐるぐる大帝国三郷店クレーンゲーム",
+   "handle": "guru2_m_amuse",
+   "status": "pending"
+  },
+  {
+   "n": 49,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "千葉鑑定団船橋店　クレーンゲーム",
+   "handle": "funakan_UFO",
+   "status": "pending"
+  },
+  {
+   "n": 50,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "おたちゅう佐渡佐和田店　クレーンゲームコーナー",
+   "handle": "ufo_sado",
+   "status": "pending"
+  },
+  {
+   "n": 51,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ぐるぐる大帝国牛久店クレーンゲーム",
+   "handle": "guruUshikuplize",
+   "status": "pending"
+  },
+  {
+   "n": 52,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ぐるぐる大帝国大和店 クレーンゲームコーナー",
+   "handle": "gr2yamato_amuse",
+   "status": "pending"
+  },
+  {
+   "n": 53,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "【公式】ベターラック 新世界本店『クレーンゲーム』",
+   "handle": "sinsekai_game",
+   "status": "pending"
+  },
+  {
+   "n": 54,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "マンガ倉庫武雄店クレーンゲーム",
+   "handle": "toretore_takeo",
+   "status": "pending"
+  },
+  {
+   "n": 55,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "クレーンゲームフィールド（ファンキーポリス明石土山店）",
+   "handle": "6adCJUJZSn71293",
+   "status": "pending"
+  },
+  {
+   "n": 56,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "あそVIVA 阪急茨木店【ゲームセンター】",
+   "handle": "VIVAraki_",
+   "status": "pending"
+  },
+  {
+   "n": 57,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ル・モンド巣鴨＠ゲームセンター【公式】",
+   "handle": "lemonde_sugamo",
+   "status": "pending"
+  },
+  {
+   "n": 58,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームセンター ル・モンド駒形",
+   "handle": "LemondeKomagata",
+   "status": "pending"
+  },
+  {
+   "n": 59,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "テクモピア川越店@ゲームセンター",
+   "handle": "tec_kawagoe",
+   "status": "pending"
+  },
+  {
+   "n": 60,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームセンター遊日屋 壱号店・弐号店",
+   "handle": "asobiya1go",
+   "status": "pending"
+  },
+  {
+   "n": 61,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "G-stage浜町＠青いピラミッドのゲームセンター",
+   "handle": "gstagehamamachi",
+   "status": "pending"
+  },
+  {
+   "n": 62,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームセンター電撃都城",
+   "handle": "DenngekiM",
+   "status": "pending"
+  },
+  {
+   "n": 63,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームセンター田所",
+   "handle": "mama_yamamama",
+   "status": "pending"
+  },
+  {
+   "n": 64,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "静岡ゲームセンターアップル公式",
+   "handle": "am_gameapple",
+   "status": "pending"
+  },
+  {
+   "n": 65,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "【公式】ゆめパーク ゆめタウン姫路【ゲームセンター】",
+   "handle": "ypark_himeji",
+   "status": "pending"
+  },
+  {
+   "n": 66,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームセンター電撃鹿屋",
+   "handle": "DengekiK",
+   "status": "pending"
+  },
+  {
+   "n": 67,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームセンターu！帯屋町店",
+   "handle": "u_obiyamati",
+   "status": "pending"
+  },
+  {
+   "n": 68,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ドンキ の ゲーセン【公式】",
+   "handle": "donkicranegame",
+   "status": "pending"
+  },
+  {
+   "n": 69,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "萬屋八戸城下店 UFOキャッチャー",
+   "handle": "amuse_yorozuya",
+   "status": "pending"
+  },
+  {
+   "n": 70,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "お宝中古市場山形天童店UFOキャッチャー",
+   "handle": "otakaratendoufo",
+   "status": "pending"
+  },
+  {
+   "n": 71,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ドン・キホーテ大村インター店内 UFOキャッチャーコーナー",
+   "handle": "UFO03641028",
+   "status": "pending"
+  },
+  {
+   "n": 72,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ぐるぐる大帝国八王子店クレーンゲーム",
+   "handle": "hachioujicrane",
+   "status": "pending"
+  },
+  {
+   "n": 73,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "おたちゅう鶴岡店クレーンゲームコーナー",
+   "handle": "tsuruokaprize",
+   "status": "pending"
+  },
+  {
+   "n": 74,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "”もっかい堂”子供が、かがやくゲームセンター",
+   "handle": "mokkaidou",
+   "status": "pending"
+  },
+  {
+   "n": 75,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームセンター・とるる【公式】",
+   "handle": "toruru_himejix",
+   "status": "pending"
+  },
+  {
+   "n": 76,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGOグループのお店 公式",
+   "handle": "GENDA_GiGO",
+   "status": "pending"
+  },
+  {
+   "n": 77,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO中間",
+   "handle": "GiGO_nakama",
+   "status": "pending"
+  },
+  {
+   "n": 78,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO 金山",
+   "handle": "GiGO_Kanayama",
+   "status": "pending"
+  },
+  {
+   "n": 79,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO 新宿歌舞伎町",
+   "handle": "GiGO_kabukicho",
+   "status": "pending"
+  },
+  {
+   "n": 80,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO 秋葉原5号館",
+   "handle": "GiGO_Akiba_5",
+   "status": "pending"
+  },
+  {
+   "n": 81,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO マーケットスクエアささしま",
+   "handle": "GiGO_Sasashima",
+   "status": "pending"
+  },
+  {
+   "n": 82,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO総本店",
+   "handle": "GiGO_Sohonten",
+   "status": "pending"
+  },
+  {
+   "n": 83,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO 北谷",
+   "handle": "GiGO_chatan",
+   "status": "pending"
+  },
+  {
+   "n": 84,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO 池袋１号館",
+   "handle": "GiGO_Ikebukuro1",
+   "status": "pending"
+  },
+  {
+   "n": 85,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO 諫早",
+   "handle": "GiGO_Isahaya",
+   "status": "pending"
+  },
+  {
+   "n": 86,
+   "cat": "GiGO（セガ系）",
+   "name": "GiGO 福岡天神",
+   "handle": "GiGO_tenjin",
+   "status": "pending"
+  },
+  {
+   "n": 87,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション 綾瀬店",
+   "handle": "Taito_Ayase",
+   "status": "pending"
+  },
+  {
+   "n": 88,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション 小田原シティーモール",
+   "handle": "Taito_Citymall",
+   "status": "pending"
+  },
+  {
+   "n": 89,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション 浜松店",
+   "handle": "Taito_Hamamatsu",
+   "status": "pending"
+  },
+  {
+   "n": 90,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション 祖師ヶ谷大蔵店",
+   "handle": "Taito_Soshigaya",
+   "status": "pending"
+  },
+  {
+   "n": 91,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション豊橋店",
+   "handle": "Taito_Toyohashi",
+   "status": "pending"
+  },
+  {
+   "n": 92,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーション　イオン市川妙典店",
+   "handle": "TFS_myouden",
+   "status": "pending"
+  },
+  {
+   "n": 93,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション オリナス錦糸町店",
+   "handle": "OlinasTfs",
+   "status": "pending"
+  },
+  {
+   "n": 94,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション 高田馬場店",
+   "handle": "Taito_baba",
+   "status": "pending"
+  },
+  {
+   "n": 95,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション ヨドバシ博多店",
+   "handle": "Taito_Yodobash1",
+   "status": "pending"
+  },
+  {
+   "n": 96,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション 博多パピヨンプラザ",
+   "handle": "Taito_Papillon",
+   "status": "pending"
+  },
+  {
+   "n": 97,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション札幌狸小路店",
+   "handle": "Taito_Tanuki",
+   "status": "pending"
+  },
+  {
+   "n": 98,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション 溝の口2号店",
+   "handle": "Taito_Mizo2",
+   "status": "pending"
+  },
+  {
+   "n": 99,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション上越店",
+   "handle": "taito_f_joetsu",
+   "status": "pending"
+  },
+  {
+   "n": 100,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション三宮西館店",
+   "handle": "Taito_Sannomiya",
+   "status": "pending"
+  },
+  {
+   "n": 101,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーション川崎ルフロン店",
+   "handle": "tfs_kawasaki",
+   "status": "pending"
+  },
+  {
+   "n": 102,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション N's CITY谷山店",
+   "handle": "tfs_taniyama",
+   "status": "pending"
+  },
+  {
+   "n": 103,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションゆめタウン東広島",
+   "handle": "TFS_HIGAHIRO",
+   "status": "pending"
+  },
+  {
+   "n": 104,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション郡山アティ店",
+   "handle": "Taito_Ati",
+   "status": "pending"
+  },
+  {
+   "n": 105,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション イオン新潟西店",
+   "handle": "TFS_NGT24",
+   "status": "pending"
+  },
+  {
+   "n": 106,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション モラージュ佐賀店",
+   "handle": "taito_saga",
+   "status": "pending"
+  },
+  {
+   "n": 107,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーション静岡店",
+   "handle": "tfs_shizuoka",
+   "status": "pending"
+  },
+  {
+   "n": 108,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション燕三条店",
+   "handle": "tfstsubasan",
+   "status": "pending"
+  },
+  {
+   "n": 109,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション ラザウォーク甲斐双葉店　アミューズメント棟2階",
+   "handle": "tfs_kaifutaba",
+   "status": "pending"
+  },
+  {
+   "n": 110,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーション前橋リリカ店",
+   "handle": "tfs_maebashi",
+   "status": "pending"
+  },
+  {
+   "n": 111,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション小山店",
+   "handle": "TFSoyama",
+   "status": "pending"
+  },
+  {
+   "n": 112,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーション イオンスタイル大宮西口駅前店",
+   "handle": "Tfs_Omiya",
+   "status": "pending"
+  },
+  {
+   "n": 113,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション摂津富田店",
+   "handle": "Taito_Tonda",
+   "status": "pending"
+  },
+  {
+   "n": 114,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション 姫路店",
+   "handle": "tfs_himeji",
+   "status": "pending"
+  },
+  {
+   "n": 115,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション盛岡南",
+   "handle": "Taito_Morioka",
+   "status": "pending"
+  },
+  {
+   "n": 116,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション イオンモール銚子店",
+   "handle": "Taito_Choshi",
+   "status": "pending"
+  },
+  {
+   "n": 117,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーショントナリエ宇都宮",
+   "handle": "tfs_utsunomiya",
+   "status": "pending"
+  },
+  {
+   "n": 118,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーションクレアモール川越店",
+   "handle": "tfs_kawagoe",
+   "status": "pending"
+  },
+  {
+   "n": 119,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションHAT神戸店",
+   "handle": "tfs_kobe",
+   "status": "pending"
+  },
+  {
+   "n": 120,
+   "cat": "タイトーステーション",
+   "name": "タイトーステーション アリオ松本店",
+   "handle": "Taito_Ariomatsu",
+   "status": "pending"
+  },
+  {
+   "n": 121,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション南大沢店",
+   "handle": "Taito_M_Osawa",
+   "status": "pending"
+  },
+  {
+   "n": 122,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション 八戸店",
+   "handle": "tfs_hachinohe",
+   "status": "pending"
+  },
+  {
+   "n": 123,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション イオンモール高の原店",
+   "handle": "TFS_Takanohara",
+   "status": "pending"
+  },
+  {
+   "n": 124,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーションオークワ南紀店",
+   "handle": "tfs_nanki",
+   "status": "pending"
+  },
+  {
+   "n": 125,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション　イオンフードスタイル摂津富田店",
+   "handle": "Taito_Settsu",
+   "status": "pending"
+  },
+  {
+   "n": 126,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション 野市店",
+   "handle": "Taito_Noichi",
+   "status": "pending"
+  },
+  {
+   "n": 127,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション 向ヶ丘遊園店",
+   "handle": "tfs_mukogaoka",
+   "status": "pending"
+  },
+  {
+   "n": 128,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション ニシムタ出水店",
+   "handle": "tfs_izumi",
+   "status": "pending"
+  },
+  {
+   "n": 129,
+   "cat": "タイトーステーション",
+   "name": "タイトーF ステーションアスピア明石店",
+   "handle": "tfs_akashi",
+   "status": "pending"
+  },
+  {
+   "n": 130,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション大宮大門町店",
+   "handle": "tfs_daimonchou",
+   "status": "pending"
+  },
+  {
+   "n": 131,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション 高崎オーパ店",
+   "handle": "tfs_takasakiopa",
+   "status": "pending"
+  },
+  {
+   "n": 132,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション プレ葉浜北店",
+   "handle": "tfs_hamakita",
+   "status": "pending"
+  },
+  {
+   "n": 133,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション 国分寺店",
+   "handle": "TaitoFS_bunji",
+   "status": "pending"
+  },
+  {
+   "n": 134,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション 奈良駅前三条通店",
+   "handle": "TFS_naraekimae",
+   "status": "pending"
+  },
+  {
+   "n": 135,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーションイオンタウン水戸南",
+   "handle": "taitomitominami",
+   "status": "pending"
+  },
+  {
+   "n": 136,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション イオン新松戸店",
+   "handle": "TFS_shinmatsudo",
+   "status": "pending"
+  },
+  {
+   "n": 137,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション和歌山店",
+   "handle": "tfs_wakayama",
+   "status": "pending"
+  },
+  {
+   "n": 138,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションゆめタウン三豊店",
+   "handle": "Taito_mitoyo",
+   "status": "pending"
+  },
+  {
+   "n": 139,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションイオンモール下妻店",
+   "handle": "tfs_shimotsuma",
+   "status": "pending"
+  },
+  {
+   "n": 140,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション弥富店",
+   "handle": "tfs_yatomi",
+   "status": "pending"
+  },
+  {
+   "n": 141,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション住道",
+   "handle": "tfs_suminodou",
+   "status": "pending"
+  },
+  {
+   "n": 142,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション御坊",
+   "handle": "tfs_gobo",
+   "status": "pending"
+  },
+  {
+   "n": 143,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションイオン伊勢原店",
+   "handle": "Taito_isehara",
+   "status": "pending"
+  },
+  {
+   "n": 144,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションマルナカ新倉敷店",
+   "handle": "TFS_SHINKURA",
+   "status": "pending"
+  },
+  {
+   "n": 145,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション ニューコースト新浦安店",
+   "handle": "tfs_ShinUrayasu",
+   "status": "pending"
+  },
+  {
+   "n": 146,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションイオンモール富士宮",
+   "handle": "tfs_fujinomiya",
+   "status": "pending"
+  },
+  {
+   "n": 147,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション姫路2号店",
+   "handle": "tfs_himeji2",
+   "status": "pending"
+  },
+  {
+   "n": 148,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションダイエー湊川店",
+   "handle": "F37217309",
+   "status": "pending"
+  },
+  {
+   "n": 149,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション足利コムファースト店",
+   "handle": "tfs_askgcom1",
+   "status": "pending"
+  },
+  {
+   "n": 150,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションりんくうシークル店1号店",
+   "handle": "Taito_Rinku",
+   "status": "pending"
+  },
+  {
+   "n": 151,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションヨークタウン坂東店",
+   "handle": "tfs_bando",
+   "status": "pending"
+  },
+  {
+   "n": 152,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション徳重店",
+   "handle": "TFStokushige",
+   "status": "pending"
+  },
+  {
+   "n": 153,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション ダイエー湊川店",
+   "handle": "TFS_Minatogawa",
+   "status": "pending"
+  },
+  {
+   "n": 154,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーション別府店",
+   "handle": "TFSbeppu",
+   "status": "pending"
+  },
+  {
+   "n": 155,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションヒルズウォーク徳重",
+   "handle": "TFS_tokushige",
+   "status": "pending"
+  },
+  {
+   "n": 156,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーション イオンフードスタイル神戸学園店",
+   "handle": "Taito_gakuen",
+   "status": "pending"
+  },
+  {
+   "n": 157,
+   "cat": "タイトーステーション",
+   "name": "タイトーＦステーション 山口メルクス店",
+   "handle": "Taito_Merx",
+   "status": "pending"
+  },
+  {
+   "n": 158,
+   "cat": "タイトーステーション",
+   "name": "タイトーFステーションゆめタウンみゆき店",
+   "handle": "taito_f_miyuki",
+   "status": "pending"
+  },
+  {
+   "n": 159,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン クレーンゲームパーク調布駅前店",
+   "handle": "crane_game_park",
+   "status": "pending"
+  },
+  {
+   "n": 160,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン　クレーンゲームパーク町田ジョルナ店",
+   "handle": "machidajorna",
+   "status": "pending"
+  },
+  {
+   "n": 161,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンアミューズメント［公式］",
+   "handle": "ROUND1_AMPRIZE",
+   "status": "pending"
+  },
+  {
+   "n": 162,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン横浜駅西口店",
+   "handle": "r1_y_nishi",
+   "status": "pending"
+  },
+  {
+   "n": 163,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン 富士店",
+   "handle": "r1_fuji",
+   "status": "pending"
+  },
+  {
+   "n": 164,
+   "cat": "ラウンドワン",
+   "name": "【公式】ラウンドワン",
+   "handle": "Round1_official",
+   "status": "pending"
+  },
+  {
+   "n": 165,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン福岡天神店",
+   "handle": "r1_fukuoka",
+   "status": "pending"
+  },
+  {
+   "n": 166,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン札幌すすきの店",
+   "handle": "r1_susukino",
+   "status": "pending"
+  },
+  {
+   "n": 167,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム新潟店",
+   "handle": "r1_niigata",
+   "status": "pending"
+  },
+  {
+   "n": 168,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム中川１号線店",
+   "handle": "r1_nakagawa",
+   "status": "pending"
+  },
+  {
+   "n": 169,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム沖縄・宜野湾店",
+   "handle": "r1_ginowan",
+   "status": "pending"
+  },
+  {
+   "n": 170,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム博多半道橋店",
+   "handle": "r1_hakata",
+   "status": "pending"
+  },
+  {
+   "n": 171,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン仙台苦竹店",
+   "handle": "r1_nigatake",
+   "status": "pending"
+  },
+  {
+   "n": 172,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム熊本店",
+   "handle": "r1_kumamoto",
+   "status": "pending"
+  },
+  {
+   "n": 173,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン京都河原町店",
+   "handle": "r1_kyoto",
+   "status": "pending"
+  },
+  {
+   "n": 174,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム 金沢店",
+   "handle": "r1_kanazawa",
+   "status": "pending"
+  },
+  {
+   "n": 175,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアムアリオ柏店",
+   "handle": "r1_a_kashiwa",
+   "status": "pending"
+  },
+  {
+   "n": 176,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム盛岡店",
+   "handle": "r1_morioka",
+   "status": "pending"
+  },
+  {
+   "n": 177,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアムヨロッカ春日井店",
+   "handle": "r1_kasugai",
+   "status": "pending"
+  },
+  {
+   "n": 178,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム 旭川店",
+   "handle": "r1_asahikawa",
+   "status": "pending"
+  },
+  {
+   "n": 179,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン 秋田店",
+   "handle": "r1_akita",
+   "status": "pending"
+  },
+  {
+   "n": 180,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム岡山妹尾店",
+   "handle": "r1_okayama",
+   "status": "pending"
+  },
+  {
+   "n": 181,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム宇都宮店",
+   "handle": "r1_utunomiya",
+   "status": "pending"
+  },
+  {
+   "n": 182,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム函館店",
+   "handle": "r1_hakodate",
+   "status": "pending"
+  },
+  {
+   "n": 183,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン市川鬼高店",
+   "handle": "r1_ichikawa",
+   "status": "pending"
+  },
+  {
+   "n": 184,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン吉祥寺店",
+   "handle": "r1_kichijouji",
+   "status": "pending"
+  },
+  {
+   "n": 185,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン静岡駿河店",
+   "handle": "r1_suruga",
+   "status": "pending"
+  },
+  {
+   "n": 186,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン徳島・万代店",
+   "handle": "r1_tokushima",
+   "status": "pending"
+  },
+  {
+   "n": 187,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム 奈良 ミ・ナーラ店",
+   "handle": "r1_nara_minara",
+   "status": "pending"
+  },
+  {
+   "n": 188,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン上尾店",
+   "handle": "r1_ageo",
+   "status": "pending"
+  },
+  {
+   "n": 189,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン習志野店",
+   "handle": "r1_narashino",
+   "status": "pending"
+  },
+  {
+   "n": 190,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム小倉店",
+   "handle": "r1_kokura",
+   "status": "pending"
+  },
+  {
+   "n": 191,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン高松店",
+   "handle": "r1_takamatu",
+   "status": "pending"
+  },
+  {
+   "n": 192,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム板橋店",
+   "handle": "r1_itabasi",
+   "status": "pending"
+  },
+  {
+   "n": 193,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン池袋店景品情報",
+   "handle": "r1_ikeihin",
+   "status": "pending"
+  },
+  {
+   "n": 194,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム大分店",
+   "handle": "r1_ooita",
+   "status": "pending"
+  },
+  {
+   "n": 195,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン草加店",
+   "handle": "r1_souka",
+   "status": "pending"
+  },
+  {
+   "n": 196,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム さいたま栗橋店",
+   "handle": "r1_kurihasi",
+   "status": "pending"
+  },
+  {
+   "n": 197,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム福島店",
+   "handle": "r1_fukusima",
+   "status": "pending"
+  },
+  {
+   "n": 198,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム仙台泉店",
+   "handle": "round1_sendaiiz",
+   "status": "pending"
+  },
+  {
+   "n": 199,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンわらび店",
+   "handle": "r1_warabi",
+   "status": "pending"
+  },
+  {
+   "n": 200,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム城東放出店",
+   "handle": "r1_hanaten",
+   "status": "pending"
+  },
+  {
+   "n": 201,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン守口店",
+   "handle": "r1_moriguchi",
+   "status": "pending"
+  },
+  {
+   "n": 202,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンさいたま・鴻巣店",
+   "handle": "r1_kounosu",
+   "status": "pending"
+  },
+  {
+   "n": 203,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン岸和田店",
+   "handle": "r1_kishiwada",
+   "status": "pending"
+  },
+  {
+   "n": 204,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン津・高茶屋店",
+   "handle": "r1_takachaya",
+   "status": "pending"
+  },
+  {
+   "n": 205,
+   "cat": "ラウンドワン",
+   "name": "【公式】ラウンドワンスタジアムダイバーシティ東京プラザ店",
+   "handle": "r1_dctokyoplaza",
+   "status": "pending"
+  },
+  {
+   "n": 206,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム 武蔵村山店",
+   "handle": "r1_murayama",
+   "status": "pending"
+  },
+  {
+   "n": 207,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンさいたま・上里店",
+   "handle": "r1_kamisato",
+   "status": "pending"
+  },
+  {
+   "n": 208,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン東淀川店",
+   "handle": "r1_h_yodo",
+   "status": "pending"
+  },
+  {
+   "n": 209,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンららぽーと和泉店",
+   "handle": "r1_r_izumi",
+   "status": "pending"
+  },
+  {
+   "n": 210,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン高津店",
+   "handle": "r1_takatsu",
+   "status": "pending"
+  },
+  {
+   "n": 211,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム枚方店",
+   "handle": "r1_hirakata",
+   "status": "pending"
+  },
+  {
+   "n": 212,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン市原店",
+   "handle": "r1_ichiharaten",
+   "status": "pending"
+  },
+  {
+   "n": 213,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン八千代村上店",
+   "handle": "r1_yachiyo",
+   "status": "pending"
+  },
+  {
+   "n": 214,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワンスタジアム長野店",
+   "handle": "r1nagano",
+   "status": "pending"
+  },
+  {
+   "n": 215,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン尼崎店",
+   "handle": "r1_amagasaki",
+   "status": "pending"
+  },
+  {
+   "n": 216,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン宝塚店",
+   "handle": "r1_takarazuka",
+   "status": "pending"
+  },
+  {
+   "n": 217,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン足利店",
+   "handle": "r1_ashikaga",
+   "status": "pending"
+  },
+  {
+   "n": 218,
+   "cat": "ラウンドワン",
+   "name": "ラウンドワン_柏店",
+   "handle": "r1_kashiwa",
+   "status": "pending"
+  },
+  {
+   "n": 219,
+   "cat": "namco",
+   "name": "namco梅田店",
+   "handle": "namco_umeda",
+   "status": "pending"
+  },
+  {
+   "n": 220,
+   "cat": "namco",
+   "name": "namco大阪日本橋店",
+   "handle": "namco_pombashi",
+   "status": "pending"
+  },
+  {
+   "n": 221,
+   "cat": "namco",
+   "name": "namco博多ﾊﾞｽﾀｰﾐﾅﾙ店",
+   "handle": "namco_hakata",
+   "status": "pending"
+  },
+  {
+   "n": 222,
+   "cat": "namco",
+   "name": "namco池袋店",
+   "handle": "namco_ike296",
+   "status": "pending"
+  },
+  {
+   "n": 223,
+   "cat": "namco",
+   "name": "namco那覇メインプレイス店",
+   "handle": "namco_naha",
+   "status": "pending"
+  },
+  {
+   "n": 224,
+   "cat": "namco",
+   "name": "namcoイオンモール大高店【公式】",
+   "handle": "namco_odaka",
+   "status": "pending"
+  },
+  {
+   "n": 225,
+   "cat": "namco",
+   "name": "namcoゆめタウン光の森店",
+   "handle": "namco_hikarino",
+   "status": "pending"
+  },
+  {
+   "n": 226,
+   "cat": "namco",
+   "name": "namco松戸店",
+   "handle": "namco_matsudo",
+   "status": "pending"
+  },
+  {
+   "n": 227,
+   "cat": "namco",
+   "name": "namcoワンダーシティ南熊本店",
+   "handle": "namco_kumamoto",
+   "status": "pending"
+  },
+  {
+   "n": 228,
+   "cat": "namco",
+   "name": "namco広島紙屋町店",
+   "handle": "namco_kamiyacho",
+   "status": "pending"
+  },
+  {
+   "n": 229,
+   "cat": "namco",
+   "name": "namcoイオンモール各務原インター店",
+   "handle": "namco_kakami",
+   "status": "pending"
+  },
+  {
+   "n": 230,
+   "cat": "namco",
+   "name": "namcoけやきウォーク前橋店",
+   "handle": "namco_maebashi",
+   "status": "pending"
+  },
+  {
+   "n": 231,
+   "cat": "namco",
+   "name": "namcoサッポロファクトリー店",
+   "handle": "namco_sapporofa",
+   "status": "pending"
+  },
+  {
+   "n": 232,
+   "cat": "namco",
+   "name": "namcoららぽーと福岡店公式アカウント",
+   "handle": "namco_lalafuku",
+   "status": "pending"
+  },
+  {
+   "n": 233,
+   "cat": "namco",
+   "name": "namcoイオンモールつくば店",
+   "handle": "namco_tsukuba2",
+   "status": "pending"
+  },
+  {
+   "n": 234,
+   "cat": "namco",
+   "name": "namcoビバシティ彦根店",
+   "handle": "n_hikone",
+   "status": "pending"
+  },
+  {
+   "n": 235,
+   "cat": "namco",
+   "name": "namcoイオンモール鶴見緑地店",
+   "handle": "namco_tsurumi",
+   "status": "pending"
+  },
+  {
+   "n": 236,
+   "cat": "namco",
+   "name": "namco札幌西町店",
+   "handle": "namco_wcsapporo",
+   "status": "pending"
+  },
+  {
+   "n": 237,
+   "cat": "namco",
+   "name": "namcoゆめタウン夢彩都店",
+   "handle": "namco_nagasaki",
+   "status": "pending"
+  },
+  {
+   "n": 238,
+   "cat": "namco",
+   "name": "namco iiasつくば店",
+   "handle": "namco_tsukuba",
+   "status": "pending"
+  },
+  {
+   "n": 239,
+   "cat": "namco",
+   "name": "namcoイオンモール ナゴヤドーム前店",
+   "handle": "namco_nagoyaDom",
+   "status": "pending"
+  },
+  {
+   "n": 240,
+   "cat": "namco",
+   "name": "namcoラソラ札幌店",
+   "handle": "namco_rasora",
+   "status": "pending"
+  },
+  {
+   "n": 241,
+   "cat": "namco",
+   "name": "namcoサンエー浦添西海岸パルコシティ店",
+   "handle": "namco_urasoe",
+   "status": "pending"
+  },
+  {
+   "n": 242,
+   "cat": "namco",
+   "name": "namcoマークイズ福岡ももち店",
+   "handle": "namco_momochi",
+   "status": "pending"
+  },
+  {
+   "n": 243,
+   "cat": "namco",
+   "name": "namcoイオンモール北戸田店",
+   "handle": "namco_kitatoda",
+   "status": "pending"
+  },
+  {
+   "n": 244,
+   "cat": "namco",
+   "name": "namcoトキハわさだタウン店",
+   "handle": "namco_wasada",
+   "status": "pending"
+  },
+  {
+   "n": 245,
+   "cat": "namco",
+   "name": "namcoフジグラン宇部店",
+   "handle": "namco_ube",
+   "status": "pending"
+  },
+  {
+   "n": 246,
+   "cat": "namco",
+   "name": "namcoイオンモール熱田店",
+   "handle": "namco_atsuta",
+   "status": "pending"
+  },
+  {
+   "n": 247,
+   "cat": "namco",
+   "name": "namcoイオンモール佐久平店",
+   "handle": "namco_saku",
+   "status": "pending"
+  },
+  {
+   "n": 248,
+   "cat": "namco",
+   "name": "namcoアリオ鳳店",
+   "handle": "namco_otori",
+   "status": "pending"
+  },
+  {
+   "n": 249,
+   "cat": "namco",
+   "name": "namcoゆめタウン廿日市店",
+   "handle": "namco_hatsukaic",
+   "status": "pending"
+  },
+  {
+   "n": 250,
+   "cat": "namco",
+   "name": "namco伊勢佐木町店 【公式】",
+   "handle": "namco_isezakich",
+   "status": "pending"
+  },
+  {
+   "n": 251,
+   "cat": "namco",
+   "name": "namco横浜ビブレ店",
+   "handle": "namco_Yvivre",
+   "status": "pending"
+  },
+  {
+   "n": 252,
+   "cat": "namco",
+   "name": "【公式】namcoららぽーと愛知東郷店",
+   "handle": "namco_togo",
+   "status": "pending"
+  },
+  {
+   "n": 253,
+   "cat": "namco",
+   "name": "namcoトナリエ大和高田店",
+   "handle": "namco_ytakada",
+   "status": "pending"
+  },
+  {
+   "n": 254,
+   "cat": "namco",
+   "name": "namcoイオンモール長久手店",
+   "handle": "namco_nagakute",
+   "status": "pending"
+  },
+  {
+   "n": 255,
+   "cat": "namco",
+   "name": "namco広島アルパーク店",
+   "handle": "namco_alpark",
+   "status": "pending"
+  },
+  {
+   "n": 256,
+   "cat": "namco",
+   "name": "namcoフジグラン三原店【公式】",
+   "handle": "namco_mihara",
+   "status": "pending"
+  },
+  {
+   "n": 257,
+   "cat": "namco",
+   "name": "namcoららぽーと立川立飛2号店",
+   "handle": "namco_lalatachi",
+   "status": "pending"
+  },
+  {
+   "n": 258,
+   "cat": "namco",
+   "name": "namcoエミテラス所沢店",
+   "handle": "namco_tokoroza",
+   "status": "pending"
+  },
+  {
+   "n": 259,
+   "cat": "namco",
+   "name": "namco 則武新町店",
+   "handle": "namco_noritake",
+   "status": "pending"
+  },
+  {
+   "n": 260,
+   "cat": "namco",
+   "name": "namco阪急塚口店",
+   "handle": "namco_tukaguchi",
+   "status": "pending"
+  },
+  {
+   "n": 261,
+   "cat": "namco",
+   "name": "namcoイオン相模原店",
+   "handle": "namco_sagami",
+   "status": "pending"
+  },
+  {
+   "n": 262,
+   "cat": "namco",
+   "name": "namcoフジグラン四万十店",
+   "handle": "namco_shimanto",
+   "status": "pending"
+  },
+  {
+   "n": 263,
+   "cat": "namco",
+   "name": "namco姫路セントラルパークサイバーステーション店",
+   "handle": "namco_himejicp",
+   "status": "pending"
+  },
+  {
+   "n": 264,
+   "cat": "namco",
+   "name": "namcoアミュプラザ長崎新館店",
+   "handle": "namco_amu_naga",
+   "status": "pending"
+  },
+  {
+   "n": 265,
+   "cat": "namco",
+   "name": "namcoレイクタウン店",
+   "handle": "LaketownNamco",
+   "status": "pending"
+  },
+  {
+   "n": 266,
+   "cat": "namco",
+   "name": "namcoアルピコプラザ松本店",
+   "handle": "namco_matsumoto",
+   "status": "pending"
+  },
+  {
+   "n": 267,
+   "cat": "namco",
+   "name": "namco長岡店",
+   "handle": "namco_nagaoka",
+   "status": "pending"
+  },
+  {
+   "n": 268,
+   "cat": "モーリーファンタジー",
+   "name": "モーリーファンタジー【公式】",
+   "handle": "mollyfantasy_of",
+   "status": "pending"
+  },
+  {
+   "n": 269,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座",
+   "handle": "Rakupa_JP",
+   "status": "pending"
+  },
+  {
+   "n": 270,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール筑紫野店",
+   "handle": "ChikushinoR",
+   "status": "pending"
+  },
+  {
+   "n": 271,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール松本店",
+   "handle": "46N3pW4khQ5e9o3",
+   "status": "pending"
+  },
+  {
+   "n": 272,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール扶桑店",
+   "handle": "raku_fuso",
+   "status": "pending"
+  },
+  {
+   "n": 273,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール大牟田店",
+   "handle": "rakuichi_oomuta",
+   "status": "pending"
+  },
+  {
+   "n": 274,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール福岡伊都店",
+   "handle": "itoraku8058900",
+   "status": "pending"
+  },
+  {
+   "n": 275,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座諫早店",
+   "handle": "isahayarakuichi",
+   "status": "pending"
+  },
+  {
+   "n": 276,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール福津店",
+   "handle": "RAKU_fukutsu",
+   "status": "pending"
+  },
+  {
+   "n": 277,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール福岡店",
+   "handle": "raku_fukuoka",
+   "status": "pending"
+  },
+  {
+   "n": 278,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール大阪ドーム店",
+   "handle": "raku_osakadome",
+   "status": "pending"
+  },
+  {
+   "n": 279,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール八幡東店",
+   "handle": "raku_yahata",
+   "status": "pending"
+  },
+  {
+   "n": 280,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール新小松店",
+   "handle": "raku_newkomatsu",
+   "status": "pending"
+  },
+  {
+   "n": 281,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール京都桂川店",
+   "handle": "raku_kazuragawa",
+   "status": "pending"
+  },
+  {
+   "n": 282,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンタウン姶良店",
+   "handle": "raku_aira",
+   "status": "pending"
+  },
+  {
+   "n": 283,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール土浦店",
+   "handle": "raku_tsuchiura",
+   "status": "pending"
+  },
+  {
+   "n": 284,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール神戸北店",
+   "handle": "raku_kobekita",
+   "status": "pending"
+  },
+  {
+   "n": 285,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座黒崎店",
+   "handle": "raKu_KurosaKi",
+   "status": "pending"
+  },
+  {
+   "n": 286,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 させぼ五番街店",
+   "handle": "raku_sasebo5",
+   "status": "pending"
+  },
+  {
+   "n": 287,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座くりえいと宗像店",
+   "handle": "Raku_Munakata",
+   "status": "pending"
+  },
+  {
+   "n": 288,
+   "cat": "楽市楽座",
+   "name": "楽市楽座 福重店",
+   "handle": "raku_fukushige",
+   "status": "pending"
+  },
+  {
+   "n": 289,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール四條畷店",
+   "handle": "raku_shizyoun",
+   "status": "pending"
+  },
+  {
+   "n": 290,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオンモール甲府店",
+   "handle": "raku_kofu",
+   "status": "pending"
+  },
+  {
+   "n": 291,
+   "cat": "楽市楽座",
+   "name": "楽市楽座 210久留米店",
+   "handle": "raku_kurume",
+   "status": "pending"
+  },
+  {
+   "n": 292,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座イオンモール今治店",
+   "handle": "imabari_R",
+   "status": "pending"
+  },
+  {
+   "n": 293,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオン甘木店",
+   "handle": "raku_amagi",
+   "status": "pending"
+  },
+  {
+   "n": 294,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 イオン錦店",
+   "handle": "raku_nishiki",
+   "status": "pending"
+  },
+  {
+   "n": 295,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座 サンリブ宗像店",
+   "handle": "raku_sunlive",
+   "status": "pending"
+  },
+  {
+   "n": 296,
+   "cat": "楽市楽座",
+   "name": "【公式】楽市楽座砂津店",
+   "handle": "RAKU_SUNATU",
+   "status": "pending"
+  },
+  {
+   "n": 297,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームパニック大高",
+   "handle": "GPoodaka",
+   "status": "pending"
+  },
+  {
+   "n": 298,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームパニックつくば",
+   "handle": "gp_tsukuba",
+   "status": "pending"
+  },
+  {
+   "n": 299,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "ゲームパニック三郷",
+   "handle": "GP_MISATO",
+   "status": "pending"
+  },
+  {
+   "n": 300,
+   "cat": "ゲームセンター・店内コーナー",
+   "name": "めちゃトレめっちゃゲームパークMECHA久居店",
+   "handle": "MECHA_hisai",
+   "status": "pending"
+  }
+ ]
+}
