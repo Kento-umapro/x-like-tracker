@@ -6822,10 +6822,10 @@
     },
     {
       "date": "2026-12-02",
-      "foryou": 606,
-      "following": 225,
+      "foryou": 681,
+      "following": 250,
       "search": 0,
-      "followers": 876,
+      "followers": 875,
       "followingCount": null,
       "runs": [
         {
@@ -6882,9 +6882,15 @@
           "fy": 75,
           "fl": 25,
           "f": 876
+        },
+        {
+          "t": "17:20",
+          "fy": 75,
+          "fl": 25,
+          "f": 875
         }
       ]
     }
   ],
-  "updated": "2026-12-02 16:31"
+  "updated": "2026-12-02 17:30"
 }
