@@ -252,12 +252,20 @@
     },
     {
       "date": "2026-12-03",
-      "foryou": 0,
-      "following": 0,
+      "foryou": 80,
+      "following": 1,
       "search": 0,
       "followers": 11,
-      "followingCount": 10
+      "followingCount": 10,
+      "runs": [
+        {
+          "t": "11:15",
+          "fy": 80,
+          "fl": 1,
+          "f": 11
+        }
+      ]
     }
   ],
-  "updated": "2026-12-03 09:25"
+  "updated": "2026-12-03 11:43"
 }
