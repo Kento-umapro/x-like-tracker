@@ -5804,11 +5804,11 @@
     },
     {
       "date": "2026-12-03",
-      "foryou": 360,
+      "foryou": 390,
       "following": 0,
-      "search": 708,
-      "followers": 415,
-      "followingCount": 484,
+      "search": 768,
+      "followers": 416,
+      "followingCount": 485,
       "runs": [
         {
           "t": "08:54",
@@ -5905,9 +5905,17 @@
           "s": 60,
           "q": "建設業・AI",
           "f": 415
+        },
+        {
+          "t": "20:54",
+          "fy": 30,
+          "fl": 0,
+          "s": 60,
+          "q": "建設業・AI",
+          "f": 416
         }
       ]
     }
   ],
-  "updated": "2026-12-03 19:55"
+  "updated": "2026-12-03 20:54"
 }
