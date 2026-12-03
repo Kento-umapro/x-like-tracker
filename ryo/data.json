@@ -7029,10 +7029,10 @@
     },
     {
       "date": "2026-12-04",
-      "foryou": 75,
-      "following": 25,
+      "foryou": 125,
+      "following": 50,
       "search": 0,
-      "followers": 883,
+      "followers": 884,
       "followingCount": null,
       "runs": [
         {
@@ -7040,9 +7040,16 @@
           "fy": 75,
           "fl": 25,
           "f": 883
+        },
+        {
+          "t": "08:20",
+          "fy": 50,
+          "fl": 25,
+          "f": 884,
+          "w": 1
         }
       ]
     }
   ],
-  "updated": "2026-12-04 07:31"
+  "updated": "2026-12-04 08:30"
 }
