@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 70,
+  "nextAt": 80,
   "history": [
     {
       "date": "2026-12-02",
@@ -52,6 +52,23 @@
         "tec_kawagoe",
         "asobiya1go",
         "gstagehamamachi"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "12:45",
+      "followers": 70,
+      "followed": [
+        "DenngekiM",
+        "mama_yamamama",
+        "am_gameapple",
+        "ypark_himeji",
+        "DengekiK",
+        "u_obiyamati",
+        "donkicranegame",
+        "amuse_yorozuya",
+        "otakaratendoufo",
+        "UFO03641028"
       ]
     }
   ],
@@ -518,70 +535,80 @@
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームセンター電撃都城",
       "handle": "DenngekiM",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 63,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームセンター田所",
       "handle": "mama_yamamama",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 64,
       "cat": "ゲームセンター・店内コーナー",
       "name": "静岡ゲームセンターアップル公式",
       "handle": "am_gameapple",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 65,
       "cat": "ゲームセンター・店内コーナー",
       "name": "【公式】ゆめパーク ゆめタウン姫路【ゲームセンター】",
       "handle": "ypark_himeji",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 66,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームセンター電撃鹿屋",
       "handle": "DengekiK",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 67,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームセンターu！帯屋町店",
       "handle": "u_obiyamati",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 68,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ドンキ の ゲーセン【公式】",
       "handle": "donkicranegame",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 69,
       "cat": "ゲームセンター・店内コーナー",
       "name": "萬屋八戸城下店 UFOキャッチャー",
       "handle": "amuse_yorozuya",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 70,
       "cat": "ゲームセンター・店内コーナー",
       "name": "お宝中古市場山形天童店UFOキャッチャー",
       "handle": "otakaratendoufo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 71,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ドン・キホーテ大村インター店内 UFOキャッチャーコーナー",
       "handle": "UFO03641028",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-04"
     },
     {
       "n": 72,
