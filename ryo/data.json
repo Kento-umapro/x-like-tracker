@@ -7233,7 +7233,23 @@
           "f": 889
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "foryou": 75,
+      "following": 25,
+      "search": 0,
+      "followers": 888,
+      "followingCount": null,
+      "runs": [
+        {
+          "t": "07:21",
+          "fy": 75,
+          "fl": 25,
+          "f": 888
+        }
+      ]
     }
   ],
-  "updated": "2026-12-05 23:30"
+  "updated": "2026-12-06 07:30"
 }
