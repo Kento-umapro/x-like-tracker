@@ -434,10 +434,10 @@
     },
     {
       "date": "2026-12-05",
-      "foryou": 400,
-      "following": 5,
+      "foryou": 480,
+      "following": 6,
       "search": 0,
-      "followers": 14,
+      "followers": 16,
       "followingCount": 11,
       "runs": [
         {
@@ -469,9 +469,15 @@
           "fy": 80,
           "fl": 1,
           "f": 14
+        },
+        {
+          "t": "11:15",
+          "fy": 80,
+          "fl": 1,
+          "f": 16
         }
       ]
     }
   ],
-  "updated": "2026-12-05 10:29"
+  "updated": "2026-12-05 11:29"
 }
