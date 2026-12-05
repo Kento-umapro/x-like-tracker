@@ -6074,11 +6074,11 @@
     },
     {
       "date": "2026-12-05",
-      "foryou": 451,
+      "foryou": 511,
       "following": 0,
-      "search": 246,
-      "followers": 425,
-      "followingCount": 493,
+      "search": 276,
+      "followers": 426,
+      "followingCount": 494,
       "runs": [
         {
           "t": "09:40",
@@ -6144,9 +6144,17 @@
           "s": 30,
           "q": "図面・CAD",
           "f": 425
+        },
+        {
+          "t": "17:53",
+          "fy": 60,
+          "fl": 0,
+          "s": 30,
+          "q": "図面・CAD",
+          "f": 426
         }
       ]
     }
   ],
-  "updated": "2026-12-05 16:51"
+  "updated": "2026-12-05 17:53"
 }
