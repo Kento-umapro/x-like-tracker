@@ -1,78 +1,106 @@
 {
  "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
  "perStep": 10,
- "nextAt": 20,
- "history": [],
+ "nextAt": 30,
+ "history": [
+  {
+   "date": "2026-12-05",
+   "slot": "20:15",
+   "followers": 20,
+   "followed": [
+    "musubiya_games",
+    "cranegame_mebs",
+    "ryugasaki_0325",
+    "cranemart_info",
+    "musubiya_nara",
+    "CGS_iwatsuki",
+    "mandai_BiVi_SS",
+    "amusekumagaya",
+    "icrane_sagami",
+    "ufo_koshigaya"
+   ]
+  }
+ ],
  "list": [
   {
    "n": 1,
    "cat": "クレーンゲーム専門店",
    "name": "結屋 新世界店【クレーンゲーム専門店】",
    "handle": "musubiya_games",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 2,
    "cat": "クレーンゲーム専門店",
    "name": "クレーンゲーム倉庫 前橋店",
    "handle": "cranegame_mebs",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 3,
    "cat": "クレーンゲーム専門店",
    "name": "iクレーン龍ケ崎店 クレーンゲーム専門店",
    "handle": "ryugasaki_0325",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 4,
    "cat": "クレーンゲーム専門店",
    "name": "クレマ統括店長＠クレーンマート公式",
    "handle": "cranemart_info",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 5,
    "cat": "クレーンゲーム専門店",
    "name": "結屋大和郡山店【クレーンゲーム専門店】",
    "handle": "musubiya_nara",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 6,
    "cat": "クレーンゲーム専門店",
    "name": "クレーンゲーム倉庫岩槻店",
    "handle": "CGS_iwatsuki",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 7,
    "cat": "クレーンゲーム専門店",
    "name": "クレーンゲーム専門店万代BiVi新さっぽろ店【公式】",
    "handle": "mandai_BiVi_SS",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 8,
    "cat": "クレーンゲーム専門店",
    "name": "クレーンゲーム倉庫熊谷店",
    "handle": "amusekumagaya",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 9,
    "cat": "クレーンゲーム専門店",
    "name": "iクレーン相模原店【クレーンゲーム専門店】",
    "handle": "icrane_sagami",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 10,
    "cat": "クレーンゲーム専門店",
    "name": "クレーンゲーム専門店iクレーン越谷店",
    "handle": "ufo_koshigaya",
-   "status": "pending"
+   "status": "followed",
+   "date": "2026-12-05"
   },
   {
    "n": 11,
