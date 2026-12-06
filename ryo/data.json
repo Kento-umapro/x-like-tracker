@@ -7343,10 +7343,10 @@
     },
     {
       "date": "2026-12-07",
-      "foryou": 75,
-      "following": 25,
+      "foryou": 150,
+      "following": 50,
       "search": 0,
-      "followers": 901,
+      "followers": 902,
       "followingCount": null,
       "runs": [
         {
@@ -7354,9 +7354,15 @@
           "fy": 75,
           "fl": 25,
           "f": 901
+        },
+        {
+          "t": "08:22",
+          "fy": 75,
+          "fl": 25,
+          "f": 902
         }
       ]
     }
   ],
-  "updated": "2026-12-07 07:30"
+  "updated": "2026-12-07 08:31"
 }
