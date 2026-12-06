@@ -658,10 +658,10 @@
     },
     {
       "date": "2026-12-07",
-      "foryou": 80,
-      "following": 7,
+      "foryou": 160,
+      "following": 9,
       "search": 0,
-      "followers": 33,
+      "followers": 34,
       "followingCount": 50,
       "runs": [
         {
@@ -669,9 +669,15 @@
           "fy": 80,
           "fl": 7,
           "f": 33
+        },
+        {
+          "t": "07:15",
+          "fy": 80,
+          "fl": 2,
+          "f": 34
         }
       ]
     }
   ],
-  "updated": "2026-12-07 06:31"
+  "updated": "2026-12-07 07:29"
 }
