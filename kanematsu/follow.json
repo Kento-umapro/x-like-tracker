@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 90,
+  "nextAt": 100,
   "history": [
     {
       "date": "2026-12-02",
@@ -86,6 +86,23 @@
         "GiGO_kabukicho",
         "GiGO_Akiba_5",
         "GiGO_Sasashima"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "08:45",
+      "followers": 90,
+      "followed": [
+        "GiGO_Sohonten",
+        "GiGO_chatan",
+        "GiGO_Ikebukuro1",
+        "GiGO_Isahaya",
+        "GiGO_tenjin",
+        "Taito_Citymall",
+        "TFS_myouden",
+        "OlinasTfs",
+        "Taito_baba",
+        "Taito_Yodobash1"
       ]
     }
   ],
@@ -712,98 +729,108 @@
       "cat": "GiGO（セガ系）",
       "name": "GiGO総本店",
       "handle": "GiGO_Sohonten",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 83,
       "cat": "GiGO（セガ系）",
       "name": "GiGO 北谷",
       "handle": "GiGO_chatan",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 84,
       "cat": "GiGO（セガ系）",
       "name": "GiGO 池袋１号館",
       "handle": "GiGO_Ikebukuro1",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 85,
       "cat": "GiGO（セガ系）",
       "name": "GiGO 諫早",
       "handle": "GiGO_Isahaya",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 86,
       "cat": "GiGO（セガ系）",
       "name": "GiGO 福岡天神",
       "handle": "GiGO_tenjin",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 87,
       "cat": "タイトーステーション",
       "name": "タイトーステーション 綾瀬店",
       "handle": "Taito_Ayase",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 88,
       "cat": "タイトーステーション",
       "name": "タイトーステーション 小田原シティーモール",
       "handle": "Taito_Citymall",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 89,
       "cat": "タイトーステーション",
       "name": "タイトーステーション 浜松店",
       "handle": "Taito_Hamamatsu",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 90,
       "cat": "タイトーステーション",
       "name": "タイトーステーション 祖師ヶ谷大蔵店",
       "handle": "Taito_Soshigaya",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 91,
       "cat": "タイトーステーション",
       "name": "タイトーステーション豊橋店",
       "handle": "Taito_Toyohashi",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 92,
       "cat": "タイトーステーション",
       "name": "タイトーＦステーション　イオン市川妙典店",
       "handle": "TFS_myouden",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 93,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション オリナス錦糸町店",
       "handle": "OlinasTfs",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 94,
       "cat": "タイトーステーション",
       "name": "タイトーステーション 高田馬場店",
       "handle": "Taito_baba",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 95,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション ヨドバシ博多店",
       "handle": "Taito_Yodobash1",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-06"
     },
     {
       "n": 96,
