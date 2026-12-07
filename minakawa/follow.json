@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 40,
+  "nextAt": 50,
   "history": [
     {
       "date": "2026-12-05",
@@ -35,6 +35,23 @@
         "tore2_miyazaki",
         "crane_oukoku",
         "ACEGAMEFIELD3"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "17:15",
+      "followers": 43,
+      "followed": [
+        "sanjo_i_crane",
+        "oca_kmi",
+        "CrapaTonami",
+        "GP_SHINSAIBASHI",
+        "hapipiland_1024",
+        "GECCHU_SAKAI",
+        "GP_kawagoe",
+        "crane_oukoku_sy",
+        "cca_nrt",
+        "Asobikuru_miku"
       ]
     }
   ],
@@ -204,70 +221,80 @@
       "cat": "クレーンゲーム専門店",
       "name": "iクレーン三条店│クレーンゲーム専門店",
       "handle": "sanjo_i_crane",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 22,
       "cat": "クレーンゲーム専門店",
       "name": "大阪クレーンエース 光明池店",
       "handle": "oca_kmi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 23,
       "cat": "クレーンゲーム専門店",
       "name": "クレーンパーク　クレパ砺波店",
       "handle": "CrapaTonami",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 24,
       "cat": "クレーンゲーム専門店",
       "name": "クレーンゲーム専門店ゲームパニック心斎橋",
       "handle": "GP_SHINSAIBASHI",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 25,
       "cat": "クレーンゲーム専門店",
       "name": "ハピピランド日向店（クレーンゲーム専門店）",
       "handle": "hapipiland_1024",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 26,
       "cat": "クレーンゲーム専門店",
       "name": "ゲッチュ堺店【クレーンゲーム専門店】",
       "handle": "GECCHU_SAKAI",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 27,
       "cat": "クレーンゲーム専門店",
       "name": "クレーンゲーム専門店 GAME PANIC川越店",
       "handle": "GP_kawagoe",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 28,
       "cat": "クレーンゲーム専門店",
       "name": "わくわくクレーンゲーム王国 新横浜店 -鬼滅の刃・フィギュアいっぱい-",
       "handle": "crane_oukoku_sy",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 29,
       "cat": "クレーンゲーム専門店",
       "name": "千葉クレーンエース 成東店",
       "handle": "cca_nrt",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 30,
       "cat": "クレーンゲーム専門店",
       "name": "ハンターズ堺三国ケ丘店【クレーンゲーム専門店】",
       "handle": "Asobikuru_miku",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-07"
     },
     {
       "n": 31,
