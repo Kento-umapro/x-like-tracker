@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 50,
+  "nextAt": 60,
   "history": [
     {
       "date": "2026-12-05",
@@ -52,6 +52,23 @@
         "crane_oukoku_sy",
         "cca_nrt",
         "Asobikuru_miku"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "06:15",
+      "followers": 51,
+      "followed": [
+        "helpAkiba",
+        "kingmart_12",
+        "ufo_shibata",
+        "ufo_niigata",
+        "Chibakan_Prize",
+        "otachu_ngk_p",
+        "matsukancrane",
+        "irumaplize",
+        "JoetsuPrize",
+        "GuruTateTorerun"
       ]
     }
   ],
@@ -301,14 +318,16 @@
       "cat": "クレーンゲーム専門店",
       "name": "クレーンゲーム専門店 Help",
       "handle": "helpAkiba",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 32,
       "cat": "クレーンゲーム専門店",
       "name": "キングマート＠クレーンゲーム専門店準備中",
       "handle": "kingmart_12",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 33,
@@ -322,56 +341,64 @@
       "cat": "クレーンゲーム専門店",
       "name": "i クレーン新発田店 クレーンゲームの聖地",
       "handle": "ufo_shibata",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 35,
       "cat": "ゲームセンター・店内コーナー",
       "name": "おたちゅう新潟本店クレーンゲームステーション",
       "handle": "ufo_niigata",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 36,
       "cat": "ゲームセンター・店内コーナー",
       "name": "千葉鑑定団酒々井店内クレーンゲームコーナー",
       "handle": "Chibakan_Prize",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 37,
       "cat": "ゲームセンター・店内コーナー",
       "name": "おたちゅう長岡店クレーンゲーム",
       "handle": "otachu_ngk_p",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 38,
       "cat": "ゲームセンター・店内コーナー",
       "name": "千葉鑑定団松戸店クレーンゲーム",
       "handle": "matsukancrane",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 39,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ぐるぐる大帝国入間店クレーンゲーム",
       "handle": "irumaplize",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 40,
       "cat": "ゲームセンター・店内コーナー",
       "name": "おたちゅう上越店クレーンゲームコーナー 高田公園から徒歩約5分",
       "handle": "JoetsuPrize",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 41,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ぐるぐる大帝国館林店クレーンゲーム",
       "handle": "GuruTateTorerun",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 42,

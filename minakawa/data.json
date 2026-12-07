@@ -761,7 +761,23 @@
           "f": 48
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "foryou": 80,
+      "following": 5,
+      "search": 0,
+      "followers": 51,
+      "followingCount": 70,
+      "runs": [
+        {
+          "t": "06:15",
+          "fy": 80,
+          "fl": 5,
+          "f": 51
+        }
+      ]
     }
   ],
-  "updated": "2026-12-07 22:29"
+  "updated": "2026-12-08 06:33"
 }
