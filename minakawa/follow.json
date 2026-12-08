@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 70,
+  "nextAt": 80,
   "history": [
     {
       "date": "2026-12-05",
@@ -86,6 +86,23 @@
         "funakan_UFO",
         "ufo_sado",
         "guruUshikuplize"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "22:15",
+      "followers": 74,
+      "followed": [
+        "gr2yamato_amuse",
+        "sinsekai_game",
+        "toretore_takeo",
+        "6adCJUJZSn71293",
+        "VIVAraki_",
+        "lemonde_sugamo",
+        "LemondeKomagata",
+        "tec_kawagoe",
+        "asobiya1go",
+        "gstagehamamachi"
       ]
     }
   ],
@@ -502,70 +519,80 @@
       "cat": "ゲームセンター・店内コーナー",
       "name": "ぐるぐる大帝国大和店 クレーンゲームコーナー",
       "handle": "gr2yamato_amuse",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 53,
       "cat": "ゲームセンター・店内コーナー",
       "name": "【公式】ベターラック 新世界本店『クレーンゲーム』",
       "handle": "sinsekai_game",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 54,
       "cat": "ゲームセンター・店内コーナー",
       "name": "マンガ倉庫武雄店クレーンゲーム",
       "handle": "toretore_takeo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 55,
       "cat": "ゲームセンター・店内コーナー",
       "name": "クレーンゲームフィールド（ファンキーポリス明石土山店）",
       "handle": "6adCJUJZSn71293",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 56,
       "cat": "ゲームセンター・店内コーナー",
       "name": "あそVIVA 阪急茨木店【ゲームセンター】",
       "handle": "VIVAraki_",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 57,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ル・モンド巣鴨＠ゲームセンター【公式】",
       "handle": "lemonde_sugamo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 58,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームセンター ル・モンド駒形",
       "handle": "LemondeKomagata",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 59,
       "cat": "ゲームセンター・店内コーナー",
       "name": "テクモピア川越店@ゲームセンター",
       "handle": "tec_kawagoe",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 60,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームセンター遊日屋 壱号店・弐号店",
       "handle": "asobiya1go",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 61,
       "cat": "ゲームセンター・店内コーナー",
       "name": "G-stage浜町＠青いピラミッドのゲームセンター",
       "handle": "gstagehamamachi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 62,
