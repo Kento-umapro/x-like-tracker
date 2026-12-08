@@ -764,10 +764,10 @@
     },
     {
       "date": "2026-12-08",
-      "foryou": 1120,
+      "foryou": 1200,
       "following": 152,
       "search": 0,
-      "followers": 64,
+      "followers": 66,
       "followingCount": 111,
       "runs": [
         {
@@ -853,9 +853,15 @@
           "fy": 80,
           "fl": 18,
           "f": 64
+        },
+        {
+          "t": "20:15",
+          "fy": 80,
+          "fl": 0,
+          "f": 66
         }
       ]
     }
   ],
-  "updated": "2026-12-08 19:33"
+  "updated": "2026-12-08 20:29"
 }
