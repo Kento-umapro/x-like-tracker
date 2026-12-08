@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 60,
+  "nextAt": 70,
   "history": [
     {
       "date": "2026-12-05",
@@ -69,6 +69,23 @@
         "irumaplize",
         "JoetsuPrize",
         "GuruTateTorerun"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "14:15",
+      "followers": 60,
+      "followed": [
+        "asobase_prize",
+        "mansou_k_amuse",
+        "ibakan_amuse",
+        "yachikan_amuse",
+        "yuukicranegame",
+        "toukanamuse",
+        "guru2_m_amuse",
+        "funakan_UFO",
+        "ufo_sado",
+        "guruUshikuplize"
       ]
     }
   ],
@@ -334,7 +351,7 @@
       "cat": "クレーンゲーム専門店",
       "name": "クレーンゲーム専門店 トレッタ",
       "handle": "iKaKYTXHP4raa6b",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 34,
@@ -405,70 +422,80 @@
       "cat": "ゲームセンター・店内コーナー",
       "name": "アソベース豊川店 クレーンゲーム",
       "handle": "asobase_prize",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 43,
       "cat": "ゲームセンター・店内コーナー",
       "name": "マンガ倉庫古賀店公式アミューズメント/クレーンゲーム/ガチャポン",
       "handle": "mansou_k_amuse",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 44,
       "cat": "ゲームセンター・店内コーナー",
       "name": "茨城鑑定団　神栖店【クレーンゲーム】",
       "handle": "ibakan_amuse",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 45,
       "cat": "ゲームセンター・店内コーナー",
       "name": "千葉鑑定団八千代店クレーンゲーム",
       "handle": "yachikan_amuse",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 46,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ぐるぐる大帝国結城店 クレーンゲーム",
       "handle": "yuukicranegame",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 47,
       "cat": "ゲームセンター・店内コーナー",
       "name": "千葉鑑定団東金店クレーンゲーム",
       "handle": "toukanamuse",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 48,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ぐるぐる大帝国三郷店クレーンゲーム",
       "handle": "guru2_m_amuse",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 49,
       "cat": "ゲームセンター・店内コーナー",
       "name": "千葉鑑定団船橋店　クレーンゲーム",
       "handle": "funakan_UFO",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 50,
       "cat": "ゲームセンター・店内コーナー",
       "name": "おたちゅう佐渡佐和田店　クレーンゲームコーナー",
       "handle": "ufo_sado",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 51,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ぐるぐる大帝国牛久店クレーンゲーム",
       "handle": "guruUshikuplize",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-08"
     },
     {
       "n": 52,
