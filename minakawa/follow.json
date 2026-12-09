@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 110,
+  "nextAt": 120,
   "history": [
     {
       "date": "2026-12-05",
@@ -154,6 +154,17 @@
         "OlinasTfs",
         "Taito_baba",
         "Taito_Yodobash1"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "06:15",
+      "followers": 118,
+      "followed": [
+        "Taito_Papillon",
+        "Taito_Tanuki",
+        "Taito_Mizo2",
+        "taito_f_joetsu"
       ]
     }
   ],
@@ -918,28 +929,32 @@
       "cat": "タイトーステーション",
       "name": "タイトーステーション 博多パピヨンプラザ",
       "handle": "Taito_Papillon",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-10"
     },
     {
       "n": 97,
       "cat": "タイトーステーション",
       "name": "タイトーステーション札幌狸小路店",
       "handle": "Taito_Tanuki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-10"
     },
     {
       "n": 98,
       "cat": "タイトーステーション",
       "name": "タイトーステーション 溝の口2号店",
       "handle": "Taito_Mizo2",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-10"
     },
     {
       "n": 99,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション上越店",
       "handle": "taito_f_joetsu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-10"
     },
     {
       "n": 100,
@@ -2353,7 +2368,10 @@
     "nenene_i1",
     "felixfbxn",
     "gNkQgOxjUmXRtkJ",
-    "ren__muscle"
+    "ren__muscle",
+    "ZentraAI0",
+    "ArdenAI07",
+    "lassetur_n"
   ],
   "followbackHistory": [
     {
@@ -2375,6 +2393,23 @@
         "dice_shirop",
         "ezc7sppk4",
         "gTPBzXtoAQ24155"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "06:15",
+      "handles": [
+        "beastman_jp",
+        "xsFG4cghdk62997",
+        "jyana01111452",
+        "Umapro_ryo",
+        "rpaka1125",
+        "kinukawa_2",
+        "gmaru7755",
+        "U5wGgfyJs31141",
+        "NIYAKKUMA5555",
+        "koko006343",
+        "ptx_003c_sp1"
       ]
     }
   ]
