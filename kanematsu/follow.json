@@ -2294,5 +2294,24 @@
       "handle": "MECHA_hisai",
       "status": "pending"
     }
+  ],
+  "followbackSkip": [
+    "makoshoji",
+    "Vinodjasana",
+    "bleuJ17"
+  ],
+  "followbackHistory": [
+    {
+      "date": "2026-12-09",
+      "slot": "22:45",
+      "handles": [
+        "cure_beauty2026",
+        "kacho_note",
+        "tg0936",
+        "syota_sensei",
+        "OgameCEO",
+        "inagaki_hq"
+      ]
+    }
   ]
 }
