@@ -224,7 +224,7 @@ function allDatesDesc(){
   for(const a of ACCOUNTS){ const s=store[a.key]; if(s) s.dates.forEach(d=>set.add(d)); }
   return [...set].sort((x,y)=> x<y?1:-1); // newest first
 }
-function last(arr,key){ // last non-null metric value for an account
+function last(key){ // latest day's metrics for an account
   const s=store[key]; if(!s) return null;
   for(let i=s.dates.length-1;i>=0;i--){ const v=s.byDate[s.dates[i]]; if(v) return {date:s.dates[i],...v}; }
   return null;
@@ -252,16 +252,20 @@ function renderCards(){
     const el=document.createElement('div'); el.className='card'; el.style.setProperty('--ac',a.accent);
     if(!s){ el.innerHTML=`<div class="nm">${a.label}</div><div class="err">読み込み失敗</div>`; host.appendChild(el); continue; }
     const lt=last(a.key);
+    // 最新の非null値（当日フォロワー未記録でも直近を表示）
+    let curFlw=null, todayDelta=null;
+    for(let i=s.dates.length-1;i>=0;i--){ const v=s.byDate[s.dates[i]]; if(v&&v.flw!=null){ curFlw=v.flw; break; } }
+    for(let i=s.dates.length-1;i>=0;i--){ const v=s.byDate[s.dates[i]]; if(v&&v.dflw!=null){ todayDelta=v.dflw; break; } }
     // 7-day sums
     const ds=s.dates.slice(-7);
     let likes7=0, flw7=0;
     ds.forEach(d=>{ const v=s.byDate[d]; if(v){ likes7+=v.likes||0; if(v.dflw!=null) flw7+=v.dflw; } });
     const todayLikes = lt? lt.likes : null;
-    const todayFlw = signed(lt? lt.dflw : null);
+    const todayFlw = signed(todayDelta);
     metricAccent=a.accent;
     el.innerHTML=`
       <div><div class="nm">${s.name}</div><div class="hd">@${s.handle}</div></div>
-      <div class="flw"><b>${fmt(lt?lt.flw:null)}</b><span>フォロワー</span></div>
+      <div class="flw"><b>${fmt(curFlw)}</b><span>フォロワー</span></div>
       <div class="kv">
         <div><span class="t">今日の増減</span><span class="chip ${todayFlw.c}">${todayFlw.t}</span></div>
         <div><span class="t">今日のいいね</span><span class="v">${fmt(todayLikes)}</span></div>
