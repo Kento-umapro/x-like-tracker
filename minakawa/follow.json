@@ -2348,5 +2348,34 @@
       "handle": "MECHA_hisai",
       "status": "pending"
     }
+  ],
+  "followbackSkip": [
+    "nenene_i1",
+    "felixfbxn",
+    "gNkQgOxjUmXRtkJ",
+    "ren__muscle"
+  ],
+  "followbackHistory": [
+    {
+      "date": "2026-12-09",
+      "slot": "22:15",
+      "handles": [
+        "quake_staff7",
+        "yuuna_cosgame",
+        "nakamotodaisuki",
+        "nec17092942",
+        "sakura_kurioshi",
+        "TomoCamp555",
+        "katchan_tred",
+        "NeroTsugaru",
+        "dandy_j_",
+        "dice_pokego",
+        "Lc2808_baseball",
+        "0324_yaleyale",
+        "dice_shirop",
+        "ezc7sppk4",
+        "gTPBzXtoAQ24155"
+      ]
+    }
   ]
 }
