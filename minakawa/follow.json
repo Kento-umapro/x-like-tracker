@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 90,
+  "nextAt": 100,
   "history": [
     {
       "date": "2026-12-05",
@@ -120,6 +120,23 @@
         "amuse_yorozuya",
         "otakaratendoufo",
         "UFO03641028"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "15:15",
+      "followers": 90,
+      "followed": [
+        "hachioujicrane",
+        "tsuruokaprize",
+        "mokkaidou",
+        "toruru_himejix",
+        "GENDA_GiGO",
+        "GiGO_nakama",
+        "GiGO_Kanayama",
+        "GiGO_kabukicho",
+        "GiGO_Akiba_5",
+        "GiGO_Sasashima"
       ]
     }
   ],
@@ -696,70 +713,80 @@
       "cat": "ゲームセンター・店内コーナー",
       "name": "ぐるぐる大帝国八王子店クレーンゲーム",
       "handle": "hachioujicrane",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 73,
       "cat": "ゲームセンター・店内コーナー",
       "name": "おたちゅう鶴岡店クレーンゲームコーナー",
       "handle": "tsuruokaprize",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 74,
       "cat": "ゲームセンター・店内コーナー",
       "name": "”もっかい堂”子供が、かがやくゲームセンター",
       "handle": "mokkaidou",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 75,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームセンター・とるる【公式】",
       "handle": "toruru_himejix",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 76,
       "cat": "GiGO（セガ系）",
       "name": "GiGOグループのお店 公式",
       "handle": "GENDA_GiGO",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 77,
       "cat": "GiGO（セガ系）",
       "name": "GiGO中間",
       "handle": "GiGO_nakama",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 78,
       "cat": "GiGO（セガ系）",
       "name": "GiGO 金山",
       "handle": "GiGO_Kanayama",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 79,
       "cat": "GiGO（セガ系）",
       "name": "GiGO 新宿歌舞伎町",
       "handle": "GiGO_kabukicho",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 80,
       "cat": "GiGO（セガ系）",
       "name": "GiGO 秋葉原5号館",
       "handle": "GiGO_Akiba_5",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 81,
       "cat": "GiGO（セガ系）",
       "name": "GiGO マーケットスクエアささしま",
       "handle": "GiGO_Sasashima",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-09"
     },
     {
       "n": 82,
