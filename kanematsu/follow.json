@@ -2298,7 +2298,8 @@
   "followbackSkip": [
     "makoshoji",
     "Vinodjasana",
-    "bleuJ17"
+    "bleuJ17",
+    "ThomasOyxxx"
   ],
   "followbackHistory": [
     {
@@ -2311,6 +2312,13 @@
         "syota_sensei",
         "OgameCEO",
         "inagaki_hq"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "06:45",
+      "handles": [
+        "minid708"
       ]
     }
   ]
