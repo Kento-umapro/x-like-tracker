@@ -6611,11 +6611,11 @@
     },
     {
       "date": "2026-12-09",
-      "foryou": 120,
+      "foryou": 180,
       "following": 0,
-      "search": 60,
-      "followers": 446,
-      "followingCount": 513,
+      "search": 90,
+      "followers": 448,
+      "followingCount": 515,
       "runs": [
         {
           "t": "07:52",
@@ -6632,9 +6632,17 @@
           "s": 30,
           "q": "建設業・AI",
           "f": 446
+        },
+        {
+          "t": "09:51",
+          "fy": 60,
+          "fl": 0,
+          "s": 30,
+          "q": "建設業・AI",
+          "f": 448
         }
       ]
     }
   ],
-  "updated": "2026-12-09 08:49"
+  "updated": "2026-12-09 09:51"
 }
