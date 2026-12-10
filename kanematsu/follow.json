@@ -2336,6 +2336,13 @@
         "toretoresouko17",
         "natsutosozo"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "12:45",
+      "handles": [
+        "sora_npc_life"
+      ]
     }
   ]
 }
