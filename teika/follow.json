@@ -1,1 +1,12 @@
-{"followbackSkip":[],"followbackHistory":[]}
+{
+  "followbackSkip": [],
+  "followbackHistory": [
+    {
+      "date": "2026-12-11",
+      "slot": "11:30",
+      "handles": [
+        "turquoise_inc"
+      ]
+    }
+  ]
+}
