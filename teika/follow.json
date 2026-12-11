@@ -1,6 +1,7 @@
 {
   "followbackSkip": [
-    "sakuluck01"
+    "sakuluck01",
+    "dice_tcg"
   ],
   "followbackHistory": [
     {
@@ -23,6 +24,13 @@
       "slot": "18:40",
       "handles": [
         "dice_pokego"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "19:40",
+      "handles": [
+        "Hyottoko_Megane"
       ]
     }
   ]
