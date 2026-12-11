@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 150,
+  "nextAt": 160,
   "history": [
     {
       "date": "2026-12-05",
@@ -213,6 +213,23 @@
         "Taito_Noichi",
         "tfs_mukogaoka",
         "tfs_izumi"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "14:20",
+      "followers": 151,
+      "followed": [
+        "tfs_akashi",
+        "tfs_daimonchou",
+        "tfs_takasakiopa",
+        "tfs_hamakita",
+        "TaitoFS_bunji",
+        "TFS_naraekimae",
+        "taitomitominami",
+        "TFS_shinmatsudo",
+        "tfs_wakayama",
+        "Taito_mitoyo"
       ]
     }
   ],
@@ -1239,70 +1256,80 @@
       "cat": "タイトーステーション",
       "name": "タイトーF ステーションアスピア明石店",
       "handle": "tfs_akashi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 130,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション大宮大門町店",
       "handle": "tfs_daimonchou",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 131,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 高崎オーパ店",
       "handle": "tfs_takasakiopa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 132,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション プレ葉浜北店",
       "handle": "tfs_hamakita",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 133,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 国分寺店",
       "handle": "TaitoFS_bunji",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 134,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 奈良駅前三条通店",
       "handle": "TFS_naraekimae",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 135,
       "cat": "タイトーステーション",
       "name": "タイトーＦステーションイオンタウン水戸南",
       "handle": "taitomitominami",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 136,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション イオン新松戸店",
       "handle": "TFS_shinmatsudo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 137,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション和歌山店",
       "handle": "tfs_wakayama",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 138,
       "cat": "タイトーステーション",
       "name": "タイトーFステーションゆめタウン三豊店",
       "handle": "Taito_mitoyo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 139,
@@ -2457,7 +2484,8 @@
     "y_takenaka0525",
     "false_notfound",
     "soccer_stalaa",
-    "kabu_marukyu"
+    "kabu_marukyu",
+    "SvU5VXOL7m3jtnh"
   ],
   "followbackHistory": [
     {
@@ -2548,6 +2576,15 @@
       "slot": "12:15",
       "handles": [
         "98pvb"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "14:20",
+      "handles": [
+        "1988hiroki0114",
+        "qrojd",
+        "medousa1969"
       ]
     }
   ]
