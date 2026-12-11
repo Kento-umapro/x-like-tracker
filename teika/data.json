@@ -4,11 +4,11 @@
   "days": [
     {
       "date": "2026-12-11",
-      "foryou": 400,
-      "following": 5,
-      "search": 150,
-      "followers": 4,
-      "followingCount": 3,
+      "foryou": 480,
+      "following": 7,
+      "search": 170,
+      "followers": 5,
+      "followingCount": 4,
       "runs": [
         {
           "t": "11:30",
@@ -86,9 +86,20 @@
             "新幹線": 10
           },
           "f": 4
+        },
+        {
+          "t": "18:40",
+          "fy": 80,
+          "fl": 2,
+          "s": 20,
+          "qs": {
+            "グリーン車": 10,
+            "新幹線": 10
+          },
+          "f": 5
         }
       ]
     }
   ],
-  "updated": "2026-12-11 18:00"
+  "updated": "2026-12-11 18:53"
 }

@@ -17,6 +17,13 @@
         "Ukyo1251",
         "jutaku_syokunin"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "18:40",
+      "handles": [
+        "dice_pokego"
+      ]
     }
   ]
 }
