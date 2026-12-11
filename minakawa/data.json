@@ -1012,11 +1012,11 @@
     },
     {
       "date": "2026-12-11",
-      "foryou": 1036,
-      "following": 242,
+      "foryou": 1116,
+      "following": 243,
       "search": 0,
-      "followers": 159,
-      "followingCount": 276,
+      "followers": 161,
+      "followingCount": 288,
       "runs": [
         {
           "t": "09:15",
@@ -1096,9 +1096,15 @@
           "fy": 76,
           "fl": 20,
           "f": 159
+        },
+        {
+          "t": "22:20",
+          "fy": 80,
+          "fl": 1,
+          "f": 161
         }
       ]
     }
   ],
-  "updated": "2026-12-11 21:44"
+  "updated": "2026-12-11 22:35"
 }
