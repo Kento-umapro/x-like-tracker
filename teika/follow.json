@@ -1,11 +1,21 @@
 {
-  "followbackSkip": [],
+  "followbackSkip": [
+    "sakuluck01"
+  ],
   "followbackHistory": [
     {
       "date": "2026-12-11",
       "slot": "11:30",
       "handles": [
         "turquoise_inc"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "17:40",
+      "handles": [
+        "Ukyo1251",
+        "jutaku_syokunin"
       ]
     }
   ]
