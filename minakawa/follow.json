@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 140,
+  "nextAt": 150,
   "history": [
     {
       "date": "2026-12-05",
@@ -199,6 +199,20 @@
         "tfs_kawagoe",
         "tfs_kobe",
         "Taito_Ariomatsu"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "09:15",
+      "followers": 141,
+      "followed": [
+        "Taito_M_Osawa",
+        "tfs_hachinohe",
+        "tfs_nanki",
+        "Taito_Settsu",
+        "Taito_Noichi",
+        "tfs_mukogaoka",
+        "tfs_izumi"
       ]
     }
   ],
@@ -1162,56 +1176,63 @@
       "cat": "タイトーステーション",
       "name": "タイトーFステーション南大沢店",
       "handle": "Taito_M_Osawa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 122,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 八戸店",
       "handle": "tfs_hachinohe",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 123,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション イオンモール高の原店",
       "handle": "TFS_Takanohara",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 124,
       "cat": "タイトーステーション",
       "name": "タイトーＦステーションオークワ南紀店",
       "handle": "tfs_nanki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 125,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション　イオンフードスタイル摂津富田店",
       "handle": "Taito_Settsu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 126,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 野市店",
       "handle": "Taito_Noichi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 127,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 向ヶ丘遊園店",
       "handle": "tfs_mukogaoka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 128,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション ニシムタ出水店",
       "handle": "tfs_izumi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-11"
     },
     {
       "n": 129,
@@ -2430,7 +2451,10 @@
     "BeliaFloy90845",
     "Tomoki87ohisama",
     "minid708",
-    "AltheaMela30632"
+    "AltheaMela30632",
+    "wicnases",
+    "ElmaLyn26763",
+    "y_takenaka0525"
   ],
   "followbackHistory": [
     {
@@ -2489,6 +2513,19 @@
       "handles": [
         "7nanairo_rose",
         "k_ak_ak_akkk"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "09:15",
+      "handles": [
+        "Tsunoda_Entre",
+        "MASATO__515",
+        "Gauron500",
+        "sasapanda_2025",
+        "jinjinjin1103",
+        "buo11august",
+        "nagisakun10055"
       ]
     }
   ]
