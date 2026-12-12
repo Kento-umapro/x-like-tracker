@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 170,
+  "nextAt": 180,
   "history": [
     {
       "date": "2026-12-05",
@@ -247,6 +247,21 @@
         "tfs_fujinomiya",
         "tfs_himeji2",
         "F37217309"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "15:20",
+      "followers": 172,
+      "followed": [
+        "tfs_askgcom1",
+        "Taito_Rinku",
+        "tfs_bando",
+        "TFStokushige",
+        "TFS_Minatogawa",
+        "TFSbeppu",
+        "TFS_tokushige",
+        "Taito_gakuen"
       ]
     }
   ],
@@ -1433,56 +1448,64 @@
       "cat": "タイトーステーション",
       "name": "タイトーFステーション足利コムファースト店",
       "handle": "tfs_askgcom1",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 150,
       "cat": "タイトーステーション",
       "name": "タイトーFステーションりんくうシークル店1号店",
       "handle": "Taito_Rinku",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 151,
       "cat": "タイトーステーション",
       "name": "タイトーFステーションヨークタウン坂東店",
       "handle": "tfs_bando",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 152,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション徳重店",
       "handle": "TFStokushige",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 153,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション ダイエー湊川店",
       "handle": "TFS_Minatogawa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 154,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション別府店",
       "handle": "TFSbeppu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 155,
       "cat": "タイトーステーション",
       "name": "タイトーFステーションヒルズウォーク徳重",
       "handle": "TFS_tokushige",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 156,
       "cat": "タイトーステーション",
       "name": "タイトーＦステーション イオンフードスタイル神戸学園店",
       "handle": "Taito_gakuen",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 157,
@@ -2513,7 +2536,10 @@
     "soccer_stalaa",
     "kabu_marukyu",
     "SvU5VXOL7m3jtnh",
-    "haisinshadayon"
+    "haisinshadayon",
+    "pokepara_tohoku",
+    "TomikoMary62301",
+    "ZoraidaNat64564"
   ],
   "followbackHistory": [
     {
@@ -2668,6 +2694,19 @@
       "handles": [
         "aeumjg",
         "ijpw39391"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "15:20",
+      "handles": [
+        "garigarichefcat",
+        "taikichi7777",
+        "kktabo",
+        "iuta22",
+        "Yummyrecipes153",
+        "matsusen4132",
+        "ramin107070"
       ]
     }
   ]
