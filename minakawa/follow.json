@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 180,
+  "nextAt": 190,
   "history": [
     {
       "date": "2026-12-05",
@@ -262,6 +262,23 @@
         "TFSbeppu",
         "TFS_tokushige",
         "Taito_gakuen"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "19:20",
+      "followers": 180,
+      "followed": [
+        "Taito_Merx",
+        "taito_f_miyuki",
+        "crane_game_park",
+        "machidajorna",
+        "ROUND1_AMPRIZE",
+        "r1_y_nishi",
+        "r1_fuji",
+        "Round1_official",
+        "r1_fukuoka",
+        "r1_susukino"
       ]
     }
   ],
@@ -1512,70 +1529,80 @@
       "cat": "タイトーステーション",
       "name": "タイトーＦステーション 山口メルクス店",
       "handle": "Taito_Merx",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 158,
       "cat": "タイトーステーション",
       "name": "タイトーFステーションゆめタウンみゆき店",
       "handle": "taito_f_miyuki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 159,
       "cat": "ラウンドワン",
       "name": "ラウンドワン クレーンゲームパーク調布駅前店",
       "handle": "crane_game_park",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 160,
       "cat": "ラウンドワン",
       "name": "ラウンドワン　クレーンゲームパーク町田ジョルナ店",
       "handle": "machidajorna",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 161,
       "cat": "ラウンドワン",
       "name": "ラウンドワンアミューズメント［公式］",
       "handle": "ROUND1_AMPRIZE",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 162,
       "cat": "ラウンドワン",
       "name": "ラウンドワン横浜駅西口店",
       "handle": "r1_y_nishi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 163,
       "cat": "ラウンドワン",
       "name": "ラウンドワン 富士店",
       "handle": "r1_fuji",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 164,
       "cat": "ラウンドワン",
       "name": "【公式】ラウンドワン",
       "handle": "Round1_official",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 165,
       "cat": "ラウンドワン",
       "name": "ラウンドワン福岡天神店",
       "handle": "r1_fukuoka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 166,
       "cat": "ラウンドワン",
       "name": "ラウンドワン札幌すすきの店",
       "handle": "r1_susukino",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-12"
     },
     {
       "n": 167,
@@ -2723,6 +2750,14 @@
         "HippoCo_Guitars",
         "sjmgadm",
         "tkimura89186174"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "19:20",
+      "handles": [
+        "Mello2ndStudio",
+        "Itte_Kaeri"
       ]
     }
   ]
