@@ -8089,11 +8089,11 @@
     },
     {
       "date": "2026-12-12",
-      "foryou": 600,
-      "following": 200,
+      "foryou": 675,
+      "following": 225,
       "search": 0,
       "followers": 1122,
-      "followingCount": 1108,
+      "followingCount": 1107,
       "likesReceived": 0,
       "runs": [
         {
@@ -8143,9 +8143,15 @@
           "fy": 75,
           "fl": 25,
           "f": 1122
+        },
+        {
+          "t": "16:08",
+          "fy": 75,
+          "fl": 25,
+          "f": 1122
         }
       ]
     }
   ],
-  "updated": "2026-12-12 15:09"
+  "updated": "2026-12-12 16:08"
 }
