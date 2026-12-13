@@ -244,11 +244,11 @@
     },
     {
       "date": "2026-12-13",
-      "foryou": 480,
-      "following": 42,
-      "search": 120,
-      "followers": 40,
-      "followingCount": 36,
+      "foryou": 560,
+      "following": 52,
+      "search": 140,
+      "followers": 41,
+      "followingCount": 37,
       "runs": [
         {
           "t": "10:40",
@@ -315,9 +315,20 @@
             "新幹線": 10
           },
           "f": 40
+        },
+        {
+          "t": "16:40",
+          "fy": 80,
+          "fl": 10,
+          "s": 20,
+          "qs": {
+            "グリーン車": 10,
+            "新幹線": 10
+          },
+          "f": 41
         }
       ]
     }
   ],
-  "updated": "2026-12-13 15:54"
+  "updated": "2026-12-13 16:53"
 }
