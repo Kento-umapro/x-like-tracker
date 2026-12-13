@@ -2598,7 +2598,9 @@
     "1000000000JPY",
     "DolonusNFT",
     "nihonpatriot",
-    "Sakura200300_"
+    "Sakura200300_",
+    "fxmasa_dashin",
+    "0x_nation"
   ],
   "followbackHistory": [
     {
@@ -2825,6 +2827,14 @@
       "handles": [
         "shiori_hibi_",
         "htest001"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "13:20",
+      "handles": [
+        "acaciadot77",
+        "fiwwVFqzyOSyo6n"
       ]
     }
   ]
