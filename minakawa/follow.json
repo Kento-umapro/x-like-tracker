@@ -2597,7 +2597,8 @@
     "Ryokan_Taipei",
     "1000000000JPY",
     "DolonusNFT",
-    "nihonpatriot"
+    "nihonpatriot",
+    "Sakura200300_"
   ],
   "followbackHistory": [
     {
@@ -2816,6 +2817,14 @@
       "slot": "11:20",
       "handles": [
         "gaudivita"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "12:20",
+      "handles": [
+        "shiori_hibi_",
+        "htest001"
       ]
     }
   ]
