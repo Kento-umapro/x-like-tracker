@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 120,
+  "nextAt": 130,
   "history": [
     {
       "date": "2026-12-02",
@@ -137,6 +137,23 @@
         "Taito_Tonda",
         "tfs_himeji",
         "Taito_Morioka"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "13:00",
+      "followers": 120,
+      "followed": [
+        "tfs_utsunomiya",
+        "tfs_kawagoe",
+        "tfs_kobe",
+        "Taito_Ariomatsu",
+        "Taito_M_Osawa",
+        "tfs_hachinohe",
+        "tfs_nanki",
+        "Taito_Settsu",
+        "Taito_Noichi",
+        "tfs_mukogaoka"
       ]
     }
   ],
@@ -1031,84 +1048,94 @@
       "cat": "タイトーステーション",
       "name": "タイトーステーション イオンモール銚子店",
       "handle": "Taito_Choshi",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 117,
       "cat": "タイトーステーション",
       "name": "タイトーＦステーショントナリエ宇都宮",
       "handle": "tfs_utsunomiya",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 118,
       "cat": "タイトーステーション",
       "name": "タイトーＦステーションクレアモール川越店",
       "handle": "tfs_kawagoe",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 119,
       "cat": "タイトーステーション",
       "name": "タイトーFステーションHAT神戸店",
       "handle": "tfs_kobe",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 120,
       "cat": "タイトーステーション",
       "name": "タイトーステーション アリオ松本店",
       "handle": "Taito_Ariomatsu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 121,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション南大沢店",
       "handle": "Taito_M_Osawa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 122,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 八戸店",
       "handle": "tfs_hachinohe",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 123,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション イオンモール高の原店",
       "handle": "TFS_Takanohara",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 124,
       "cat": "タイトーステーション",
       "name": "タイトーＦステーションオークワ南紀店",
       "handle": "tfs_nanki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 125,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション　イオンフードスタイル摂津富田店",
       "handle": "Taito_Settsu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 126,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 野市店",
       "handle": "Taito_Noichi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 127,
       "cat": "タイトーステーション",
       "name": "タイトーFステーション 向ヶ丘遊園店",
       "handle": "tfs_mukogaoka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-13"
     },
     {
       "n": 128,
@@ -2329,7 +2356,8 @@
     "ThomasOyxxx",
     "market_girls_jp",
     "TOOORUat",
-    "Jdj5VLZbsB21682"
+    "Jdj5VLZbsB21682",
+    "74l7l"
   ],
   "followbackHistory": [
     {
