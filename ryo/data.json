@@ -7892,8 +7892,8 @@
     },
     {
       "date": "2026-12-13",
-      "foryou": 816,
-      "following": 275,
+      "foryou": 891,
+      "following": 300,
       "search": 0,
       "followers": 932,
       "followingCount": null,
@@ -7964,9 +7964,15 @@
           "fy": 75,
           "fl": 25,
           "f": 932
+        },
+        {
+          "t": "19:20",
+          "fy": 75,
+          "fl": 25,
+          "f": 932
         }
       ]
     }
   ],
-  "updated": "2026-12-13 18:30"
+  "updated": "2026-12-13 19:31"
 }
