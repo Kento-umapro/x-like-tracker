@@ -2877,6 +2877,13 @@
       "handles": [
         "BEEPRS_G"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "17:20",
+      "handles": [
+        "Tj_re_bell"
+      ]
     }
   ]
 }
