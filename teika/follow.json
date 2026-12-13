@@ -1,7 +1,10 @@
 {
   "followbackSkip": [
     "sakuluck01",
-    "dice_tcg"
+    "dice_tcg",
+    "KateMerily99768",
+    "BreanneSon31346",
+    "ChayaDalil51609"
   ],
   "followbackHistory": [
     {
@@ -98,6 +101,17 @@
       "handles": [
         "niwasedashika",
         "seshimo_tv"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "10:40",
+      "handles": [
+        "rokiaBlue",
+        "inotarou_tanba",
+        "otokupengin",
+        "kojika0429",
+        "daisuketakaesu"
       ]
     }
   ]
