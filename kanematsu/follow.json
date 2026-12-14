@@ -2361,7 +2361,8 @@
     "ebook021",
     "d_jisin_support",
     "fobees_x",
-    "nihonpatriot"
+    "nihonpatriot",
+    "gtddmx"
   ],
   "followbackHistory": [
     {
@@ -2490,6 +2491,13 @@
       "slot": "16:00",
       "handles": [
         "tora_March22"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "13:00",
+      "handles": [
+        "daikokuya_urawa"
       ]
     }
   ]
