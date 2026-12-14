@@ -1617,20 +1617,26 @@
     },
     {
       "date": "2026-12-15",
-      "foryou": 50,
-      "following": 20,
+      "foryou": 100,
+      "following": 40,
       "search": 0,
-      "followers": 135,
-      "followingCount": 257,
+      "followers": 138,
+      "followingCount": 260,
       "runs": [
         {
           "t": "06:00",
           "fy": 50,
           "fl": 20,
           "f": 135
+        },
+        {
+          "t": "08:00",
+          "fy": 50,
+          "fl": 20,
+          "f": 138
         }
       ]
     }
   ],
-  "updated": "2026-12-15 06:12"
+  "updated": "2026-12-15 08:10"
 }
