@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 220,
+  "nextAt": 230,
   "history": [
     {
       "date": "2026-12-05",
@@ -330,6 +330,23 @@
         "r1_ooita",
         "r1_souka",
         "r1_kurihasi"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "10:20",
+      "followers": 220,
+      "followed": [
+        "r1_fukusima",
+        "round1_sendaiiz",
+        "r1_warabi",
+        "r1_hanaten",
+        "r1_moriguchi",
+        "r1_kounosu",
+        "r1_kishiwada",
+        "r1_takachaya",
+        "r1_dctokyoplaza",
+        "r1_murayama"
       ]
     }
   ],
@@ -1900,70 +1917,80 @@
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム福島店",
       "handle": "r1_fukusima",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 198,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム仙台泉店",
       "handle": "round1_sendaiiz",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 199,
       "cat": "ラウンドワン",
       "name": "ラウンドワンわらび店",
       "handle": "r1_warabi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 200,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム城東放出店",
       "handle": "r1_hanaten",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 201,
       "cat": "ラウンドワン",
       "name": "ラウンドワン守口店",
       "handle": "r1_moriguchi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 202,
       "cat": "ラウンドワン",
       "name": "ラウンドワンさいたま・鴻巣店",
       "handle": "r1_kounosu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 203,
       "cat": "ラウンドワン",
       "name": "ラウンドワン岸和田店",
       "handle": "r1_kishiwada",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 204,
       "cat": "ラウンドワン",
       "name": "ラウンドワン津・高茶屋店",
       "handle": "r1_takachaya",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 205,
       "cat": "ラウンドワン",
       "name": "【公式】ラウンドワンスタジアムダイバーシティ東京プラザ店",
       "handle": "r1_dctokyoplaza",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 206,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム 武蔵村山店",
       "handle": "r1_murayama",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 207,
@@ -2958,6 +2985,14 @@
       "handles": [
         "zjianyuan510",
         "pjtu57"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "10:20",
+      "handles": [
+        "jawaniigata",
+        "uosan_fishing"
       ]
     }
   ]
