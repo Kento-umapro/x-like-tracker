@@ -7316,11 +7316,11 @@
     },
     {
       "date": "2026-12-14",
-      "foryou": 420,
+      "foryou": 480,
       "following": 0,
-      "search": 210,
-      "followers": 476,
-      "followingCount": 536,
+      "search": 240,
+      "followers": 477,
+      "followingCount": 537,
       "runs": [
         {
           "t": "07:53",
@@ -7377,9 +7377,17 @@
           "s": 30,
           "q": "図面・CAD",
           "f": 476
+        },
+        {
+          "t": "14:51",
+          "fy": 60,
+          "fl": 0,
+          "s": 30,
+          "q": "図面・CAD",
+          "f": 477
         }
       ]
     }
   ],
-  "updated": "2026-12-14 13:51"
+  "updated": "2026-12-14 14:51"
 }
