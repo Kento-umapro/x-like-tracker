@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 230,
+  "nextAt": 240,
   "history": [
     {
       "date": "2026-12-05",
@@ -347,6 +347,23 @@
         "r1_takachaya",
         "r1_dctokyoplaza",
         "r1_murayama"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "20:20",
+      "followers": 235,
+      "followed": [
+        "r1_kamisato",
+        "r1_h_yodo",
+        "r1_r_izumi",
+        "r1_takatsu",
+        "r1_hirakata",
+        "r1_ichiharaten",
+        "r1_yachiyo",
+        "r1nagano",
+        "r1_amagasaki",
+        "r1_takarazuka"
       ]
     }
   ],
@@ -1997,70 +2014,80 @@
       "cat": "ラウンドワン",
       "name": "ラウンドワンさいたま・上里店",
       "handle": "r1_kamisato",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 208,
       "cat": "ラウンドワン",
       "name": "ラウンドワン東淀川店",
       "handle": "r1_h_yodo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 209,
       "cat": "ラウンドワン",
       "name": "ラウンドワンららぽーと和泉店",
       "handle": "r1_r_izumi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 210,
       "cat": "ラウンドワン",
       "name": "ラウンドワン高津店",
       "handle": "r1_takatsu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 211,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム枚方店",
       "handle": "r1_hirakata",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 212,
       "cat": "ラウンドワン",
       "name": "ラウンドワン市原店",
       "handle": "r1_ichiharaten",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 213,
       "cat": "ラウンドワン",
       "name": "ラウンドワン八千代村上店",
       "handle": "r1_yachiyo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 214,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム長野店",
       "handle": "r1nagano",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 215,
       "cat": "ラウンドワン",
       "name": "ラウンドワン尼崎店",
       "handle": "r1_amagasaki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 216,
       "cat": "ラウンドワン",
       "name": "ラウンドワン宝塚店",
       "handle": "r1_takarazuka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-14"
     },
     {
       "n": 217,
@@ -2687,7 +2714,9 @@
     "jewel_soudan",
     "BrianaHoffa",
     "boolink",
-    "ShemikaCon33051"
+    "ShemikaCon33051",
+    "JBL0297",
+    "aqbdegozai"
   ],
   "followbackHistory": [
     {
@@ -3033,6 +3062,16 @@
       "slot": "19:20",
       "handles": [
         "zannenknegative"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "20:20",
+      "handles": [
+        "kymoonji",
+        "333too3",
+        "QpitUsa55547",
+        "Phenick_origin"
       ]
     }
   ]
