@@ -8303,10 +8303,10 @@
     },
     {
       "date": "2026-12-14",
-      "foryou": 300,
-      "following": 100,
+      "foryou": 330,
+      "following": 125,
       "search": 0,
-      "followers": 1134,
+      "followers": 1132,
       "followingCount": 1113,
       "likesReceived": 0,
       "runs": [
@@ -8333,9 +8333,15 @@
           "fy": 75,
           "fl": 25,
           "f": 1134
+        },
+        {
+          "t": "12:05",
+          "fy": 30,
+          "fl": 25,
+          "f": 1132
         }
       ]
     }
   ],
-  "updated": "2026-12-14 11:09"
+  "updated": "2026-12-14 12:05"
 }
