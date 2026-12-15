@@ -1378,7 +1378,7 @@
       "foryou": 730,
       "following": 180,
       "search": 0,
-      "followers": 252,
+      "followers": 253,
       "followingCount": 445,
       "runs": [
         {
@@ -1441,9 +1441,16 @@
           "fl": 0,
           "f": 252,
           "w": 1
+        },
+        {
+          "t": "16:20",
+          "fy": 0,
+          "fl": 0,
+          "f": 253,
+          "w": 1
         }
       ]
     }
   ],
-  "updated": "2026-12-15 15:26"
+  "updated": "2026-12-15 16:25"
 }
