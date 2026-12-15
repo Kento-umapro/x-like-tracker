@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 260,
+  "nextAt": 270,
   "history": [
     {
       "date": "2026-12-05",
@@ -398,6 +398,23 @@
         "namco_tsurumi",
         "namco_wcsapporo",
         "namco_nagasaki"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "08:20",
+      "followers": 260,
+      "followed": [
+        "namco_tsukuba",
+        "namco_nagoyaDom",
+        "namco_rasora",
+        "namco_urasoe",
+        "namco_momochi",
+        "namco_kitatoda",
+        "namco_wasada",
+        "namco_ube",
+        "namco_atsuta",
+        "namco_saku"
       ]
     }
   ],
@@ -2295,70 +2312,80 @@
       "cat": "namco",
       "name": "namco iiasつくば店",
       "handle": "namco_tsukuba",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 239,
       "cat": "namco",
       "name": "namcoイオンモール ナゴヤドーム前店",
       "handle": "namco_nagoyaDom",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 240,
       "cat": "namco",
       "name": "namcoラソラ札幌店",
       "handle": "namco_rasora",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 241,
       "cat": "namco",
       "name": "namcoサンエー浦添西海岸パルコシティ店",
       "handle": "namco_urasoe",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 242,
       "cat": "namco",
       "name": "namcoマークイズ福岡ももち店",
       "handle": "namco_momochi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 243,
       "cat": "namco",
       "name": "namcoイオンモール北戸田店",
       "handle": "namco_kitatoda",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 244,
       "cat": "namco",
       "name": "namcoトキハわさだタウン店",
       "handle": "namco_wasada",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 245,
       "cat": "namco",
       "name": "namcoフジグラン宇部店",
       "handle": "namco_ube",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 246,
       "cat": "namco",
       "name": "namcoイオンモール熱田店",
       "handle": "namco_atsuta",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 247,
       "cat": "namco",
       "name": "namcoイオンモール佐久平店",
       "handle": "namco_saku",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-16"
     },
     {
       "n": 248,
@@ -3214,6 +3241,14 @@
       "handles": [
         "dragonngt",
         "back_ground_man"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "08:20",
+      "handles": [
+        "M0M0O14",
+        "KMP5707"
       ]
     }
   ]
