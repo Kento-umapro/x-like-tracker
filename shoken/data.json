@@ -7438,11 +7438,11 @@
     },
     {
       "date": "2026-12-15",
-      "foryou": 720,
+      "foryou": 780,
       "following": 0,
-      "search": 353,
-      "followers": 484,
-      "followingCount": 542,
+      "search": 383,
+      "followers": 485,
+      "followingCount": 543,
       "runs": [
         {
           "t": "07:54",
@@ -7539,9 +7539,17 @@
           "s": 30,
           "q": "建設業・AI",
           "f": 484
+        },
+        {
+          "t": "19:52",
+          "fy": 60,
+          "fl": 0,
+          "s": 30,
+          "q": "建設業・AI",
+          "f": 485
         }
       ]
     }
   ],
-  "updated": "2026-12-15 18:50"
+  "updated": "2026-12-15 19:52"
 }
