@@ -1378,7 +1378,7 @@
       "foryou": 810,
       "following": 200,
       "search": 0,
-      "followers": 254,
+      "followers": 255,
       "followingCount": 446,
       "runs": [
         {
@@ -1458,5 +1458,5 @@
       ]
     }
   ],
-  "updated": "2026-12-15 17:33"
+  "updated": "2026-12-15 18:24"
 }
