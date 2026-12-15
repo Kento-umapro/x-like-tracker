@@ -1375,11 +1375,11 @@
     },
     {
       "date": "2026-12-15",
-      "foryou": 890,
-      "following": 220,
+      "foryou": 970,
+      "following": 238,
       "search": 0,
-      "followers": 254,
-      "followingCount": 447,
+      "followers": 255,
+      "followingCount": 451,
       "runs": [
         {
           "t": "06:20",
@@ -1467,9 +1467,15 @@
           "fy": 80,
           "fl": 20,
           "f": 254
+        },
+        {
+          "t": "20:20",
+          "fy": 80,
+          "fl": 18,
+          "f": 255
         }
       ]
     }
   ],
-  "updated": "2026-12-15 19:45"
+  "updated": "2026-12-15 20:36"
 }
