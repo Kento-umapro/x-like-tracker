@@ -1723,20 +1723,26 @@
     },
     {
       "date": "2026-12-16",
-      "foryou": 50,
-      "following": 14,
+      "foryou": 100,
+      "following": 25,
       "search": 0,
-      "followers": 148,
-      "followingCount": 285,
+      "followers": 149,
+      "followingCount": 286,
       "runs": [
         {
           "t": "06:00",
           "fy": 50,
           "fl": 14,
           "f": 148
+        },
+        {
+          "t": "07:00",
+          "fy": 50,
+          "fl": 11,
+          "f": 149
         }
       ]
     }
   ],
-  "updated": "2026-12-16 06:09"
+  "updated": "2026-12-16 07:09"
 }
