@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 250,
+  "nextAt": 260,
   "history": [
     {
       "date": "2026-12-05",
@@ -381,6 +381,23 @@
         "namco_hikarino",
         "namco_matsudo",
         "namco_kumamoto"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "12:20",
+      "followers": 250,
+      "followed": [
+        "namco_kamiyacho",
+        "namco_kakami",
+        "namco_maebashi",
+        "namco_sapporofa",
+        "namco_lalafuku",
+        "namco_tsukuba2",
+        "n_hikone",
+        "namco_tsurumi",
+        "namco_wcsapporo",
+        "namco_nagasaki"
       ]
     }
   ],
@@ -2198,70 +2215,80 @@
       "cat": "namco",
       "name": "namco広島紙屋町店",
       "handle": "namco_kamiyacho",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 229,
       "cat": "namco",
       "name": "namcoイオンモール各務原インター店",
       "handle": "namco_kakami",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 230,
       "cat": "namco",
       "name": "namcoけやきウォーク前橋店",
       "handle": "namco_maebashi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 231,
       "cat": "namco",
       "name": "namcoサッポロファクトリー店",
       "handle": "namco_sapporofa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 232,
       "cat": "namco",
       "name": "namcoららぽーと福岡店公式アカウント",
       "handle": "namco_lalafuku",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 233,
       "cat": "namco",
       "name": "namcoイオンモールつくば店",
       "handle": "namco_tsukuba2",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 234,
       "cat": "namco",
       "name": "namcoビバシティ彦根店",
       "handle": "n_hikone",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 235,
       "cat": "namco",
       "name": "namcoイオンモール鶴見緑地店",
       "handle": "namco_tsurumi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 236,
       "cat": "namco",
       "name": "namco札幌西町店",
       "handle": "namco_wcsapporo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 237,
       "cat": "namco",
       "name": "namcoゆめタウン夢彩都店",
       "handle": "namco_nagasaki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-15"
     },
     {
       "n": 238,
@@ -2746,7 +2773,8 @@
     "aqbdegozai",
     "XCosmosOfficial",
     "BKatharyn43227",
-    "margarete73774"
+    "margarete73774",
+    "MWynell35375"
   ],
   "followbackHistory": [
     {
@@ -3141,6 +3169,13 @@
       "slot": "10:20",
       "handles": [
         "avancierl"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "12:20",
+      "handles": [
+        "yajyuuy"
       ]
     }
   ]
