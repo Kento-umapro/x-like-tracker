@@ -1490,10 +1490,10 @@
     },
     {
       "date": "2026-12-16",
-      "foryou": 400,
-      "following": 81,
+      "foryou": 480,
+      "following": 82,
       "search": 0,
-      "followers": 260,
+      "followers": 259,
       "followingCount": 466,
       "runs": [
         {
@@ -1525,9 +1525,15 @@
           "fy": 80,
           "fl": 1,
           "f": 260
+        },
+        {
+          "t": "11:20",
+          "fy": 80,
+          "fl": 1,
+          "f": 259
         }
       ]
     }
   ],
-  "updated": "2026-12-16 10:39"
+  "updated": "2026-12-16 11:37"
 }
