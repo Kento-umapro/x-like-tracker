@@ -8499,10 +8499,10 @@
     },
     {
       "date": "2026-12-16",
-      "foryou": 274,
-      "following": 99,
+      "foryou": 349,
+      "following": 124,
       "search": 0,
-      "followers": 1134,
+      "followers": 1135,
       "followingCount": 1112,
       "likesReceived": 0,
       "runs": [
@@ -8529,9 +8529,15 @@
           "fy": 75,
           "fl": 24,
           "f": 1134
+        },
+        {
+          "t": "11:09",
+          "fy": 75,
+          "fl": 25,
+          "f": 1135
         }
       ]
     }
   ],
-  "updated": "2026-12-16 10:08"
+  "updated": "2026-12-16 11:09"
 }
