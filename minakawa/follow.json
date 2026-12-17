@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 280,
+  "nextAt": 290,
   "history": [
     {
       "date": "2026-12-05",
@@ -432,6 +432,23 @@
         "namco_alpark",
         "namco_mihara",
         "namco_lalatachi"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "17:20",
+      "followers": 280,
+      "followed": [
+        "namco_tokoroza",
+        "namco_noritake",
+        "namco_tukaguchi",
+        "namco_sagami",
+        "namco_shimanto",
+        "namco_himejicp",
+        "namco_amu_naga",
+        "LaketownNamco",
+        "namco_matsumoto",
+        "namco_nagaoka"
       ]
     }
   ],
@@ -2489,70 +2506,80 @@
       "cat": "namco",
       "name": "namcoエミテラス所沢店",
       "handle": "namco_tokoroza",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 259,
       "cat": "namco",
       "name": "namco 則武新町店",
       "handle": "namco_noritake",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 260,
       "cat": "namco",
       "name": "namco阪急塚口店",
       "handle": "namco_tukaguchi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 261,
       "cat": "namco",
       "name": "namcoイオン相模原店",
       "handle": "namco_sagami",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 262,
       "cat": "namco",
       "name": "namcoフジグラン四万十店",
       "handle": "namco_shimanto",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 263,
       "cat": "namco",
       "name": "namco姫路セントラルパークサイバーステーション店",
       "handle": "namco_himejicp",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 264,
       "cat": "namco",
       "name": "namcoアミュプラザ長崎新館店",
       "handle": "namco_amu_naga",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 265,
       "cat": "namco",
       "name": "namcoレイクタウン店",
       "handle": "LaketownNamco",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 266,
       "cat": "namco",
       "name": "namcoアルピコプラザ松本店",
       "handle": "namco_matsumoto",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 267,
       "cat": "namco",
       "name": "namco長岡店",
       "handle": "namco_nagaoka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 268,
@@ -3343,6 +3370,13 @@
       "slot": "16:20",
       "handles": [
         "Locus_Forestier"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "17:20",
+      "handles": [
+        "uchineko_onimai"
       ]
     }
   ]
