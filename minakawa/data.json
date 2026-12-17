@@ -1603,11 +1603,11 @@
     },
     {
       "date": "2026-12-17",
-      "foryou": 800,
-      "following": 128,
+      "foryou": 880,
+      "following": 135,
       "search": 0,
-      "followers": 277,
-      "followingCount": 484,
+      "followers": 279,
+      "followingCount": 485,
       "runs": [
         {
           "t": "06:20",
@@ -1668,9 +1668,15 @@
           "fy": 80,
           "fl": 14,
           "f": 277
+        },
+        {
+          "t": "16:20",
+          "fy": 80,
+          "fl": 7,
+          "f": 279
         }
       ]
     }
   ],
-  "updated": "2026-12-17 15:35"
+  "updated": "2026-12-17 16:36"
 }
