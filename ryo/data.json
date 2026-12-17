@@ -8291,10 +8291,10 @@
     },
     {
       "date": "2026-12-17",
-      "foryou": 900,
-      "following": 300,
+      "foryou": 966,
+      "following": 325,
       "search": 0,
-      "followers": 939,
+      "followers": 941,
       "followingCount": null,
       "runs": [
         {
@@ -8368,9 +8368,16 @@
           "fy": 75,
           "fl": 25,
           "f": 939
+        },
+        {
+          "t": "19:22",
+          "fy": 66,
+          "fl": 25,
+          "f": 941,
+          "w": 1
         }
       ]
     }
   ],
-  "updated": "2026-12-17 18:34"
+  "updated": "2026-12-17 19:31"
 }
