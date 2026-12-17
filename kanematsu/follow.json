@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 160,
+  "nextAt": 170,
   "history": [
     {
       "date": "2026-12-02",
@@ -205,6 +205,21 @@
         "TFS_tokushige",
         "Taito_gakuen",
         "Taito_Merx"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "22:00",
+      "followers": 164,
+      "followed": [
+        "taito_f_miyuki",
+        "crane_game_park",
+        "machidajorna",
+        "ROUND1_AMPRIZE",
+        "r1_y_nishi",
+        "r1_fuji",
+        "Round1_official",
+        "r1_fukuoka"
       ]
     }
   ],
@@ -1433,56 +1448,64 @@
       "cat": "タイトーステーション",
       "name": "タイトーFステーションゆめタウンみゆき店",
       "handle": "taito_f_miyuki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 159,
       "cat": "ラウンドワン",
       "name": "ラウンドワン クレーンゲームパーク調布駅前店",
       "handle": "crane_game_park",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 160,
       "cat": "ラウンドワン",
       "name": "ラウンドワン　クレーンゲームパーク町田ジョルナ店",
       "handle": "machidajorna",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 161,
       "cat": "ラウンドワン",
       "name": "ラウンドワンアミューズメント［公式］",
       "handle": "ROUND1_AMPRIZE",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 162,
       "cat": "ラウンドワン",
       "name": "ラウンドワン横浜駅西口店",
       "handle": "r1_y_nishi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 163,
       "cat": "ラウンドワン",
       "name": "ラウンドワン 富士店",
       "handle": "r1_fuji",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 164,
       "cat": "ラウンドワン",
       "name": "【公式】ラウンドワン",
       "handle": "Round1_official",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 165,
       "cat": "ラウンドワン",
       "name": "ラウンドワン福岡天神店",
       "handle": "r1_fukuoka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-17"
     },
     {
       "n": 166,
@@ -2452,7 +2475,14 @@
     "dt_horikoshi",
     "muchmuchu",
     "TheFlameofPassi",
-    "iamkoida89"
+    "iamkoida89",
+    "mWIzmnFVK9M6wxc",
+    "hananbo_dynam",
+    "arisu3978",
+    "FJ202411",
+    "kanawanutositem",
+    "SLatia36460",
+    "buu_yosou"
   ],
   "followbackHistory": [
     {
@@ -2703,6 +2733,19 @@
       "slot": "09:00",
       "handles": [
         "syokupan0099"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "22:00",
+      "handles": [
+        "DredRed7188",
+        "fujimoto_aidx",
+        "yo1border",
+        "hinohisato",
+        "KROW_miyauchi",
+        "sedoryou96",
+        "AiYurumohusedo3"
       ]
     }
   ]
