@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 300,
+  "nextAt": 310,
   "history": [
     {
       "date": "2026-12-05",
@@ -466,6 +466,23 @@
         "isahayarakuichi",
         "RAKU_fukutsu",
         "raku_fukuoka"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "20:20",
+      "followers": 302,
+      "followed": [
+        "raku_osakadome",
+        "raku_yahata",
+        "raku_newkomatsu",
+        "raku_kazuragawa",
+        "raku_aira",
+        "raku_tsuchiura",
+        "raku_kobekita",
+        "raKu_KurosaKi",
+        "raku_sasebo5",
+        "Raku_Munakata"
       ]
     }
   ],
@@ -2683,70 +2700,80 @@
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオンモール大阪ドーム店",
       "handle": "raku_osakadome",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 279,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座イオンモール八幡東店",
       "handle": "raku_yahata",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 280,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオンモール新小松店",
       "handle": "raku_newkomatsu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 281,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオンモール京都桂川店",
       "handle": "raku_kazuragawa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 282,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオンタウン姶良店",
       "handle": "raku_aira",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 283,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座イオンモール土浦店",
       "handle": "raku_tsuchiura",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 284,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオンモール神戸北店",
       "handle": "raku_kobekita",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 285,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座黒崎店",
       "handle": "raKu_KurosaKi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 286,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 させぼ五番街店",
       "handle": "raku_sasebo5",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 287,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座くりえいと宗像店",
       "handle": "Raku_Munakata",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-18"
     },
     {
       "n": 288,
@@ -2903,7 +2930,9 @@
     "lupin9221",
     "Zale258",
     "dezrz16114592",
-    "zig20040902"
+    "zig20040902",
+    "tsukasa5698",
+    "parallelworkmot"
   ],
   "followbackHistory": [
     {
@@ -3486,6 +3515,15 @@
       "slot": "19:20",
       "handles": [
         "acsach_skoike"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "20:20",
+      "handles": [
+        "yosuke__torii",
+        "nanos_vasi",
+        "hinohisato"
       ]
     }
   ]
