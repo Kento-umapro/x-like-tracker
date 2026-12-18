@@ -2764,6 +2764,13 @@
       "handles": [
         "transpacific_e"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "12:00",
+      "handles": [
+        "KeiChanDays"
+      ]
     }
   ]
 }
