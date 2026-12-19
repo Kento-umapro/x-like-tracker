@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 180,
+  "nextAt": 190,
   "history": [
     {
       "date": "2026-12-02",
@@ -237,6 +237,23 @@
         "r1_kyoto",
         "r1_kanazawa",
         "r1_a_kashiwa"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "15:00",
+      "followers": 180,
+      "followed": [
+        "r1_morioka",
+        "r1_kasugai",
+        "r1_asahikawa",
+        "r1_akita",
+        "r1_okayama",
+        "r1_utunomiya",
+        "r1_hakodate",
+        "r1_ichikawa",
+        "r1_kichijouji",
+        "r1_suruga"
       ]
     }
   ],
@@ -1609,70 +1626,80 @@
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム盛岡店",
       "handle": "r1_morioka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 177,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアムヨロッカ春日井店",
       "handle": "r1_kasugai",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 178,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム 旭川店",
       "handle": "r1_asahikawa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 179,
       "cat": "ラウンドワン",
       "name": "ラウンドワン 秋田店",
       "handle": "r1_akita",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 180,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム岡山妹尾店",
       "handle": "r1_okayama",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 181,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム宇都宮店",
       "handle": "r1_utunomiya",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 182,
       "cat": "ラウンドワン",
       "name": "ラウンドワンスタジアム函館店",
       "handle": "r1_hakodate",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 183,
       "cat": "ラウンドワン",
       "name": "ラウンドワン市川鬼高店",
       "handle": "r1_ichikawa",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 184,
       "cat": "ラウンドワン",
       "name": "ラウンドワン吉祥寺店",
       "handle": "r1_kichijouji",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 185,
       "cat": "ラウンドワン",
       "name": "ラウンドワン静岡駿河店",
       "handle": "r1_suruga",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 186,
@@ -2889,6 +2916,14 @@
         "cpla81542340",
         "SILKHAT_DICE",
         "GiGO_Kisogawa"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "15:00",
+      "handles": [
+        "nipponluna",
+        "flowers_hiro8"
       ]
     }
   ]
