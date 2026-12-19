@@ -1862,11 +1862,11 @@
     },
     {
       "date": "2026-12-19",
-      "foryou": 650,
-      "following": 260,
+      "foryou": 700,
+      "following": 278,
       "search": 0,
       "followers": 183,
-      "followingCount": 365,
+      "followingCount": 368,
       "runs": [
         {
           "t": "06:00",
@@ -1945,9 +1945,15 @@
           "fy": 50,
           "fl": 20,
           "f": 183
+        },
+        {
+          "t": "20:00",
+          "fy": 50,
+          "fl": 18,
+          "f": 183
         }
       ]
     }
   ],
-  "updated": "2026-12-19 19:10"
+  "updated": "2026-12-19 20:11"
 }
