@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 320,
+  "nextAt": 330,
   "history": [
     {
       "date": "2026-12-05",
@@ -500,6 +500,16 @@
         "raku_sunlive",
         "RAKU_SUNATU",
         "GPoodaka"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "22:20",
+      "followers": 320,
+      "followed": [
+        "gp_tsukuba",
+        "GP_MISATO",
+        "MECHA_hisai"
       ]
     }
   ],
@@ -2877,21 +2887,24 @@
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームパニックつくば",
       "handle": "gp_tsukuba",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 299,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームパニック三郷",
       "handle": "GP_MISATO",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 300,
       "cat": "ゲームセンター・店内コーナー",
       "name": "めちゃトレめっちゃゲームパークMECHA久居店",
       "handle": "MECHA_hisai",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     }
   ],
   "followbackSkip": [
@@ -3614,6 +3627,13 @@
       "slot": "20:20",
       "handles": [
         "GeorgeTeruya"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "22:20",
+      "handles": [
+        "DailyArtWithM"
       ]
     }
   ]
