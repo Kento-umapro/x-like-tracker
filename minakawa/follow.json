@@ -2965,7 +2965,8 @@
     "gannsun",
     "dynam_00126",
     "thachvosiuu",
-    "H_Inazuki"
+    "H_Inazuki",
+    "yr_fuku0"
   ],
   "followbackHistory": [
     {
@@ -3605,6 +3606,13 @@
       "slot": "19:20",
       "handles": [
         "tamagawa24kawa"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "20:20",
+      "handles": [
+        "GeorgeTeruya"
       ]
     }
   ]
