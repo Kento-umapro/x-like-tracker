@@ -2862,6 +2862,15 @@
         "GiGO_Tsukuba",
         "zennoh_sports"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "09:00",
+      "handles": [
+        "GiGO_sendai",
+        "wgc_tencho",
+        "namco_kumamoto"
+      ]
     }
   ]
 }
