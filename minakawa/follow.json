@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 310,
+  "nextAt": 320,
   "history": [
     {
       "date": "2026-12-05",
@@ -483,6 +483,23 @@
         "raKu_KurosaKi",
         "raku_sasebo5",
         "Raku_Munakata"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "12:20",
+      "followers": 311,
+      "followed": [
+        "raku_fukushige",
+        "raku_shizyoun",
+        "raku_kofu",
+        "raku_kurume",
+        "imabari_R",
+        "raku_amagi",
+        "raku_nishiki",
+        "raku_sunlive",
+        "RAKU_SUNATU",
+        "GPoodaka"
       ]
     }
   ],
@@ -2780,70 +2797,80 @@
       "cat": "楽市楽座",
       "name": "楽市楽座 福重店",
       "handle": "raku_fukushige",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 289,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座イオンモール四條畷店",
       "handle": "raku_shizyoun",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 290,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオンモール甲府店",
       "handle": "raku_kofu",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 291,
       "cat": "楽市楽座",
       "name": "楽市楽座 210久留米店",
       "handle": "raku_kurume",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 292,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座イオンモール今治店",
       "handle": "imabari_R",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 293,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオン甘木店",
       "handle": "raku_amagi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 294,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 イオン錦店",
       "handle": "raku_nishiki",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 295,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座 サンリブ宗像店",
       "handle": "raku_sunlive",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 296,
       "cat": "楽市楽座",
       "name": "【公式】楽市楽座砂津店",
       "handle": "RAKU_SUNATU",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 297,
       "cat": "ゲームセンター・店内コーナー",
       "name": "ゲームパニック大高",
       "handle": "GPoodaka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-19"
     },
     {
       "n": 298,
@@ -2935,7 +2962,8 @@
     "parallelworkmot",
     "Singerly2020",
     "gorikinarime",
-    "gannsun"
+    "gannsun",
+    "dynam_00126"
   ],
   "followbackHistory": [
     {
@@ -3543,6 +3571,15 @@
         "jirorian75123",
         "take1979t",
         "doumousibainu"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "12:20",
+      "handles": [
+        "PD6JR4zEZV79083",
+        "haku_sumi",
+        "AIjcex_Art"
       ]
     }
   ]
