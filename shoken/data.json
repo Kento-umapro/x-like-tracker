@@ -8168,11 +8168,11 @@
     },
     {
       "date": "2026-12-20",
-      "foryou": 780,
+      "foryou": 840,
       "following": 0,
-      "search": 390,
-      "followers": 546,
-      "followingCount": 573,
+      "search": 420,
+      "followers": 544,
+      "followingCount": 572,
       "runs": [
         {
           "t": "08:56",
@@ -8277,9 +8277,17 @@
           "s": 30,
           "q": "図面・CAD",
           "f": 546
+        },
+        {
+          "t": "22:01",
+          "fy": 60,
+          "fl": 0,
+          "s": 30,
+          "q": "図面・CAD",
+          "f": 544
         }
       ]
     }
   ],
-  "updated": "2026-12-20 21:00"
+  "updated": "2026-12-20 22:01"
 }
