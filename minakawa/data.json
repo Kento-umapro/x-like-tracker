@@ -1928,10 +1928,10 @@
     },
     {
       "date": "2026-12-20",
-      "foryou": 320,
-      "following": 74,
+      "foryou": 400,
+      "following": 94,
       "search": 0,
-      "followers": 323,
+      "followers": 324,
       "followingCount": 565,
       "runs": [
         {
@@ -1957,9 +1957,15 @@
           "fy": 80,
           "fl": 20,
           "f": 323
+        },
+        {
+          "t": "10:20",
+          "fy": 80,
+          "fl": 20,
+          "f": 324
         }
       ]
     }
   ],
-  "updated": "2026-12-20 09:40"
+  "updated": "2026-12-20 10:42"
 }
