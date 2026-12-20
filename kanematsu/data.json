@@ -1968,10 +1968,10 @@
     },
     {
       "date": "2026-12-20",
-      "foryou": 400,
-      "following": 143,
+      "foryou": 450,
+      "following": 163,
       "search": 0,
-      "followers": 190,
+      "followers": 191,
       "followingCount": 383,
       "runs": [
         {
@@ -2021,9 +2021,15 @@
           "fy": 50,
           "fl": 14,
           "f": 190
+        },
+        {
+          "t": "15:00",
+          "fy": 50,
+          "fl": 20,
+          "f": 191
         }
       ]
     }
   ],
-  "updated": "2026-12-20 14:11"
+  "updated": "2026-12-20 15:12"
 }
