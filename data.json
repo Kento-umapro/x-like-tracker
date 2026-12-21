@@ -8951,11 +8951,11 @@
     },
     {
       "date": "2026-12-21",
-      "foryou": 1125,
-      "following": 375,
+      "foryou": 1200,
+      "following": 400,
       "search": 0,
       "followers": 1147,
-      "followingCount": 1133,
+      "followingCount": 1134,
       "likesReceived": 0,
       "runs": [
         {
@@ -9047,9 +9047,15 @@
           "fy": 75,
           "fl": 25,
           "f": 1147
+        },
+        {
+          "t": "23:09",
+          "fy": 75,
+          "fl": 25,
+          "f": 1147
         }
       ]
     }
   ],
-  "updated": "2026-12-21 22:09"
+  "updated": "2026-12-21 23:09"
 }
