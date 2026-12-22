@@ -2186,11 +2186,11 @@
     },
     {
       "date": "2026-12-22",
-      "foryou": 750,
-      "following": 208,
+      "foryou": 800,
+      "following": 212,
       "search": 0,
-      "followers": 207,
-      "followingCount": 406,
+      "followers": 208,
+      "followingCount": 407,
       "runs": [
         {
           "t": "06:00",
@@ -2281,9 +2281,15 @@
           "fy": 50,
           "fl": 18,
           "f": 207
+        },
+        {
+          "t": "21:00",
+          "fy": 50,
+          "fl": 4,
+          "f": 208
         }
       ]
     }
   ],
-  "updated": "2026-12-22 20:10"
+  "updated": "2026-12-22 21:08"
 }
