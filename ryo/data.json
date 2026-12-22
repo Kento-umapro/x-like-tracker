@@ -8807,10 +8807,10 @@
     },
     {
       "date": "2026-12-22",
-      "foryou": 150,
-      "following": 50,
+      "foryou": 225,
+      "following": 75,
       "search": 0,
-      "followers": 987,
+      "followers": 986,
       "followingCount": null,
       "runs": [
         {
@@ -8824,9 +8824,15 @@
           "fy": 75,
           "fl": 25,
           "f": 987
+        },
+        {
+          "t": "09:21",
+          "fy": 75,
+          "fl": 25,
+          "f": 986
         }
       ]
     }
   ],
-  "updated": "2026-12-22 08:31"
+  "updated": "2026-12-22 09:31"
 }
