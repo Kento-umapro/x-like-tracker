@@ -3730,6 +3730,13 @@
       "handles": [
         "in_field_ec"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "16:20",
+      "handles": [
+        "PlanetNatureOnX"
+      ]
     }
   ]
 }
