@@ -9153,11 +9153,11 @@
     },
     {
       "date": "2026-12-23",
-      "foryou": 60,
-      "following": 20,
+      "foryou": 120,
+      "following": 40,
       "search": 0,
       "followers": 1148,
-      "followingCount": 1135,
+      "followingCount": 1137,
       "likesReceived": 0,
       "runs": [
         {
@@ -9165,9 +9165,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1148
+        },
+        {
+          "t": "10:08",
+          "fy": 60,
+          "fl": 20,
+          "f": 1148
         }
       ]
     }
   ],
-  "updated": "2026-12-23 09:05"
+  "updated": "2026-12-23 10:08"
 }
