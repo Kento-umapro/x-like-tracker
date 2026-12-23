@@ -8589,11 +8589,11 @@
     },
     {
       "date": "2026-12-23",
-      "foryou": 270,
+      "foryou": 320,
       "following": 0,
-      "search": 150,
-      "followers": 566,
-      "followingCount": 581,
+      "search": 180,
+      "followers": 567,
+      "followingCount": 582,
       "runs": [
         {
           "t": "08:01",
@@ -8634,9 +8634,17 @@
           "s": 30,
           "q": "図面・CAD",
           "f": 566
+        },
+        {
+          "t": "12:50",
+          "fy": 50,
+          "fl": 0,
+          "s": 30,
+          "q": "図面・CAD",
+          "f": 567
         }
       ]
     }
   ],
-  "updated": "2026-12-23 11:51"
+  "updated": "2026-12-23 12:50"
 }
