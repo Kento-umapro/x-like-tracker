@@ -2298,10 +2298,10 @@
     },
     {
       "date": "2026-12-23",
-      "foryou": 200,
-      "following": 66,
+      "foryou": 250,
+      "following": 73,
       "search": 0,
-      "followers": 209,
+      "followers": 208,
       "followingCount": 407,
       "runs": [
         {
@@ -2327,9 +2327,15 @@
           "fy": 50,
           "fl": 6,
           "f": 209
+        },
+        {
+          "t": "12:00",
+          "fy": 50,
+          "fl": 7,
+          "f": 208
         }
       ]
     }
   ],
-  "updated": "2026-12-23 10:08"
+  "updated": "2026-12-23 12:08"
 }
