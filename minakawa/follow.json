@@ -1,3814 +1,3814 @@
 {
- "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
- "perStep": 10,
- "nextAt": 330,
- "history": [
-  {
-   "date": "2026-12-05",
-   "slot": "20:15",
-   "followers": 20,
-   "followed": [
-    "musubiya_games",
-    "cranegame_mebs",
-    "ryugasaki_0325",
-    "cranemart_info",
-    "musubiya_nara",
-    "CGS_iwatsuki",
-    "mandai_BiVi_SS",
-    "amusekumagaya",
-    "icrane_sagami",
-    "ufo_koshigaya"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "21:15",
-   "followers": 30,
-   "followed": [
-    "ufo_aizu",
-    "ACEGAMEFIELD2",
-    "yuugijo",
-    "crapa211101",
-    "ACEGAMEFIELD",
-    "ACEGAMEFIELD4",
-    "crapa221216",
-    "tore2_miyazaki",
-    "crane_oukoku",
-    "ACEGAMEFIELD3"
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "17:15",
-   "followers": 43,
-   "followed": [
-    "sanjo_i_crane",
-    "oca_kmi",
-    "CrapaTonami",
-    "GP_SHINSAIBASHI",
-    "hapipiland_1024",
-    "GECCHU_SAKAI",
-    "GP_kawagoe",
-    "crane_oukoku_sy",
-    "cca_nrt",
-    "Asobikuru_miku"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "slot": "06:15",
-   "followers": 51,
-   "followed": [
-    "helpAkiba",
-    "kingmart_12",
-    "ufo_shibata",
-    "ufo_niigata",
-    "Chibakan_Prize",
-    "otachu_ngk_p",
-    "matsukancrane",
-    "irumaplize",
-    "JoetsuPrize",
-    "GuruTateTorerun"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "slot": "14:15",
-   "followers": 60,
-   "followed": [
-    "asobase_prize",
-    "mansou_k_amuse",
-    "ibakan_amuse",
-    "yachikan_amuse",
-    "yuukicranegame",
-    "toukanamuse",
-    "guru2_m_amuse",
-    "funakan_UFO",
-    "ufo_sado",
-    "guruUshikuplize"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "slot": "22:15",
-   "followers": 74,
-   "followed": [
-    "gr2yamato_amuse",
-    "sinsekai_game",
-    "toretore_takeo",
-    "6adCJUJZSn71293",
-    "VIVAraki_",
-    "lemonde_sugamo",
-    "LemondeKomagata",
-    "tec_kawagoe",
-    "asobiya1go",
-    "gstagehamamachi"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "slot": "09:15",
-   "followers": 80,
-   "followed": [
-    "DenngekiM",
-    "mama_yamamama",
-    "am_gameapple",
-    "ypark_himeji",
-    "DengekiK",
-    "u_obiyamati",
-    "donkicranegame",
-    "amuse_yorozuya",
-    "otakaratendoufo",
-    "UFO03641028"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "slot": "15:15",
-   "followers": 90,
-   "followed": [
-    "hachioujicrane",
-    "tsuruokaprize",
-    "mokkaidou",
-    "toruru_himejix",
-    "GENDA_GiGO",
-    "GiGO_nakama",
-    "GiGO_Kanayama",
-    "GiGO_kabukicho",
-    "GiGO_Akiba_5",
-    "GiGO_Sasashima"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "slot": "20:15",
-   "followers": 100,
-   "followed": [
-    "GiGO_Sohonten",
-    "GiGO_chatan",
-    "GiGO_Ikebukuro1",
-    "GiGO_Isahaya",
-    "GiGO_tenjin",
-    "Taito_Citymall",
-    "TFS_myouden",
-    "OlinasTfs",
-    "Taito_baba",
-    "Taito_Yodobash1"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "slot": "06:15",
-   "followers": 118,
-   "followed": [
-    "Taito_Papillon",
-    "Taito_Tanuki",
-    "Taito_Mizo2",
-    "taito_f_joetsu"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "slot": "17:15",
-   "followers": 127,
-   "followed": [
-    "Taito_Sannomiya",
-    "tfs_kawasaki",
-    "tfs_taniyama",
-    "TFS_HIGAHIRO",
-    "Taito_Ati",
-    "TFS_NGT24",
-    "taito_saga",
-    "tfs_shizuoka",
-    "tfstsubasan",
-    "tfs_kaifutaba"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "slot": "19:15",
-   "followers": 131,
-   "followed": [
-    "tfs_maebashi",
-    "TFSoyama",
-    "Tfs_Omiya",
-    "Taito_Tonda",
-    "tfs_himeji",
-    "Taito_Morioka",
-    "tfs_utsunomiya",
-    "tfs_kawagoe",
-    "tfs_kobe",
-    "Taito_Ariomatsu"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "09:15",
-   "followers": 141,
-   "followed": [
-    "Taito_M_Osawa",
-    "tfs_hachinohe",
-    "tfs_nanki",
-    "Taito_Settsu",
-    "Taito_Noichi",
-    "tfs_mukogaoka",
-    "tfs_izumi"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "14:20",
-   "followers": 151,
-   "followed": [
-    "tfs_akashi",
-    "tfs_daimonchou",
-    "tfs_takasakiopa",
-    "tfs_hamakita",
-    "TaitoFS_bunji",
-    "TFS_naraekimae",
-    "taitomitominami",
-    "TFS_shinmatsudo",
-    "tfs_wakayama",
-    "Taito_mitoyo"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "22:20",
-   "followers": 161,
-   "followed": [
-    "tfs_shimotsuma",
-    "tfs_yatomi",
-    "tfs_suminodou",
-    "tfs_gobo",
-    "Taito_isehara",
-    "TFS_SHINKURA",
-    "tfs_ShinUrayasu",
-    "tfs_fujinomiya",
-    "tfs_himeji2",
-    "F37217309"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "slot": "15:20",
-   "followers": 172,
-   "followed": [
-    "tfs_askgcom1",
-    "Taito_Rinku",
-    "tfs_bando",
-    "TFStokushige",
-    "TFS_Minatogawa",
-    "TFSbeppu",
-    "TFS_tokushige",
-    "Taito_gakuen"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "slot": "19:20",
-   "followers": 180,
-   "followed": [
-    "Taito_Merx",
-    "taito_f_miyuki",
-    "crane_game_park",
-    "machidajorna",
-    "ROUND1_AMPRIZE",
-    "r1_y_nishi",
-    "r1_fuji",
-    "Round1_official",
-    "r1_fukuoka",
-    "r1_susukino"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "10:20",
-   "followers": 190,
-   "followed": [
-    "r1_niigata",
-    "r1_nakagawa",
-    "r1_ginowan",
-    "r1_hakata",
-    "r1_nigatake",
-    "r1_kumamoto",
-    "r1_kyoto",
-    "r1_kanazawa",
-    "r1_a_kashiwa",
-    "r1_morioka"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "15:20",
-   "followers": 200,
-   "followed": [
-    "r1_kasugai",
-    "r1_asahikawa",
-    "r1_akita",
-    "r1_okayama",
-    "r1_utunomiya",
-    "r1_hakodate",
-    "r1_ichikawa",
-    "r1_kichijouji",
-    "r1_suruga",
-    "r1_tokushima"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "22:20",
-   "followers": 212,
-   "followed": [
-    "r1_nara_minara",
-    "r1_ageo",
-    "r1_narashino",
-    "r1_kokura",
-    "r1_takamatu",
-    "r1_itabasi",
-    "r1_ikeihin",
-    "r1_ooita",
-    "r1_souka",
-    "r1_kurihasi"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "10:20",
-   "followers": 220,
-   "followed": [
-    "r1_fukusima",
-    "round1_sendaiiz",
-    "r1_warabi",
-    "r1_hanaten",
-    "r1_moriguchi",
-    "r1_kounosu",
-    "r1_kishiwada",
-    "r1_takachaya",
-    "r1_dctokyoplaza",
-    "r1_murayama"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "20:20",
-   "followers": 235,
-   "followed": [
-    "r1_kamisato",
-    "r1_h_yodo",
-    "r1_r_izumi",
-    "r1_takatsu",
-    "r1_hirakata",
-    "r1_ichiharaten",
-    "r1_yachiyo",
-    "r1nagano",
-    "r1_amagasaki",
-    "r1_takarazuka"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "06:20",
-   "followers": 241,
-   "followed": [
-    "r1_ashikaga",
-    "namco_umeda",
-    "namco_pombashi",
-    "namco_hakata",
-    "namco_ike296",
-    "namco_naha",
-    "namco_odaka",
-    "namco_hikarino",
-    "namco_matsudo",
-    "namco_kumamoto"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "12:20",
-   "followers": 250,
-   "followed": [
-    "namco_kamiyacho",
-    "namco_kakami",
-    "namco_maebashi",
-    "namco_sapporofa",
-    "namco_lalafuku",
-    "namco_tsukuba2",
-    "n_hikone",
-    "namco_tsurumi",
-    "namco_wcsapporo",
-    "namco_nagasaki"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "08:20",
-   "followers": 260,
-   "followed": [
-    "namco_tsukuba",
-    "namco_nagoyaDom",
-    "namco_rasora",
-    "namco_urasoe",
-    "namco_momochi",
-    "namco_kitatoda",
-    "namco_wasada",
-    "namco_ube",
-    "namco_atsuta",
-    "namco_saku"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "06:20",
-   "followers": 271,
-   "followed": [
-    "namco_otori",
-    "namco_hatsukaic",
-    "namco_isezakich",
-    "namco_Yvivre",
-    "namco_togo",
-    "namco_ytakada",
-    "namco_nagakute",
-    "namco_alpark",
-    "namco_mihara",
-    "namco_lalatachi"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "17:20",
-   "followers": 280,
-   "followed": [
-    "namco_tokoroza",
-    "namco_noritake",
-    "namco_tukaguchi",
-    "namco_sagami",
-    "namco_shimanto",
-    "namco_himejicp",
-    "namco_amu_naga",
-    "LaketownNamco",
-    "namco_matsumoto",
-    "namco_nagaoka"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "12:20",
-   "followers": 290,
-   "followed": [
-    "mollyfantasy_of",
-    "Rakupa_JP",
-    "ChikushinoR",
-    "46N3pW4khQ5e9o3",
-    "raku_fuso",
-    "rakuichi_oomuta",
-    "itoraku8058900",
-    "isahayarakuichi",
-    "RAKU_fukutsu",
-    "raku_fukuoka"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "20:20",
-   "followers": 302,
-   "followed": [
-    "raku_osakadome",
-    "raku_yahata",
-    "raku_newkomatsu",
-    "raku_kazuragawa",
-    "raku_aira",
-    "raku_tsuchiura",
-    "raku_kobekita",
-    "raKu_KurosaKi",
-    "raku_sasebo5",
-    "Raku_Munakata"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "12:20",
-   "followers": 311,
-   "followed": [
-    "raku_fukushige",
-    "raku_shizyoun",
-    "raku_kofu",
-    "raku_kurume",
-    "imabari_R",
-    "raku_amagi",
-    "raku_nishiki",
-    "raku_sunlive",
-    "RAKU_SUNATU",
-    "GPoodaka"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "22:20",
-   "followers": 320,
-   "followed": [
-    "gp_tsukuba",
-    "GP_MISATO",
-    "MECHA_hisai"
-   ]
-  }
- ],
- "list": [
-  {
-   "n": 1,
-   "cat": "クレーンゲーム専門店",
-   "name": "結屋 新世界店【クレーンゲーム専門店】",
-   "handle": "musubiya_games",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 2,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム倉庫 前橋店",
-   "handle": "cranegame_mebs",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 3,
-   "cat": "クレーンゲーム専門店",
-   "name": "iクレーン龍ケ崎店 クレーンゲーム専門店",
-   "handle": "ryugasaki_0325",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 4,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレマ統括店長＠クレーンマート公式",
-   "handle": "cranemart_info",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 5,
-   "cat": "クレーンゲーム専門店",
-   "name": "結屋大和郡山店【クレーンゲーム専門店】",
-   "handle": "musubiya_nara",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 6,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム倉庫岩槻店",
-   "handle": "CGS_iwatsuki",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 7,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム専門店万代BiVi新さっぽろ店【公式】",
-   "handle": "mandai_BiVi_SS",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 8,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム倉庫熊谷店",
-   "handle": "amusekumagaya",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 9,
-   "cat": "クレーンゲーム専門店",
-   "name": "iクレーン相模原店【クレーンゲーム専門店】",
-   "handle": "icrane_sagami",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 10,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム専門店iクレーン越谷店",
-   "handle": "ufo_koshigaya",
-   "status": "followed",
-   "date": "2026-12-05"
-  },
-  {
-   "n": 11,
-   "cat": "クレーンゲーム専門店",
-   "name": "iクレーン会津若松店 東北最大級クレーンゲーム専門店",
-   "handle": "ufo_aizu",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 12,
-   "cat": "クレーンゲーム専門店",
-   "name": "ACE GAME FIELD 神戸ハーバランド店【クレーンゲーム専門店】",
-   "handle": "ACEGAMEFIELD2",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 13,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム専門店・遊戯場",
-   "handle": "yuugijo",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 14,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンパーク クレパ八街店",
-   "handle": "crapa211101",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 15,
-   "cat": "クレーンゲーム専門店",
-   "name": "ACE GAME FIELD 三宮店【クレーンゲーム専門店】",
-   "handle": "ACEGAMEFIELD",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 16,
-   "cat": "クレーンゲーム専門店",
-   "name": "ACE GAME FIELD 宝塚店【クレーンゲーム専門店】",
-   "handle": "ACEGAMEFIELD4",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 17,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンパーク　クレパ新発田店",
-   "handle": "crapa221216",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 18,
-   "cat": "クレーンゲーム専門店",
-   "name": "トレトレ倉庫宮崎店［クレーンゲーム専門店］",
-   "handle": "tore2_miyazaki",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 19,
-   "cat": "クレーンゲーム専門店",
-   "name": "【公式】わくわくクレーンゲーム王国上大岡店",
-   "handle": "crane_oukoku",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 20,
-   "cat": "クレーンゲーム専門店",
-   "name": "ACE GAME FIELD 神戸ハーバーセンター店【クレーンゲーム専門店】",
-   "handle": "ACEGAMEFIELD3",
-   "status": "followed",
-   "date": "2026-12-06"
-  },
-  {
-   "n": 21,
-   "cat": "クレーンゲーム専門店",
-   "name": "iクレーン三条店│クレーンゲーム専門店",
-   "handle": "sanjo_i_crane",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 22,
-   "cat": "クレーンゲーム専門店",
-   "name": "大阪クレーンエース 光明池店",
-   "handle": "oca_kmi",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 23,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンパーク　クレパ砺波店",
-   "handle": "CrapaTonami",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 24,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム専門店ゲームパニック心斎橋",
-   "handle": "GP_SHINSAIBASHI",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 25,
-   "cat": "クレーンゲーム専門店",
-   "name": "ハピピランド日向店（クレーンゲーム専門店）",
-   "handle": "hapipiland_1024",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 26,
-   "cat": "クレーンゲーム専門店",
-   "name": "ゲッチュ堺店【クレーンゲーム専門店】",
-   "handle": "GECCHU_SAKAI",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 27,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム専門店 GAME PANIC川越店",
-   "handle": "GP_kawagoe",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 28,
-   "cat": "クレーンゲーム専門店",
-   "name": "わくわくクレーンゲーム王国 新横浜店 -鬼滅の刃・フィギュアいっぱい-",
-   "handle": "crane_oukoku_sy",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 29,
-   "cat": "クレーンゲーム専門店",
-   "name": "千葉クレーンエース 成東店",
-   "handle": "cca_nrt",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 30,
-   "cat": "クレーンゲーム専門店",
-   "name": "ハンターズ堺三国ケ丘店【クレーンゲーム専門店】",
-   "handle": "Asobikuru_miku",
-   "status": "followed",
-   "date": "2026-12-07"
-  },
-  {
-   "n": 31,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム専門店 Help",
-   "handle": "helpAkiba",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 32,
-   "cat": "クレーンゲーム専門店",
-   "name": "キングマート＠クレーンゲーム専門店準備中",
-   "handle": "kingmart_12",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 33,
-   "cat": "クレーンゲーム専門店",
-   "name": "クレーンゲーム専門店 トレッタ",
-   "handle": "iKaKYTXHP4raa6b",
-   "status": "skip"
-  },
-  {
-   "n": 34,
-   "cat": "クレーンゲーム専門店",
-   "name": "i クレーン新発田店 クレーンゲームの聖地",
-   "handle": "ufo_shibata",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 35,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "おたちゅう新潟本店クレーンゲームステーション",
-   "handle": "ufo_niigata",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 36,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "千葉鑑定団酒々井店内クレーンゲームコーナー",
-   "handle": "Chibakan_Prize",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 37,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "おたちゅう長岡店クレーンゲーム",
-   "handle": "otachu_ngk_p",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 38,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "千葉鑑定団松戸店クレーンゲーム",
-   "handle": "matsukancrane",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 39,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ぐるぐる大帝国入間店クレーンゲーム",
-   "handle": "irumaplize",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 40,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "おたちゅう上越店クレーンゲームコーナー 高田公園から徒歩約5分",
-   "handle": "JoetsuPrize",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 41,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ぐるぐる大帝国館林店クレーンゲーム",
-   "handle": "GuruTateTorerun",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 42,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "アソベース豊川店 クレーンゲーム",
-   "handle": "asobase_prize",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 43,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "マンガ倉庫古賀店公式アミューズメント/クレーンゲーム/ガチャポン",
-   "handle": "mansou_k_amuse",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 44,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "茨城鑑定団　神栖店【クレーンゲーム】",
-   "handle": "ibakan_amuse",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 45,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "千葉鑑定団八千代店クレーンゲーム",
-   "handle": "yachikan_amuse",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 46,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ぐるぐる大帝国結城店 クレーンゲーム",
-   "handle": "yuukicranegame",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 47,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "千葉鑑定団東金店クレーンゲーム",
-   "handle": "toukanamuse",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 48,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ぐるぐる大帝国三郷店クレーンゲーム",
-   "handle": "guru2_m_amuse",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 49,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "千葉鑑定団船橋店　クレーンゲーム",
-   "handle": "funakan_UFO",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 50,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "おたちゅう佐渡佐和田店　クレーンゲームコーナー",
-   "handle": "ufo_sado",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 51,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ぐるぐる大帝国牛久店クレーンゲーム",
-   "handle": "guruUshikuplize",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 52,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ぐるぐる大帝国大和店 クレーンゲームコーナー",
-   "handle": "gr2yamato_amuse",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 53,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "【公式】ベターラック 新世界本店『クレーンゲーム』",
-   "handle": "sinsekai_game",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 54,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "マンガ倉庫武雄店クレーンゲーム",
-   "handle": "toretore_takeo",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 55,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "クレーンゲームフィールド（ファンキーポリス明石土山店）",
-   "handle": "6adCJUJZSn71293",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 56,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "あそVIVA 阪急茨木店【ゲームセンター】",
-   "handle": "VIVAraki_",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 57,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ル・モンド巣鴨＠ゲームセンター【公式】",
-   "handle": "lemonde_sugamo",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 58,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームセンター ル・モンド駒形",
-   "handle": "LemondeKomagata",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 59,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "テクモピア川越店@ゲームセンター",
-   "handle": "tec_kawagoe",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 60,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームセンター遊日屋 壱号店・弐号店",
-   "handle": "asobiya1go",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 61,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "G-stage浜町＠青いピラミッドのゲームセンター",
-   "handle": "gstagehamamachi",
-   "status": "followed",
-   "date": "2026-12-08"
-  },
-  {
-   "n": 62,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームセンター電撃都城",
-   "handle": "DenngekiM",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 63,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームセンター田所",
-   "handle": "mama_yamamama",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 64,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "静岡ゲームセンターアップル公式",
-   "handle": "am_gameapple",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 65,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "【公式】ゆめパーク ゆめタウン姫路【ゲームセンター】",
-   "handle": "ypark_himeji",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 66,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームセンター電撃鹿屋",
-   "handle": "DengekiK",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 67,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームセンターu！帯屋町店",
-   "handle": "u_obiyamati",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 68,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ドンキ の ゲーセン【公式】",
-   "handle": "donkicranegame",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 69,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "萬屋八戸城下店 UFOキャッチャー",
-   "handle": "amuse_yorozuya",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 70,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "お宝中古市場山形天童店UFOキャッチャー",
-   "handle": "otakaratendoufo",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 71,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ドン・キホーテ大村インター店内 UFOキャッチャーコーナー",
-   "handle": "UFO03641028",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 72,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ぐるぐる大帝国八王子店クレーンゲーム",
-   "handle": "hachioujicrane",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 73,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "おたちゅう鶴岡店クレーンゲームコーナー",
-   "handle": "tsuruokaprize",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 74,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "”もっかい堂”子供が、かがやくゲームセンター",
-   "handle": "mokkaidou",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 75,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームセンター・とるる【公式】",
-   "handle": "toruru_himejix",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 76,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGOグループのお店 公式",
-   "handle": "GENDA_GiGO",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 77,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO中間",
-   "handle": "GiGO_nakama",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 78,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO 金山",
-   "handle": "GiGO_Kanayama",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 79,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO 新宿歌舞伎町",
-   "handle": "GiGO_kabukicho",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 80,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO 秋葉原5号館",
-   "handle": "GiGO_Akiba_5",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 81,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO マーケットスクエアささしま",
-   "handle": "GiGO_Sasashima",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 82,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO総本店",
-   "handle": "GiGO_Sohonten",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 83,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO 北谷",
-   "handle": "GiGO_chatan",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 84,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO 池袋１号館",
-   "handle": "GiGO_Ikebukuro1",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 85,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO 諫早",
-   "handle": "GiGO_Isahaya",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 86,
-   "cat": "GiGO（セガ系）",
-   "name": "GiGO 福岡天神",
-   "handle": "GiGO_tenjin",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 87,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション 綾瀬店",
-   "handle": "Taito_Ayase",
-   "status": "skip"
-  },
-  {
-   "n": 88,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション 小田原シティーモール",
-   "handle": "Taito_Citymall",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 89,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション 浜松店",
-   "handle": "Taito_Hamamatsu",
-   "status": "skip"
-  },
-  {
-   "n": 90,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション 祖師ヶ谷大蔵店",
-   "handle": "Taito_Soshigaya",
-   "status": "skip"
-  },
-  {
-   "n": 91,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション豊橋店",
-   "handle": "Taito_Toyohashi",
-   "status": "skip"
-  },
-  {
-   "n": 92,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーション　イオン市川妙典店",
-   "handle": "TFS_myouden",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 93,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション オリナス錦糸町店",
-   "handle": "OlinasTfs",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 94,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション 高田馬場店",
-   "handle": "Taito_baba",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 95,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション ヨドバシ博多店",
-   "handle": "Taito_Yodobash1",
-   "status": "followed",
-   "date": "2026-12-09"
-  },
-  {
-   "n": 96,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション 博多パピヨンプラザ",
-   "handle": "Taito_Papillon",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 97,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション札幌狸小路店",
-   "handle": "Taito_Tanuki",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 98,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション 溝の口2号店",
-   "handle": "Taito_Mizo2",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 99,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション上越店",
-   "handle": "taito_f_joetsu",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 100,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション三宮西館店",
-   "handle": "Taito_Sannomiya",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 101,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーション川崎ルフロン店",
-   "handle": "tfs_kawasaki",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 102,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション N's CITY谷山店",
-   "handle": "tfs_taniyama",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 103,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションゆめタウン東広島",
-   "handle": "TFS_HIGAHIRO",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 104,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション郡山アティ店",
-   "handle": "Taito_Ati",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 105,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション イオン新潟西店",
-   "handle": "TFS_NGT24",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 106,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション モラージュ佐賀店",
-   "handle": "taito_saga",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 107,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーション静岡店",
-   "handle": "tfs_shizuoka",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 108,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション燕三条店",
-   "handle": "tfstsubasan",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 109,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション ラザウォーク甲斐双葉店　アミューズメント棟2階",
-   "handle": "tfs_kaifutaba",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 110,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーション前橋リリカ店",
-   "handle": "tfs_maebashi",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 111,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション小山店",
-   "handle": "TFSoyama",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 112,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーション イオンスタイル大宮西口駅前店",
-   "handle": "Tfs_Omiya",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 113,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション摂津富田店",
-   "handle": "Taito_Tonda",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 114,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション 姫路店",
-   "handle": "tfs_himeji",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 115,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション盛岡南",
-   "handle": "Taito_Morioka",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 116,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション イオンモール銚子店",
-   "handle": "Taito_Choshi",
-   "status": "skip"
-  },
-  {
-   "n": 117,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーショントナリエ宇都宮",
-   "handle": "tfs_utsunomiya",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 118,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーションクレアモール川越店",
-   "handle": "tfs_kawagoe",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 119,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションHAT神戸店",
-   "handle": "tfs_kobe",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 120,
-   "cat": "タイトーステーション",
-   "name": "タイトーステーション アリオ松本店",
-   "handle": "Taito_Ariomatsu",
-   "status": "followed",
-   "date": "2026-12-10"
-  },
-  {
-   "n": 121,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション南大沢店",
-   "handle": "Taito_M_Osawa",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 122,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション 八戸店",
-   "handle": "tfs_hachinohe",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 123,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション イオンモール高の原店",
-   "handle": "TFS_Takanohara",
-   "status": "skip"
-  },
-  {
-   "n": 124,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーションオークワ南紀店",
-   "handle": "tfs_nanki",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 125,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション　イオンフードスタイル摂津富田店",
-   "handle": "Taito_Settsu",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 126,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション 野市店",
-   "handle": "Taito_Noichi",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 127,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション 向ヶ丘遊園店",
-   "handle": "tfs_mukogaoka",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 128,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション ニシムタ出水店",
-   "handle": "tfs_izumi",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 129,
-   "cat": "タイトーステーション",
-   "name": "タイトーF ステーションアスピア明石店",
-   "handle": "tfs_akashi",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 130,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション大宮大門町店",
-   "handle": "tfs_daimonchou",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 131,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション 高崎オーパ店",
-   "handle": "tfs_takasakiopa",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 132,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション プレ葉浜北店",
-   "handle": "tfs_hamakita",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 133,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション 国分寺店",
-   "handle": "TaitoFS_bunji",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 134,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション 奈良駅前三条通店",
-   "handle": "TFS_naraekimae",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 135,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーションイオンタウン水戸南",
-   "handle": "taitomitominami",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 136,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション イオン新松戸店",
-   "handle": "TFS_shinmatsudo",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 137,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション和歌山店",
-   "handle": "tfs_wakayama",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 138,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションゆめタウン三豊店",
-   "handle": "Taito_mitoyo",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 139,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションイオンモール下妻店",
-   "handle": "tfs_shimotsuma",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 140,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション弥富店",
-   "handle": "tfs_yatomi",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 141,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション住道",
-   "handle": "tfs_suminodou",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 142,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション御坊",
-   "handle": "tfs_gobo",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 143,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションイオン伊勢原店",
-   "handle": "Taito_isehara",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 144,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションマルナカ新倉敷店",
-   "handle": "TFS_SHINKURA",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 145,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション ニューコースト新浦安店",
-   "handle": "tfs_ShinUrayasu",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 146,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションイオンモール富士宮",
-   "handle": "tfs_fujinomiya",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 147,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション姫路2号店",
-   "handle": "tfs_himeji2",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 148,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションダイエー湊川店",
-   "handle": "F37217309",
-   "status": "followed",
-   "date": "2026-12-11"
-  },
-  {
-   "n": 149,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション足利コムファースト店",
-   "handle": "tfs_askgcom1",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 150,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションりんくうシークル店1号店",
-   "handle": "Taito_Rinku",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 151,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションヨークタウン坂東店",
-   "handle": "tfs_bando",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 152,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション徳重店",
-   "handle": "TFStokushige",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 153,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション ダイエー湊川店",
-   "handle": "TFS_Minatogawa",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 154,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーション別府店",
-   "handle": "TFSbeppu",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 155,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションヒルズウォーク徳重",
-   "handle": "TFS_tokushige",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 156,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーション イオンフードスタイル神戸学園店",
-   "handle": "Taito_gakuen",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 157,
-   "cat": "タイトーステーション",
-   "name": "タイトーＦステーション 山口メルクス店",
-   "handle": "Taito_Merx",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 158,
-   "cat": "タイトーステーション",
-   "name": "タイトーFステーションゆめタウンみゆき店",
-   "handle": "taito_f_miyuki",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 159,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン クレーンゲームパーク調布駅前店",
-   "handle": "crane_game_park",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 160,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン　クレーンゲームパーク町田ジョルナ店",
-   "handle": "machidajorna",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 161,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンアミューズメント［公式］",
-   "handle": "ROUND1_AMPRIZE",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 162,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン横浜駅西口店",
-   "handle": "r1_y_nishi",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 163,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン 富士店",
-   "handle": "r1_fuji",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 164,
-   "cat": "ラウンドワン",
-   "name": "【公式】ラウンドワン",
-   "handle": "Round1_official",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 165,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン福岡天神店",
-   "handle": "r1_fukuoka",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 166,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン札幌すすきの店",
-   "handle": "r1_susukino",
-   "status": "followed",
-   "date": "2026-12-12"
-  },
-  {
-   "n": 167,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム新潟店",
-   "handle": "r1_niigata",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 168,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム中川１号線店",
-   "handle": "r1_nakagawa",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 169,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム沖縄・宜野湾店",
-   "handle": "r1_ginowan",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 170,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム博多半道橋店",
-   "handle": "r1_hakata",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 171,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン仙台苦竹店",
-   "handle": "r1_nigatake",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 172,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム熊本店",
-   "handle": "r1_kumamoto",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 173,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン京都河原町店",
-   "handle": "r1_kyoto",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 174,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム 金沢店",
-   "handle": "r1_kanazawa",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 175,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアムアリオ柏店",
-   "handle": "r1_a_kashiwa",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 176,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム盛岡店",
-   "handle": "r1_morioka",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 177,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアムヨロッカ春日井店",
-   "handle": "r1_kasugai",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 178,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム 旭川店",
-   "handle": "r1_asahikawa",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 179,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン 秋田店",
-   "handle": "r1_akita",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 180,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム岡山妹尾店",
-   "handle": "r1_okayama",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 181,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム宇都宮店",
-   "handle": "r1_utunomiya",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 182,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム函館店",
-   "handle": "r1_hakodate",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 183,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン市川鬼高店",
-   "handle": "r1_ichikawa",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 184,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン吉祥寺店",
-   "handle": "r1_kichijouji",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 185,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン静岡駿河店",
-   "handle": "r1_suruga",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 186,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン徳島・万代店",
-   "handle": "r1_tokushima",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 187,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム 奈良 ミ・ナーラ店",
-   "handle": "r1_nara_minara",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 188,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン上尾店",
-   "handle": "r1_ageo",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 189,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン習志野店",
-   "handle": "r1_narashino",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 190,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム小倉店",
-   "handle": "r1_kokura",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 191,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン高松店",
-   "handle": "r1_takamatu",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 192,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム板橋店",
-   "handle": "r1_itabasi",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 193,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン池袋店景品情報",
-   "handle": "r1_ikeihin",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 194,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム大分店",
-   "handle": "r1_ooita",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 195,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン草加店",
-   "handle": "r1_souka",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 196,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム さいたま栗橋店",
-   "handle": "r1_kurihasi",
-   "status": "followed",
-   "date": "2026-12-13"
-  },
-  {
-   "n": 197,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム福島店",
-   "handle": "r1_fukusima",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 198,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム仙台泉店",
-   "handle": "round1_sendaiiz",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 199,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンわらび店",
-   "handle": "r1_warabi",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 200,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム城東放出店",
-   "handle": "r1_hanaten",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 201,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン守口店",
-   "handle": "r1_moriguchi",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 202,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンさいたま・鴻巣店",
-   "handle": "r1_kounosu",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 203,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン岸和田店",
-   "handle": "r1_kishiwada",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 204,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン津・高茶屋店",
-   "handle": "r1_takachaya",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 205,
-   "cat": "ラウンドワン",
-   "name": "【公式】ラウンドワンスタジアムダイバーシティ東京プラザ店",
-   "handle": "r1_dctokyoplaza",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 206,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム 武蔵村山店",
-   "handle": "r1_murayama",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 207,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンさいたま・上里店",
-   "handle": "r1_kamisato",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 208,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン東淀川店",
-   "handle": "r1_h_yodo",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 209,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンららぽーと和泉店",
-   "handle": "r1_r_izumi",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 210,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン高津店",
-   "handle": "r1_takatsu",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 211,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム枚方店",
-   "handle": "r1_hirakata",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 212,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン市原店",
-   "handle": "r1_ichiharaten",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 213,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン八千代村上店",
-   "handle": "r1_yachiyo",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 214,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワンスタジアム長野店",
-   "handle": "r1nagano",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 215,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン尼崎店",
-   "handle": "r1_amagasaki",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 216,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン宝塚店",
-   "handle": "r1_takarazuka",
-   "status": "followed",
-   "date": "2026-12-14"
-  },
-  {
-   "n": 217,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン足利店",
-   "handle": "r1_ashikaga",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 218,
-   "cat": "ラウンドワン",
-   "name": "ラウンドワン_柏店",
-   "handle": "r1_kashiwa",
-   "status": "skip"
-  },
-  {
-   "n": 219,
-   "cat": "namco",
-   "name": "namco梅田店",
-   "handle": "namco_umeda",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 220,
-   "cat": "namco",
-   "name": "namco大阪日本橋店",
-   "handle": "namco_pombashi",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 221,
-   "cat": "namco",
-   "name": "namco博多ﾊﾞｽﾀｰﾐﾅﾙ店",
-   "handle": "namco_hakata",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 222,
-   "cat": "namco",
-   "name": "namco池袋店",
-   "handle": "namco_ike296",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 223,
-   "cat": "namco",
-   "name": "namco那覇メインプレイス店",
-   "handle": "namco_naha",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 224,
-   "cat": "namco",
-   "name": "namcoイオンモール大高店【公式】",
-   "handle": "namco_odaka",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 225,
-   "cat": "namco",
-   "name": "namcoゆめタウン光の森店",
-   "handle": "namco_hikarino",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 226,
-   "cat": "namco",
-   "name": "namco松戸店",
-   "handle": "namco_matsudo",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 227,
-   "cat": "namco",
-   "name": "namcoワンダーシティ南熊本店",
-   "handle": "namco_kumamoto",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 228,
-   "cat": "namco",
-   "name": "namco広島紙屋町店",
-   "handle": "namco_kamiyacho",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 229,
-   "cat": "namco",
-   "name": "namcoイオンモール各務原インター店",
-   "handle": "namco_kakami",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 230,
-   "cat": "namco",
-   "name": "namcoけやきウォーク前橋店",
-   "handle": "namco_maebashi",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 231,
-   "cat": "namco",
-   "name": "namcoサッポロファクトリー店",
-   "handle": "namco_sapporofa",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 232,
-   "cat": "namco",
-   "name": "namcoららぽーと福岡店公式アカウント",
-   "handle": "namco_lalafuku",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 233,
-   "cat": "namco",
-   "name": "namcoイオンモールつくば店",
-   "handle": "namco_tsukuba2",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 234,
-   "cat": "namco",
-   "name": "namcoビバシティ彦根店",
-   "handle": "n_hikone",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 235,
-   "cat": "namco",
-   "name": "namcoイオンモール鶴見緑地店",
-   "handle": "namco_tsurumi",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 236,
-   "cat": "namco",
-   "name": "namco札幌西町店",
-   "handle": "namco_wcsapporo",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 237,
-   "cat": "namco",
-   "name": "namcoゆめタウン夢彩都店",
-   "handle": "namco_nagasaki",
-   "status": "followed",
-   "date": "2026-12-15"
-  },
-  {
-   "n": 238,
-   "cat": "namco",
-   "name": "namco iiasつくば店",
-   "handle": "namco_tsukuba",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 239,
-   "cat": "namco",
-   "name": "namcoイオンモール ナゴヤドーム前店",
-   "handle": "namco_nagoyaDom",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 240,
-   "cat": "namco",
-   "name": "namcoラソラ札幌店",
-   "handle": "namco_rasora",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 241,
-   "cat": "namco",
-   "name": "namcoサンエー浦添西海岸パルコシティ店",
-   "handle": "namco_urasoe",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 242,
-   "cat": "namco",
-   "name": "namcoマークイズ福岡ももち店",
-   "handle": "namco_momochi",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 243,
-   "cat": "namco",
-   "name": "namcoイオンモール北戸田店",
-   "handle": "namco_kitatoda",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 244,
-   "cat": "namco",
-   "name": "namcoトキハわさだタウン店",
-   "handle": "namco_wasada",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 245,
-   "cat": "namco",
-   "name": "namcoフジグラン宇部店",
-   "handle": "namco_ube",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 246,
-   "cat": "namco",
-   "name": "namcoイオンモール熱田店",
-   "handle": "namco_atsuta",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 247,
-   "cat": "namco",
-   "name": "namcoイオンモール佐久平店",
-   "handle": "namco_saku",
-   "status": "followed",
-   "date": "2026-12-16"
-  },
-  {
-   "n": 248,
-   "cat": "namco",
-   "name": "namcoアリオ鳳店",
-   "handle": "namco_otori",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 249,
-   "cat": "namco",
-   "name": "namcoゆめタウン廿日市店",
-   "handle": "namco_hatsukaic",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 250,
-   "cat": "namco",
-   "name": "namco伊勢佐木町店 【公式】",
-   "handle": "namco_isezakich",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 251,
-   "cat": "namco",
-   "name": "namco横浜ビブレ店",
-   "handle": "namco_Yvivre",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 252,
-   "cat": "namco",
-   "name": "【公式】namcoららぽーと愛知東郷店",
-   "handle": "namco_togo",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 253,
-   "cat": "namco",
-   "name": "namcoトナリエ大和高田店",
-   "handle": "namco_ytakada",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 254,
-   "cat": "namco",
-   "name": "namcoイオンモール長久手店",
-   "handle": "namco_nagakute",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 255,
-   "cat": "namco",
-   "name": "namco広島アルパーク店",
-   "handle": "namco_alpark",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 256,
-   "cat": "namco",
-   "name": "namcoフジグラン三原店【公式】",
-   "handle": "namco_mihara",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 257,
-   "cat": "namco",
-   "name": "namcoららぽーと立川立飛2号店",
-   "handle": "namco_lalatachi",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 258,
-   "cat": "namco",
-   "name": "namcoエミテラス所沢店",
-   "handle": "namco_tokoroza",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 259,
-   "cat": "namco",
-   "name": "namco 則武新町店",
-   "handle": "namco_noritake",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 260,
-   "cat": "namco",
-   "name": "namco阪急塚口店",
-   "handle": "namco_tukaguchi",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 261,
-   "cat": "namco",
-   "name": "namcoイオン相模原店",
-   "handle": "namco_sagami",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 262,
-   "cat": "namco",
-   "name": "namcoフジグラン四万十店",
-   "handle": "namco_shimanto",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 263,
-   "cat": "namco",
-   "name": "namco姫路セントラルパークサイバーステーション店",
-   "handle": "namco_himejicp",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 264,
-   "cat": "namco",
-   "name": "namcoアミュプラザ長崎新館店",
-   "handle": "namco_amu_naga",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 265,
-   "cat": "namco",
-   "name": "namcoレイクタウン店",
-   "handle": "LaketownNamco",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 266,
-   "cat": "namco",
-   "name": "namcoアルピコプラザ松本店",
-   "handle": "namco_matsumoto",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 267,
-   "cat": "namco",
-   "name": "namco長岡店",
-   "handle": "namco_nagaoka",
-   "status": "followed",
-   "date": "2026-12-17"
-  },
-  {
-   "n": 268,
-   "cat": "モーリーファンタジー",
-   "name": "モーリーファンタジー【公式】",
-   "handle": "mollyfantasy_of",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 269,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座",
-   "handle": "Rakupa_JP",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 270,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール筑紫野店",
-   "handle": "ChikushinoR",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 271,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール松本店",
-   "handle": "46N3pW4khQ5e9o3",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 272,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール扶桑店",
-   "handle": "raku_fuso",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 273,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール大牟田店",
-   "handle": "rakuichi_oomuta",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 274,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール福岡伊都店",
-   "handle": "itoraku8058900",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 275,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座諫早店",
-   "handle": "isahayarakuichi",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 276,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール福津店",
-   "handle": "RAKU_fukutsu",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 277,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール福岡店",
-   "handle": "raku_fukuoka",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 278,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール大阪ドーム店",
-   "handle": "raku_osakadome",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 279,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール八幡東店",
-   "handle": "raku_yahata",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 280,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール新小松店",
-   "handle": "raku_newkomatsu",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 281,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール京都桂川店",
-   "handle": "raku_kazuragawa",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 282,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンタウン姶良店",
-   "handle": "raku_aira",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 283,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール土浦店",
-   "handle": "raku_tsuchiura",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 284,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール神戸北店",
-   "handle": "raku_kobekita",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 285,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座黒崎店",
-   "handle": "raKu_KurosaKi",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 286,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 させぼ五番街店",
-   "handle": "raku_sasebo5",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 287,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座くりえいと宗像店",
-   "handle": "Raku_Munakata",
-   "status": "followed",
-   "date": "2026-12-18"
-  },
-  {
-   "n": 288,
-   "cat": "楽市楽座",
-   "name": "楽市楽座 福重店",
-   "handle": "raku_fukushige",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 289,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール四條畷店",
-   "handle": "raku_shizyoun",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 290,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオンモール甲府店",
-   "handle": "raku_kofu",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 291,
-   "cat": "楽市楽座",
-   "name": "楽市楽座 210久留米店",
-   "handle": "raku_kurume",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 292,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座イオンモール今治店",
-   "handle": "imabari_R",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 293,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオン甘木店",
-   "handle": "raku_amagi",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 294,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 イオン錦店",
-   "handle": "raku_nishiki",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 295,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座 サンリブ宗像店",
-   "handle": "raku_sunlive",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 296,
-   "cat": "楽市楽座",
-   "name": "【公式】楽市楽座砂津店",
-   "handle": "RAKU_SUNATU",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 297,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームパニック大高",
-   "handle": "GPoodaka",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 298,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームパニックつくば",
-   "handle": "gp_tsukuba",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 299,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "ゲームパニック三郷",
-   "handle": "GP_MISATO",
-   "status": "followed",
-   "date": "2026-12-19"
-  },
-  {
-   "n": 300,
-   "cat": "ゲームセンター・店内コーナー",
-   "name": "めちゃトレめっちゃゲームパークMECHA久居店",
-   "handle": "MECHA_hisai",
-   "status": "followed",
-   "date": "2026-12-19"
-  }
- ],
- "followbackSkip": [
-  "nenene_i1",
-  "felixfbxn",
-  "gNkQgOxjUmXRtkJ",
-  "ren__muscle",
-  "ZentraAI0",
-  "ArdenAI07",
-  "lassetur_n",
-  "NovixAI0",
-  "BeliaFloy90845",
-  "Tomoki87ohisama",
-  "minid708",
-  "AltheaMela30632",
-  "wicnases",
-  "ElmaLyn26763",
-  "y_takenaka0525",
-  "false_notfound",
-  "soccer_stalaa",
-  "kabu_marukyu",
-  "SvU5VXOL7m3jtnh",
-  "haisinshadayon",
-  "pokepara_tohoku",
-  "TomikoMary62301",
-  "ZoraidaNat64564",
-  "Ryokan_Taipei",
-  "1000000000JPY",
-  "DolonusNFT",
-  "nihonpatriot",
-  "Sakura200300_",
-  "fxmasa_dashin",
-  "0x_nation",
-  "Gheefted_01",
-  "0xNickHL",
-  "jewel_soudan",
-  "BrianaHoffa",
-  "boolink",
-  "ShemikaCon33051",
-  "JBL0297",
-  "aqbdegozai",
-  "XCosmosOfficial",
-  "BKatharyn43227",
-  "margarete73774",
-  "MWynell35375",
-  "reoreo_Cafe",
-  "martian_gem",
-  "SmileForeverJa",
-  "0xPeggy_",
-  "ziadul",
-  "pakakkkkboy",
-  "MIYABInccj",
-  "TMdouga_",
-  "getderby",
-  "4aSEwnH7Ed44Xy3",
-  "akimigo1126",
-  "fukuharahiroaki",
-  "musashi1089",
-  "vivienne8316",
-  "Providenci70778",
-  "phe0or",
-  "i2WUktRud740557",
-  "lupin9221",
-  "Zale258",
-  "dezrz16114592",
-  "zig20040902",
-  "tsukasa5698",
-  "parallelworkmot",
-  "Singerly2020",
-  "gorikinarime",
-  "gannsun",
-  "dynam_00126",
-  "thachvosiuu",
-  "H_Inazuki",
-  "yr_fuku0",
-  "GRN_gurume0",
-  "fluxprofiler",
-  "ashfopx",
-  "rahulsldr",
-  "QuinnLuo_Unis",
-  "pbbuq78431187",
-  "Shinonome_MSR",
-  "face__1000",
-  "NorbertRicaud",
-  "Flowerpotpibe",
-  "DISK741229",
-  "i5slNA9sQW53051",
-  "Eren200300",
-  "ik_manab",
-  "Iba_Tiger777",
-  "OREO_smile_",
-  "Aris1565391"
- ],
- "followbackHistory": [
-  {
-   "date": "2026-12-09",
-   "slot": "22:15",
-   "handles": [
-    "quake_staff7",
-    "yuuna_cosgame",
-    "nakamotodaisuki",
-    "nec17092942",
-    "sakura_kurioshi",
-    "TomoCamp555",
-    "katchan_tred",
-    "NeroTsugaru",
-    "dandy_j_",
-    "dice_pokego",
-    "Lc2808_baseball",
-    "0324_yaleyale",
-    "dice_shirop",
-    "ezc7sppk4",
-    "gTPBzXtoAQ24155"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "slot": "06:15",
-   "handles": [
-    "beastman_jp",
-    "xsFG4cghdk62997",
-    "jyana01111452",
-    "Umapro_ryo",
-    "rpaka1125",
-    "kinukawa_2",
-    "gmaru7755",
-    "U5wGgfyJs31141",
-    "NIYAKKUMA5555",
-    "koko006343",
-    "ptx_003c_sp1"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "slot": "18:15",
-   "handles": [
-    "PMafia2025",
-    "d_wd33",
-    "HinoyaAkihabara",
-    "n1c3_2fly",
-    "konami2539",
-    "k_ak_a_sub"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "slot": "19:15",
-   "handles": [
-    "7nanairo_rose",
-    "k_ak_ak_akkk"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "09:15",
-   "handles": [
-    "Tsunoda_Entre",
-    "MASATO__515",
-    "Gauron500",
-    "sasapanda_2025",
-    "jinjinjin1103",
-    "buo11august",
-    "nagisakun10055"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "11:15",
-   "handles": [
-    "Rnyrg",
-    "HIROMI26v",
-    "sumikko2215",
-    "otapo_Marugame",
-    "o_oyamaprize",
-    "sayamirage"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "12:15",
-   "handles": [
-    "98pvb"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "14:20",
-   "handles": [
-    "1988hiroki0114",
-    "qrojd",
-    "medousa1969"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "15:20",
-   "handles": [
-    "hm34BL91OwbOlsC",
-    "BRANDNEWSHINc",
-    "ohnuki_hobby",
-    "genkai_zoo"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "16:20",
-   "handles": [
-    "6SILhWM0QT57416"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "17:20",
-   "handles": [
-    "tapiwokasuki"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "18:20",
-   "handles": [
-    "red_kiritan"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "19:20",
-   "handles": [
-    "a1FJf9IvmO84778",
-    "Gstage_Iizuka",
-    "GiGO_takenotuka"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "21:20",
-   "handles": [
-    "cjixkv"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "22:20",
-   "handles": [
-    "aeumjg",
-    "ijpw39391"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "slot": "15:20",
-   "handles": [
-    "garigarichefcat",
-    "taikichi7777",
-    "kktabo",
-    "iuta22",
-    "Yummyrecipes153",
-    "matsusen4132",
-    "ramin107070"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "slot": "16:20",
-   "handles": [
-    "musuuneko"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "slot": "17:20",
-   "handles": [
-    "HippoCo_Guitars",
-    "sjmgadm",
-    "tkimura89186174"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "slot": "19:20",
-   "handles": [
-    "Mello2ndStudio",
-    "Itte_Kaeri"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "slot": "21:20",
-   "handles": [
-    "k_e_sharp2"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "09:20",
-   "handles": [
-    "sa10booh",
-    "kojika0429",
-    "rxs_2",
-    "X9HgoGIm7ebIyTG",
-    "PChan_2026",
-    "littlebardchan",
-    "ria_love_log"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "11:20",
-   "handles": [
-    "gaudivita"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "12:20",
-   "handles": [
-    "shiori_hibi_",
-    "htest001"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "13:20",
-   "handles": [
-    "acaciadot77",
-    "fiwwVFqzyOSyo6n"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "14:20",
-   "handles": [
-    "pReBEtBIlr33032"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "15:20",
-   "handles": [
-    "BEEPRS_G"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "17:20",
-   "handles": [
-    "Tj_re_bell"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "18:20",
-   "handles": [
-    "bonten3150",
-    "kuwachallekz",
-    "3lpl5WFSlrY0Z9T"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "19:20",
-   "handles": [
-    "onmononxy",
-    "isRQN"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "22:20",
-   "handles": [
-    "YOU_THE_PARTY",
-    "momoncha__n",
-    "chi1173611"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "06:20",
-   "handles": [
-    "rm9um",
-    "ikasama_hobby",
-    "torororone"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "09:20",
-   "handles": [
-    "zjianyuan510",
-    "pjtu57"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "10:20",
-   "handles": [
-    "jawaniigata",
-    "uosan_fishing"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "11:20",
-   "handles": [
-    "CafeaulaitLabo"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "14:20",
-   "handles": [
-    "oyabakahoikusi"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "17:20",
-   "handles": [
-    "RqUKsloKAcik4Bu",
-    "Roi_1027",
-    "simplestjp",
-    "gcmn3"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "18:20",
-   "handles": [
-    "Noah86817075",
-    "suneraku_0210"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "19:20",
-   "handles": [
-    "zannenknegative"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "20:20",
-   "handles": [
-    "kymoonji",
-    "333too3",
-    "QpitUsa55547",
-    "Phenick_origin"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "21:20",
-   "handles": [
-    "saka3y8f"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "slot": "22:20",
-   "handles": [
-    "mpp324"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "06:20",
-   "handles": [
-    "sendai_ramenman",
-    "Ricky62057321",
-    "d4dp7vVMiBU2ytS",
-    "yurisanvenus"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "09:20",
-   "handles": [
-    "masabatu",
-    "sakanchu_ch"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "10:20",
-   "handles": [
-    "avancierl"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "12:20",
-   "handles": [
-    "yajyuuy"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "19:20",
-   "handles": [
-    "odake555"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "20:20",
-   "handles": [
-    "SchiehallionG",
-    "noraneko_pj",
-    "ichibanKUJIshop",
-    "you_chan0120"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "22:20",
-   "handles": [
-    "makokutuna"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "06:20",
-   "handles": [
-    "dragonngt",
-    "back_ground_man"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "08:20",
-   "handles": [
-    "M0M0O14",
-    "KMP5707"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "13:20",
-   "handles": [
-    "J_Jyolly"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "15:20",
-   "handles": [
-    "Takkyu_Restran"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "17:20",
-   "handles": [
-    "shiropo65433180"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "06:20",
-   "handles": [
-    "6968baka",
-    "kawaii_reachan"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "07:20",
-   "handles": [
-    "nagi_amamiya04"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "09:20",
-   "handles": [
-    "serayozora"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "12:20",
-   "handles": [
-    "Taro10926040"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "16:20",
-   "handles": [
-    "Locus_Forestier"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "17:20",
-   "handles": [
-    "uchineko_onimai"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "20:20",
-   "handles": [
-    "vp4m6a",
-    "teishiro_alpaca"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "slot": "22:20",
-   "handles": [
-    "ayappe0605",
-    "ad5yix",
-    "AiYurumohusedo3"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "06:20",
-   "handles": [
-    "Nattchan723",
-    "mikifrc"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "07:20",
-   "handles": [
-    "zudon500",
-    "medimochi"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "12:20",
-   "handles": [
-    "ozutti_2",
-    "muji1105"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "15:20",
-   "handles": [
-    "dollnesia",
-    "shinoofficial5"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "16:20",
-   "handles": [
-    "tencho_nakayama"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "17:20",
-   "handles": [
-    "kayavzs"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "18:20",
-   "handles": [
-    "ns1980917"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "19:20",
-   "handles": [
-    "acsach_skoike"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "20:20",
-   "handles": [
-    "yosuke__torii",
-    "nanos_vasi",
-    "hinohisato"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "21:20",
-   "handles": [
-    "ryuichi19730707"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "06:20",
-   "handles": [
-    "jirorian75123",
-    "take1979t",
-    "doumousibainu"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "12:20",
-   "handles": [
-    "PD6JR4zEZV79083",
-    "haku_sumi",
-    "AIjcex_Art"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "14:20",
-   "handles": [
-    "OgameCEO",
-    "CHACKma_",
-    "bunny_danchou"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "18:20",
-   "handles": [
-    "ORI2024202463"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "19:20",
-   "handles": [
-    "tamagawa24kawa"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "20:20",
-   "handles": [
-    "GeorgeTeruya"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "slot": "22:20",
-   "handles": [
-    "DailyArtWithM"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "slot": "06:20",
-   "handles": [
-    "kyoto_ramen123",
-    "YRAJKNibG92696"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "slot": "11:20",
-   "handles": [
-    "soyosoyomogmog"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "slot": "12:20",
-   "handles": [
-    "shokunohakken"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "slot": "14:20",
-   "handles": [
-    "S13_SpeedStars"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "slot": "21:20",
-   "handles": [
-    "okako09181"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "slot": "22:20",
-   "handles": [
-    "yasutama118"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "slot": "06:20",
-   "handles": [
-    "budousagiu",
-    "hayapi_1208",
-    "sekimoti",
-    "REBOOT72318730",
-    "ai_com_diary"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "slot": "12:20",
-   "handles": [
-    "luoyike2003"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "slot": "14:20",
-   "handles": [
-    "toreyoreking"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "slot": "17:20",
-   "handles": [
-    "makoshoji"
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "slot": "21:20",
-   "handles": [
-    "sun_flowers25"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "slot": "14:20",
-   "handles": [
-    "in_field_ec"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "slot": "16:20",
-   "handles": [
-    "PlanetNatureOnX"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "slot": "09:20",
-   "handles": [
-    "68sJo"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "slot": "10:20",
-   "handles": [
-    "otaku_training"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "slot": "20:20",
-   "handles": [
-    "toodocoo02"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "slot": "06:20",
-   "handles": [
-    "Bizmanga_",
-    "niwasedashika"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "slot": "08:20",
-   "handles": [
-    "ShintaronH"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "slot": "16:20",
-   "handles": [
-    "amagaseyu_ri07"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "slot": "18:20",
-   "handles": [
-    "jiroo_ch"
-   ]
-  }
- ],
- "likerFollowHistory": [
-  {
-   "date": "2026-12-24",
-   "slot": "18:20",
-   "post": "2135857983389331701",
-   "handles": [
-    "2vmAFMCnVU51958",
-    "Rhap_amakusa3",
-    "mao_madobe"
-   ]
-  }
- ]
+  "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
+  "perStep": 10,
+  "nextAt": 330,
+  "history": [
+    {
+      "date": "2026-12-05",
+      "slot": "20:15",
+      "followers": 20,
+      "followed": [
+        "musubiya_games",
+        "cranegame_mebs",
+        "ryugasaki_0325",
+        "cranemart_info",
+        "musubiya_nara",
+        "CGS_iwatsuki",
+        "mandai_BiVi_SS",
+        "amusekumagaya",
+        "icrane_sagami",
+        "ufo_koshigaya"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "21:15",
+      "followers": 30,
+      "followed": [
+        "ufo_aizu",
+        "ACEGAMEFIELD2",
+        "yuugijo",
+        "crapa211101",
+        "ACEGAMEFIELD",
+        "ACEGAMEFIELD4",
+        "crapa221216",
+        "tore2_miyazaki",
+        "crane_oukoku",
+        "ACEGAMEFIELD3"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "17:15",
+      "followers": 43,
+      "followed": [
+        "sanjo_i_crane",
+        "oca_kmi",
+        "CrapaTonami",
+        "GP_SHINSAIBASHI",
+        "hapipiland_1024",
+        "GECCHU_SAKAI",
+        "GP_kawagoe",
+        "crane_oukoku_sy",
+        "cca_nrt",
+        "Asobikuru_miku"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "06:15",
+      "followers": 51,
+      "followed": [
+        "helpAkiba",
+        "kingmart_12",
+        "ufo_shibata",
+        "ufo_niigata",
+        "Chibakan_Prize",
+        "otachu_ngk_p",
+        "matsukancrane",
+        "irumaplize",
+        "JoetsuPrize",
+        "GuruTateTorerun"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "14:15",
+      "followers": 60,
+      "followed": [
+        "asobase_prize",
+        "mansou_k_amuse",
+        "ibakan_amuse",
+        "yachikan_amuse",
+        "yuukicranegame",
+        "toukanamuse",
+        "guru2_m_amuse",
+        "funakan_UFO",
+        "ufo_sado",
+        "guruUshikuplize"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "22:15",
+      "followers": 74,
+      "followed": [
+        "gr2yamato_amuse",
+        "sinsekai_game",
+        "toretore_takeo",
+        "6adCJUJZSn71293",
+        "VIVAraki_",
+        "lemonde_sugamo",
+        "LemondeKomagata",
+        "tec_kawagoe",
+        "asobiya1go",
+        "gstagehamamachi"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "09:15",
+      "followers": 80,
+      "followed": [
+        "DenngekiM",
+        "mama_yamamama",
+        "am_gameapple",
+        "ypark_himeji",
+        "DengekiK",
+        "u_obiyamati",
+        "donkicranegame",
+        "amuse_yorozuya",
+        "otakaratendoufo",
+        "UFO03641028"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "15:15",
+      "followers": 90,
+      "followed": [
+        "hachioujicrane",
+        "tsuruokaprize",
+        "mokkaidou",
+        "toruru_himejix",
+        "GENDA_GiGO",
+        "GiGO_nakama",
+        "GiGO_Kanayama",
+        "GiGO_kabukicho",
+        "GiGO_Akiba_5",
+        "GiGO_Sasashima"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "20:15",
+      "followers": 100,
+      "followed": [
+        "GiGO_Sohonten",
+        "GiGO_chatan",
+        "GiGO_Ikebukuro1",
+        "GiGO_Isahaya",
+        "GiGO_tenjin",
+        "Taito_Citymall",
+        "TFS_myouden",
+        "OlinasTfs",
+        "Taito_baba",
+        "Taito_Yodobash1"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "06:15",
+      "followers": 118,
+      "followed": [
+        "Taito_Papillon",
+        "Taito_Tanuki",
+        "Taito_Mizo2",
+        "taito_f_joetsu"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "17:15",
+      "followers": 127,
+      "followed": [
+        "Taito_Sannomiya",
+        "tfs_kawasaki",
+        "tfs_taniyama",
+        "TFS_HIGAHIRO",
+        "Taito_Ati",
+        "TFS_NGT24",
+        "taito_saga",
+        "tfs_shizuoka",
+        "tfstsubasan",
+        "tfs_kaifutaba"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "19:15",
+      "followers": 131,
+      "followed": [
+        "tfs_maebashi",
+        "TFSoyama",
+        "Tfs_Omiya",
+        "Taito_Tonda",
+        "tfs_himeji",
+        "Taito_Morioka",
+        "tfs_utsunomiya",
+        "tfs_kawagoe",
+        "tfs_kobe",
+        "Taito_Ariomatsu"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "09:15",
+      "followers": 141,
+      "followed": [
+        "Taito_M_Osawa",
+        "tfs_hachinohe",
+        "tfs_nanki",
+        "Taito_Settsu",
+        "Taito_Noichi",
+        "tfs_mukogaoka",
+        "tfs_izumi"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "14:20",
+      "followers": 151,
+      "followed": [
+        "tfs_akashi",
+        "tfs_daimonchou",
+        "tfs_takasakiopa",
+        "tfs_hamakita",
+        "TaitoFS_bunji",
+        "TFS_naraekimae",
+        "taitomitominami",
+        "TFS_shinmatsudo",
+        "tfs_wakayama",
+        "Taito_mitoyo"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "22:20",
+      "followers": 161,
+      "followed": [
+        "tfs_shimotsuma",
+        "tfs_yatomi",
+        "tfs_suminodou",
+        "tfs_gobo",
+        "Taito_isehara",
+        "TFS_SHINKURA",
+        "tfs_ShinUrayasu",
+        "tfs_fujinomiya",
+        "tfs_himeji2",
+        "F37217309"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "15:20",
+      "followers": 172,
+      "followed": [
+        "tfs_askgcom1",
+        "Taito_Rinku",
+        "tfs_bando",
+        "TFStokushige",
+        "TFS_Minatogawa",
+        "TFSbeppu",
+        "TFS_tokushige",
+        "Taito_gakuen"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "19:20",
+      "followers": 180,
+      "followed": [
+        "Taito_Merx",
+        "taito_f_miyuki",
+        "crane_game_park",
+        "machidajorna",
+        "ROUND1_AMPRIZE",
+        "r1_y_nishi",
+        "r1_fuji",
+        "Round1_official",
+        "r1_fukuoka",
+        "r1_susukino"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "10:20",
+      "followers": 190,
+      "followed": [
+        "r1_niigata",
+        "r1_nakagawa",
+        "r1_ginowan",
+        "r1_hakata",
+        "r1_nigatake",
+        "r1_kumamoto",
+        "r1_kyoto",
+        "r1_kanazawa",
+        "r1_a_kashiwa",
+        "r1_morioka"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "15:20",
+      "followers": 200,
+      "followed": [
+        "r1_kasugai",
+        "r1_asahikawa",
+        "r1_akita",
+        "r1_okayama",
+        "r1_utunomiya",
+        "r1_hakodate",
+        "r1_ichikawa",
+        "r1_kichijouji",
+        "r1_suruga",
+        "r1_tokushima"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "22:20",
+      "followers": 212,
+      "followed": [
+        "r1_nara_minara",
+        "r1_ageo",
+        "r1_narashino",
+        "r1_kokura",
+        "r1_takamatu",
+        "r1_itabasi",
+        "r1_ikeihin",
+        "r1_ooita",
+        "r1_souka",
+        "r1_kurihasi"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "10:20",
+      "followers": 220,
+      "followed": [
+        "r1_fukusima",
+        "round1_sendaiiz",
+        "r1_warabi",
+        "r1_hanaten",
+        "r1_moriguchi",
+        "r1_kounosu",
+        "r1_kishiwada",
+        "r1_takachaya",
+        "r1_dctokyoplaza",
+        "r1_murayama"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "20:20",
+      "followers": 235,
+      "followed": [
+        "r1_kamisato",
+        "r1_h_yodo",
+        "r1_r_izumi",
+        "r1_takatsu",
+        "r1_hirakata",
+        "r1_ichiharaten",
+        "r1_yachiyo",
+        "r1nagano",
+        "r1_amagasaki",
+        "r1_takarazuka"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "06:20",
+      "followers": 241,
+      "followed": [
+        "r1_ashikaga",
+        "namco_umeda",
+        "namco_pombashi",
+        "namco_hakata",
+        "namco_ike296",
+        "namco_naha",
+        "namco_odaka",
+        "namco_hikarino",
+        "namco_matsudo",
+        "namco_kumamoto"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "12:20",
+      "followers": 250,
+      "followed": [
+        "namco_kamiyacho",
+        "namco_kakami",
+        "namco_maebashi",
+        "namco_sapporofa",
+        "namco_lalafuku",
+        "namco_tsukuba2",
+        "n_hikone",
+        "namco_tsurumi",
+        "namco_wcsapporo",
+        "namco_nagasaki"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "08:20",
+      "followers": 260,
+      "followed": [
+        "namco_tsukuba",
+        "namco_nagoyaDom",
+        "namco_rasora",
+        "namco_urasoe",
+        "namco_momochi",
+        "namco_kitatoda",
+        "namco_wasada",
+        "namco_ube",
+        "namco_atsuta",
+        "namco_saku"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "06:20",
+      "followers": 271,
+      "followed": [
+        "namco_otori",
+        "namco_hatsukaic",
+        "namco_isezakich",
+        "namco_Yvivre",
+        "namco_togo",
+        "namco_ytakada",
+        "namco_nagakute",
+        "namco_alpark",
+        "namco_mihara",
+        "namco_lalatachi"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "17:20",
+      "followers": 280,
+      "followed": [
+        "namco_tokoroza",
+        "namco_noritake",
+        "namco_tukaguchi",
+        "namco_sagami",
+        "namco_shimanto",
+        "namco_himejicp",
+        "namco_amu_naga",
+        "LaketownNamco",
+        "namco_matsumoto",
+        "namco_nagaoka"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "12:20",
+      "followers": 290,
+      "followed": [
+        "mollyfantasy_of",
+        "Rakupa_JP",
+        "ChikushinoR",
+        "46N3pW4khQ5e9o3",
+        "raku_fuso",
+        "rakuichi_oomuta",
+        "itoraku8058900",
+        "isahayarakuichi",
+        "RAKU_fukutsu",
+        "raku_fukuoka"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "20:20",
+      "followers": 302,
+      "followed": [
+        "raku_osakadome",
+        "raku_yahata",
+        "raku_newkomatsu",
+        "raku_kazuragawa",
+        "raku_aira",
+        "raku_tsuchiura",
+        "raku_kobekita",
+        "raKu_KurosaKi",
+        "raku_sasebo5",
+        "Raku_Munakata"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "12:20",
+      "followers": 311,
+      "followed": [
+        "raku_fukushige",
+        "raku_shizyoun",
+        "raku_kofu",
+        "raku_kurume",
+        "imabari_R",
+        "raku_amagi",
+        "raku_nishiki",
+        "raku_sunlive",
+        "RAKU_SUNATU",
+        "GPoodaka"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "22:20",
+      "followers": 320,
+      "followed": [
+        "gp_tsukuba",
+        "GP_MISATO",
+        "MECHA_hisai"
+      ]
+    }
+  ],
+  "list": [
+    {
+      "n": 1,
+      "cat": "クレーンゲーム専門店",
+      "name": "結屋 新世界店【クレーンゲーム専門店】",
+      "handle": "musubiya_games",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 2,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム倉庫 前橋店",
+      "handle": "cranegame_mebs",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 3,
+      "cat": "クレーンゲーム専門店",
+      "name": "iクレーン龍ケ崎店 クレーンゲーム専門店",
+      "handle": "ryugasaki_0325",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 4,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレマ統括店長＠クレーンマート公式",
+      "handle": "cranemart_info",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 5,
+      "cat": "クレーンゲーム専門店",
+      "name": "結屋大和郡山店【クレーンゲーム専門店】",
+      "handle": "musubiya_nara",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 6,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム倉庫岩槻店",
+      "handle": "CGS_iwatsuki",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 7,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム専門店万代BiVi新さっぽろ店【公式】",
+      "handle": "mandai_BiVi_SS",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 8,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム倉庫熊谷店",
+      "handle": "amusekumagaya",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 9,
+      "cat": "クレーンゲーム専門店",
+      "name": "iクレーン相模原店【クレーンゲーム専門店】",
+      "handle": "icrane_sagami",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 10,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム専門店iクレーン越谷店",
+      "handle": "ufo_koshigaya",
+      "status": "followed",
+      "date": "2026-12-05"
+    },
+    {
+      "n": 11,
+      "cat": "クレーンゲーム専門店",
+      "name": "iクレーン会津若松店 東北最大級クレーンゲーム専門店",
+      "handle": "ufo_aizu",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 12,
+      "cat": "クレーンゲーム専門店",
+      "name": "ACE GAME FIELD 神戸ハーバランド店【クレーンゲーム専門店】",
+      "handle": "ACEGAMEFIELD2",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 13,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム専門店・遊戯場",
+      "handle": "yuugijo",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 14,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンパーク クレパ八街店",
+      "handle": "crapa211101",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 15,
+      "cat": "クレーンゲーム専門店",
+      "name": "ACE GAME FIELD 三宮店【クレーンゲーム専門店】",
+      "handle": "ACEGAMEFIELD",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 16,
+      "cat": "クレーンゲーム専門店",
+      "name": "ACE GAME FIELD 宝塚店【クレーンゲーム専門店】",
+      "handle": "ACEGAMEFIELD4",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 17,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンパーク　クレパ新発田店",
+      "handle": "crapa221216",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 18,
+      "cat": "クレーンゲーム専門店",
+      "name": "トレトレ倉庫宮崎店［クレーンゲーム専門店］",
+      "handle": "tore2_miyazaki",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 19,
+      "cat": "クレーンゲーム専門店",
+      "name": "【公式】わくわくクレーンゲーム王国上大岡店",
+      "handle": "crane_oukoku",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 20,
+      "cat": "クレーンゲーム専門店",
+      "name": "ACE GAME FIELD 神戸ハーバーセンター店【クレーンゲーム専門店】",
+      "handle": "ACEGAMEFIELD3",
+      "status": "followed",
+      "date": "2026-12-06"
+    },
+    {
+      "n": 21,
+      "cat": "クレーンゲーム専門店",
+      "name": "iクレーン三条店│クレーンゲーム専門店",
+      "handle": "sanjo_i_crane",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 22,
+      "cat": "クレーンゲーム専門店",
+      "name": "大阪クレーンエース 光明池店",
+      "handle": "oca_kmi",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 23,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンパーク　クレパ砺波店",
+      "handle": "CrapaTonami",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 24,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム専門店ゲームパニック心斎橋",
+      "handle": "GP_SHINSAIBASHI",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 25,
+      "cat": "クレーンゲーム専門店",
+      "name": "ハピピランド日向店（クレーンゲーム専門店）",
+      "handle": "hapipiland_1024",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 26,
+      "cat": "クレーンゲーム専門店",
+      "name": "ゲッチュ堺店【クレーンゲーム専門店】",
+      "handle": "GECCHU_SAKAI",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 27,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム専門店 GAME PANIC川越店",
+      "handle": "GP_kawagoe",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 28,
+      "cat": "クレーンゲーム専門店",
+      "name": "わくわくクレーンゲーム王国 新横浜店 -鬼滅の刃・フィギュアいっぱい-",
+      "handle": "crane_oukoku_sy",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 29,
+      "cat": "クレーンゲーム専門店",
+      "name": "千葉クレーンエース 成東店",
+      "handle": "cca_nrt",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 30,
+      "cat": "クレーンゲーム専門店",
+      "name": "ハンターズ堺三国ケ丘店【クレーンゲーム専門店】",
+      "handle": "Asobikuru_miku",
+      "status": "followed",
+      "date": "2026-12-07"
+    },
+    {
+      "n": 31,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム専門店 Help",
+      "handle": "helpAkiba",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 32,
+      "cat": "クレーンゲーム専門店",
+      "name": "キングマート＠クレーンゲーム専門店準備中",
+      "handle": "kingmart_12",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 33,
+      "cat": "クレーンゲーム専門店",
+      "name": "クレーンゲーム専門店 トレッタ",
+      "handle": "iKaKYTXHP4raa6b",
+      "status": "skip"
+    },
+    {
+      "n": 34,
+      "cat": "クレーンゲーム専門店",
+      "name": "i クレーン新発田店 クレーンゲームの聖地",
+      "handle": "ufo_shibata",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 35,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "おたちゅう新潟本店クレーンゲームステーション",
+      "handle": "ufo_niigata",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 36,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "千葉鑑定団酒々井店内クレーンゲームコーナー",
+      "handle": "Chibakan_Prize",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 37,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "おたちゅう長岡店クレーンゲーム",
+      "handle": "otachu_ngk_p",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 38,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "千葉鑑定団松戸店クレーンゲーム",
+      "handle": "matsukancrane",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 39,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ぐるぐる大帝国入間店クレーンゲーム",
+      "handle": "irumaplize",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 40,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "おたちゅう上越店クレーンゲームコーナー 高田公園から徒歩約5分",
+      "handle": "JoetsuPrize",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 41,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ぐるぐる大帝国館林店クレーンゲーム",
+      "handle": "GuruTateTorerun",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 42,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "アソベース豊川店 クレーンゲーム",
+      "handle": "asobase_prize",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 43,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "マンガ倉庫古賀店公式アミューズメント/クレーンゲーム/ガチャポン",
+      "handle": "mansou_k_amuse",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 44,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "茨城鑑定団　神栖店【クレーンゲーム】",
+      "handle": "ibakan_amuse",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 45,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "千葉鑑定団八千代店クレーンゲーム",
+      "handle": "yachikan_amuse",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 46,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ぐるぐる大帝国結城店 クレーンゲーム",
+      "handle": "yuukicranegame",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 47,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "千葉鑑定団東金店クレーンゲーム",
+      "handle": "toukanamuse",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 48,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ぐるぐる大帝国三郷店クレーンゲーム",
+      "handle": "guru2_m_amuse",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 49,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "千葉鑑定団船橋店　クレーンゲーム",
+      "handle": "funakan_UFO",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 50,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "おたちゅう佐渡佐和田店　クレーンゲームコーナー",
+      "handle": "ufo_sado",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 51,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ぐるぐる大帝国牛久店クレーンゲーム",
+      "handle": "guruUshikuplize",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 52,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ぐるぐる大帝国大和店 クレーンゲームコーナー",
+      "handle": "gr2yamato_amuse",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 53,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "【公式】ベターラック 新世界本店『クレーンゲーム』",
+      "handle": "sinsekai_game",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 54,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "マンガ倉庫武雄店クレーンゲーム",
+      "handle": "toretore_takeo",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 55,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "クレーンゲームフィールド（ファンキーポリス明石土山店）",
+      "handle": "6adCJUJZSn71293",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 56,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "あそVIVA 阪急茨木店【ゲームセンター】",
+      "handle": "VIVAraki_",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 57,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ル・モンド巣鴨＠ゲームセンター【公式】",
+      "handle": "lemonde_sugamo",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 58,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームセンター ル・モンド駒形",
+      "handle": "LemondeKomagata",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 59,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "テクモピア川越店@ゲームセンター",
+      "handle": "tec_kawagoe",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 60,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームセンター遊日屋 壱号店・弐号店",
+      "handle": "asobiya1go",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 61,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "G-stage浜町＠青いピラミッドのゲームセンター",
+      "handle": "gstagehamamachi",
+      "status": "followed",
+      "date": "2026-12-08"
+    },
+    {
+      "n": 62,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームセンター電撃都城",
+      "handle": "DenngekiM",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 63,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームセンター田所",
+      "handle": "mama_yamamama",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 64,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "静岡ゲームセンターアップル公式",
+      "handle": "am_gameapple",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 65,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "【公式】ゆめパーク ゆめタウン姫路【ゲームセンター】",
+      "handle": "ypark_himeji",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 66,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームセンター電撃鹿屋",
+      "handle": "DengekiK",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 67,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームセンターu！帯屋町店",
+      "handle": "u_obiyamati",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 68,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ドンキ の ゲーセン【公式】",
+      "handle": "donkicranegame",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 69,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "萬屋八戸城下店 UFOキャッチャー",
+      "handle": "amuse_yorozuya",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 70,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "お宝中古市場山形天童店UFOキャッチャー",
+      "handle": "otakaratendoufo",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 71,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ドン・キホーテ大村インター店内 UFOキャッチャーコーナー",
+      "handle": "UFO03641028",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 72,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ぐるぐる大帝国八王子店クレーンゲーム",
+      "handle": "hachioujicrane",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 73,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "おたちゅう鶴岡店クレーンゲームコーナー",
+      "handle": "tsuruokaprize",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 74,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "”もっかい堂”子供が、かがやくゲームセンター",
+      "handle": "mokkaidou",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 75,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームセンター・とるる【公式】",
+      "handle": "toruru_himejix",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 76,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGOグループのお店 公式",
+      "handle": "GENDA_GiGO",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 77,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO中間",
+      "handle": "GiGO_nakama",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 78,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO 金山",
+      "handle": "GiGO_Kanayama",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 79,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO 新宿歌舞伎町",
+      "handle": "GiGO_kabukicho",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 80,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO 秋葉原5号館",
+      "handle": "GiGO_Akiba_5",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 81,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO マーケットスクエアささしま",
+      "handle": "GiGO_Sasashima",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 82,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO総本店",
+      "handle": "GiGO_Sohonten",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 83,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO 北谷",
+      "handle": "GiGO_chatan",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 84,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO 池袋１号館",
+      "handle": "GiGO_Ikebukuro1",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 85,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO 諫早",
+      "handle": "GiGO_Isahaya",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 86,
+      "cat": "GiGO（セガ系）",
+      "name": "GiGO 福岡天神",
+      "handle": "GiGO_tenjin",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 87,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション 綾瀬店",
+      "handle": "Taito_Ayase",
+      "status": "skip"
+    },
+    {
+      "n": 88,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション 小田原シティーモール",
+      "handle": "Taito_Citymall",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 89,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション 浜松店",
+      "handle": "Taito_Hamamatsu",
+      "status": "skip"
+    },
+    {
+      "n": 90,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション 祖師ヶ谷大蔵店",
+      "handle": "Taito_Soshigaya",
+      "status": "skip"
+    },
+    {
+      "n": 91,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション豊橋店",
+      "handle": "Taito_Toyohashi",
+      "status": "skip"
+    },
+    {
+      "n": 92,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーション　イオン市川妙典店",
+      "handle": "TFS_myouden",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 93,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション オリナス錦糸町店",
+      "handle": "OlinasTfs",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 94,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション 高田馬場店",
+      "handle": "Taito_baba",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 95,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション ヨドバシ博多店",
+      "handle": "Taito_Yodobash1",
+      "status": "followed",
+      "date": "2026-12-09"
+    },
+    {
+      "n": 96,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション 博多パピヨンプラザ",
+      "handle": "Taito_Papillon",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 97,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション札幌狸小路店",
+      "handle": "Taito_Tanuki",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 98,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション 溝の口2号店",
+      "handle": "Taito_Mizo2",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 99,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション上越店",
+      "handle": "taito_f_joetsu",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 100,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション三宮西館店",
+      "handle": "Taito_Sannomiya",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 101,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーション川崎ルフロン店",
+      "handle": "tfs_kawasaki",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 102,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション N's CITY谷山店",
+      "handle": "tfs_taniyama",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 103,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションゆめタウン東広島",
+      "handle": "TFS_HIGAHIRO",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 104,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション郡山アティ店",
+      "handle": "Taito_Ati",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 105,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション イオン新潟西店",
+      "handle": "TFS_NGT24",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 106,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション モラージュ佐賀店",
+      "handle": "taito_saga",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 107,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーション静岡店",
+      "handle": "tfs_shizuoka",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 108,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション燕三条店",
+      "handle": "tfstsubasan",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 109,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション ラザウォーク甲斐双葉店　アミューズメント棟2階",
+      "handle": "tfs_kaifutaba",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 110,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーション前橋リリカ店",
+      "handle": "tfs_maebashi",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 111,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション小山店",
+      "handle": "TFSoyama",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 112,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーション イオンスタイル大宮西口駅前店",
+      "handle": "Tfs_Omiya",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 113,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション摂津富田店",
+      "handle": "Taito_Tonda",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 114,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション 姫路店",
+      "handle": "tfs_himeji",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 115,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション盛岡南",
+      "handle": "Taito_Morioka",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 116,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション イオンモール銚子店",
+      "handle": "Taito_Choshi",
+      "status": "skip"
+    },
+    {
+      "n": 117,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーショントナリエ宇都宮",
+      "handle": "tfs_utsunomiya",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 118,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーションクレアモール川越店",
+      "handle": "tfs_kawagoe",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 119,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションHAT神戸店",
+      "handle": "tfs_kobe",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 120,
+      "cat": "タイトーステーション",
+      "name": "タイトーステーション アリオ松本店",
+      "handle": "Taito_Ariomatsu",
+      "status": "followed",
+      "date": "2026-12-10"
+    },
+    {
+      "n": 121,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション南大沢店",
+      "handle": "Taito_M_Osawa",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 122,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション 八戸店",
+      "handle": "tfs_hachinohe",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 123,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション イオンモール高の原店",
+      "handle": "TFS_Takanohara",
+      "status": "skip"
+    },
+    {
+      "n": 124,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーションオークワ南紀店",
+      "handle": "tfs_nanki",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 125,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション　イオンフードスタイル摂津富田店",
+      "handle": "Taito_Settsu",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 126,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション 野市店",
+      "handle": "Taito_Noichi",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 127,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション 向ヶ丘遊園店",
+      "handle": "tfs_mukogaoka",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 128,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション ニシムタ出水店",
+      "handle": "tfs_izumi",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 129,
+      "cat": "タイトーステーション",
+      "name": "タイトーF ステーションアスピア明石店",
+      "handle": "tfs_akashi",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 130,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション大宮大門町店",
+      "handle": "tfs_daimonchou",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 131,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション 高崎オーパ店",
+      "handle": "tfs_takasakiopa",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 132,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション プレ葉浜北店",
+      "handle": "tfs_hamakita",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 133,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション 国分寺店",
+      "handle": "TaitoFS_bunji",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 134,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション 奈良駅前三条通店",
+      "handle": "TFS_naraekimae",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 135,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーションイオンタウン水戸南",
+      "handle": "taitomitominami",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 136,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション イオン新松戸店",
+      "handle": "TFS_shinmatsudo",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 137,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション和歌山店",
+      "handle": "tfs_wakayama",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 138,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションゆめタウン三豊店",
+      "handle": "Taito_mitoyo",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 139,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションイオンモール下妻店",
+      "handle": "tfs_shimotsuma",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 140,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション弥富店",
+      "handle": "tfs_yatomi",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 141,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション住道",
+      "handle": "tfs_suminodou",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 142,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション御坊",
+      "handle": "tfs_gobo",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 143,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションイオン伊勢原店",
+      "handle": "Taito_isehara",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 144,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションマルナカ新倉敷店",
+      "handle": "TFS_SHINKURA",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 145,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション ニューコースト新浦安店",
+      "handle": "tfs_ShinUrayasu",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 146,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションイオンモール富士宮",
+      "handle": "tfs_fujinomiya",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 147,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション姫路2号店",
+      "handle": "tfs_himeji2",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 148,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションダイエー湊川店",
+      "handle": "F37217309",
+      "status": "followed",
+      "date": "2026-12-11"
+    },
+    {
+      "n": 149,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション足利コムファースト店",
+      "handle": "tfs_askgcom1",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 150,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションりんくうシークル店1号店",
+      "handle": "Taito_Rinku",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 151,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションヨークタウン坂東店",
+      "handle": "tfs_bando",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 152,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション徳重店",
+      "handle": "TFStokushige",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 153,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション ダイエー湊川店",
+      "handle": "TFS_Minatogawa",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 154,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーション別府店",
+      "handle": "TFSbeppu",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 155,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションヒルズウォーク徳重",
+      "handle": "TFS_tokushige",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 156,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーション イオンフードスタイル神戸学園店",
+      "handle": "Taito_gakuen",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 157,
+      "cat": "タイトーステーション",
+      "name": "タイトーＦステーション 山口メルクス店",
+      "handle": "Taito_Merx",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 158,
+      "cat": "タイトーステーション",
+      "name": "タイトーFステーションゆめタウンみゆき店",
+      "handle": "taito_f_miyuki",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 159,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン クレーンゲームパーク調布駅前店",
+      "handle": "crane_game_park",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 160,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン　クレーンゲームパーク町田ジョルナ店",
+      "handle": "machidajorna",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 161,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンアミューズメント［公式］",
+      "handle": "ROUND1_AMPRIZE",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 162,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン横浜駅西口店",
+      "handle": "r1_y_nishi",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 163,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン 富士店",
+      "handle": "r1_fuji",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 164,
+      "cat": "ラウンドワン",
+      "name": "【公式】ラウンドワン",
+      "handle": "Round1_official",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 165,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン福岡天神店",
+      "handle": "r1_fukuoka",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 166,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン札幌すすきの店",
+      "handle": "r1_susukino",
+      "status": "followed",
+      "date": "2026-12-12"
+    },
+    {
+      "n": 167,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム新潟店",
+      "handle": "r1_niigata",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 168,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム中川１号線店",
+      "handle": "r1_nakagawa",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 169,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム沖縄・宜野湾店",
+      "handle": "r1_ginowan",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 170,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム博多半道橋店",
+      "handle": "r1_hakata",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 171,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン仙台苦竹店",
+      "handle": "r1_nigatake",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 172,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム熊本店",
+      "handle": "r1_kumamoto",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 173,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン京都河原町店",
+      "handle": "r1_kyoto",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 174,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム 金沢店",
+      "handle": "r1_kanazawa",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 175,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアムアリオ柏店",
+      "handle": "r1_a_kashiwa",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 176,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム盛岡店",
+      "handle": "r1_morioka",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 177,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアムヨロッカ春日井店",
+      "handle": "r1_kasugai",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 178,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム 旭川店",
+      "handle": "r1_asahikawa",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 179,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン 秋田店",
+      "handle": "r1_akita",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 180,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム岡山妹尾店",
+      "handle": "r1_okayama",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 181,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム宇都宮店",
+      "handle": "r1_utunomiya",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 182,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム函館店",
+      "handle": "r1_hakodate",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 183,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン市川鬼高店",
+      "handle": "r1_ichikawa",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 184,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン吉祥寺店",
+      "handle": "r1_kichijouji",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 185,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン静岡駿河店",
+      "handle": "r1_suruga",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 186,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン徳島・万代店",
+      "handle": "r1_tokushima",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 187,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム 奈良 ミ・ナーラ店",
+      "handle": "r1_nara_minara",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 188,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン上尾店",
+      "handle": "r1_ageo",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 189,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン習志野店",
+      "handle": "r1_narashino",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 190,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム小倉店",
+      "handle": "r1_kokura",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 191,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン高松店",
+      "handle": "r1_takamatu",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 192,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム板橋店",
+      "handle": "r1_itabasi",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 193,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン池袋店景品情報",
+      "handle": "r1_ikeihin",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 194,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム大分店",
+      "handle": "r1_ooita",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 195,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン草加店",
+      "handle": "r1_souka",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 196,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム さいたま栗橋店",
+      "handle": "r1_kurihasi",
+      "status": "followed",
+      "date": "2026-12-13"
+    },
+    {
+      "n": 197,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム福島店",
+      "handle": "r1_fukusima",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 198,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム仙台泉店",
+      "handle": "round1_sendaiiz",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 199,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンわらび店",
+      "handle": "r1_warabi",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 200,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム城東放出店",
+      "handle": "r1_hanaten",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 201,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン守口店",
+      "handle": "r1_moriguchi",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 202,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンさいたま・鴻巣店",
+      "handle": "r1_kounosu",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 203,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン岸和田店",
+      "handle": "r1_kishiwada",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 204,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン津・高茶屋店",
+      "handle": "r1_takachaya",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 205,
+      "cat": "ラウンドワン",
+      "name": "【公式】ラウンドワンスタジアムダイバーシティ東京プラザ店",
+      "handle": "r1_dctokyoplaza",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 206,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム 武蔵村山店",
+      "handle": "r1_murayama",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 207,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンさいたま・上里店",
+      "handle": "r1_kamisato",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 208,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン東淀川店",
+      "handle": "r1_h_yodo",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 209,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンららぽーと和泉店",
+      "handle": "r1_r_izumi",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 210,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン高津店",
+      "handle": "r1_takatsu",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 211,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム枚方店",
+      "handle": "r1_hirakata",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 212,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン市原店",
+      "handle": "r1_ichiharaten",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 213,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン八千代村上店",
+      "handle": "r1_yachiyo",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 214,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワンスタジアム長野店",
+      "handle": "r1nagano",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 215,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン尼崎店",
+      "handle": "r1_amagasaki",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 216,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン宝塚店",
+      "handle": "r1_takarazuka",
+      "status": "followed",
+      "date": "2026-12-14"
+    },
+    {
+      "n": 217,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン足利店",
+      "handle": "r1_ashikaga",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 218,
+      "cat": "ラウンドワン",
+      "name": "ラウンドワン_柏店",
+      "handle": "r1_kashiwa",
+      "status": "skip"
+    },
+    {
+      "n": 219,
+      "cat": "namco",
+      "name": "namco梅田店",
+      "handle": "namco_umeda",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 220,
+      "cat": "namco",
+      "name": "namco大阪日本橋店",
+      "handle": "namco_pombashi",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 221,
+      "cat": "namco",
+      "name": "namco博多ﾊﾞｽﾀｰﾐﾅﾙ店",
+      "handle": "namco_hakata",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 222,
+      "cat": "namco",
+      "name": "namco池袋店",
+      "handle": "namco_ike296",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 223,
+      "cat": "namco",
+      "name": "namco那覇メインプレイス店",
+      "handle": "namco_naha",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 224,
+      "cat": "namco",
+      "name": "namcoイオンモール大高店【公式】",
+      "handle": "namco_odaka",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 225,
+      "cat": "namco",
+      "name": "namcoゆめタウン光の森店",
+      "handle": "namco_hikarino",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 226,
+      "cat": "namco",
+      "name": "namco松戸店",
+      "handle": "namco_matsudo",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 227,
+      "cat": "namco",
+      "name": "namcoワンダーシティ南熊本店",
+      "handle": "namco_kumamoto",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 228,
+      "cat": "namco",
+      "name": "namco広島紙屋町店",
+      "handle": "namco_kamiyacho",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 229,
+      "cat": "namco",
+      "name": "namcoイオンモール各務原インター店",
+      "handle": "namco_kakami",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 230,
+      "cat": "namco",
+      "name": "namcoけやきウォーク前橋店",
+      "handle": "namco_maebashi",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 231,
+      "cat": "namco",
+      "name": "namcoサッポロファクトリー店",
+      "handle": "namco_sapporofa",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 232,
+      "cat": "namco",
+      "name": "namcoららぽーと福岡店公式アカウント",
+      "handle": "namco_lalafuku",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 233,
+      "cat": "namco",
+      "name": "namcoイオンモールつくば店",
+      "handle": "namco_tsukuba2",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 234,
+      "cat": "namco",
+      "name": "namcoビバシティ彦根店",
+      "handle": "n_hikone",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 235,
+      "cat": "namco",
+      "name": "namcoイオンモール鶴見緑地店",
+      "handle": "namco_tsurumi",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 236,
+      "cat": "namco",
+      "name": "namco札幌西町店",
+      "handle": "namco_wcsapporo",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 237,
+      "cat": "namco",
+      "name": "namcoゆめタウン夢彩都店",
+      "handle": "namco_nagasaki",
+      "status": "followed",
+      "date": "2026-12-15"
+    },
+    {
+      "n": 238,
+      "cat": "namco",
+      "name": "namco iiasつくば店",
+      "handle": "namco_tsukuba",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 239,
+      "cat": "namco",
+      "name": "namcoイオンモール ナゴヤドーム前店",
+      "handle": "namco_nagoyaDom",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 240,
+      "cat": "namco",
+      "name": "namcoラソラ札幌店",
+      "handle": "namco_rasora",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 241,
+      "cat": "namco",
+      "name": "namcoサンエー浦添西海岸パルコシティ店",
+      "handle": "namco_urasoe",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 242,
+      "cat": "namco",
+      "name": "namcoマークイズ福岡ももち店",
+      "handle": "namco_momochi",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 243,
+      "cat": "namco",
+      "name": "namcoイオンモール北戸田店",
+      "handle": "namco_kitatoda",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 244,
+      "cat": "namco",
+      "name": "namcoトキハわさだタウン店",
+      "handle": "namco_wasada",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 245,
+      "cat": "namco",
+      "name": "namcoフジグラン宇部店",
+      "handle": "namco_ube",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 246,
+      "cat": "namco",
+      "name": "namcoイオンモール熱田店",
+      "handle": "namco_atsuta",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 247,
+      "cat": "namco",
+      "name": "namcoイオンモール佐久平店",
+      "handle": "namco_saku",
+      "status": "followed",
+      "date": "2026-12-16"
+    },
+    {
+      "n": 248,
+      "cat": "namco",
+      "name": "namcoアリオ鳳店",
+      "handle": "namco_otori",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 249,
+      "cat": "namco",
+      "name": "namcoゆめタウン廿日市店",
+      "handle": "namco_hatsukaic",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 250,
+      "cat": "namco",
+      "name": "namco伊勢佐木町店 【公式】",
+      "handle": "namco_isezakich",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 251,
+      "cat": "namco",
+      "name": "namco横浜ビブレ店",
+      "handle": "namco_Yvivre",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 252,
+      "cat": "namco",
+      "name": "【公式】namcoららぽーと愛知東郷店",
+      "handle": "namco_togo",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 253,
+      "cat": "namco",
+      "name": "namcoトナリエ大和高田店",
+      "handle": "namco_ytakada",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 254,
+      "cat": "namco",
+      "name": "namcoイオンモール長久手店",
+      "handle": "namco_nagakute",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 255,
+      "cat": "namco",
+      "name": "namco広島アルパーク店",
+      "handle": "namco_alpark",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 256,
+      "cat": "namco",
+      "name": "namcoフジグラン三原店【公式】",
+      "handle": "namco_mihara",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 257,
+      "cat": "namco",
+      "name": "namcoららぽーと立川立飛2号店",
+      "handle": "namco_lalatachi",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 258,
+      "cat": "namco",
+      "name": "namcoエミテラス所沢店",
+      "handle": "namco_tokoroza",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 259,
+      "cat": "namco",
+      "name": "namco 則武新町店",
+      "handle": "namco_noritake",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 260,
+      "cat": "namco",
+      "name": "namco阪急塚口店",
+      "handle": "namco_tukaguchi",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 261,
+      "cat": "namco",
+      "name": "namcoイオン相模原店",
+      "handle": "namco_sagami",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 262,
+      "cat": "namco",
+      "name": "namcoフジグラン四万十店",
+      "handle": "namco_shimanto",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 263,
+      "cat": "namco",
+      "name": "namco姫路セントラルパークサイバーステーション店",
+      "handle": "namco_himejicp",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 264,
+      "cat": "namco",
+      "name": "namcoアミュプラザ長崎新館店",
+      "handle": "namco_amu_naga",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 265,
+      "cat": "namco",
+      "name": "namcoレイクタウン店",
+      "handle": "LaketownNamco",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 266,
+      "cat": "namco",
+      "name": "namcoアルピコプラザ松本店",
+      "handle": "namco_matsumoto",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 267,
+      "cat": "namco",
+      "name": "namco長岡店",
+      "handle": "namco_nagaoka",
+      "status": "followed",
+      "date": "2026-12-17"
+    },
+    {
+      "n": 268,
+      "cat": "モーリーファンタジー",
+      "name": "モーリーファンタジー【公式】",
+      "handle": "mollyfantasy_of",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 269,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座",
+      "handle": "Rakupa_JP",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 270,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール筑紫野店",
+      "handle": "ChikushinoR",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 271,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール松本店",
+      "handle": "46N3pW4khQ5e9o3",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 272,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール扶桑店",
+      "handle": "raku_fuso",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 273,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール大牟田店",
+      "handle": "rakuichi_oomuta",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 274,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール福岡伊都店",
+      "handle": "itoraku8058900",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 275,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座諫早店",
+      "handle": "isahayarakuichi",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 276,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール福津店",
+      "handle": "RAKU_fukutsu",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 277,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール福岡店",
+      "handle": "raku_fukuoka",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 278,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール大阪ドーム店",
+      "handle": "raku_osakadome",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 279,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール八幡東店",
+      "handle": "raku_yahata",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 280,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール新小松店",
+      "handle": "raku_newkomatsu",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 281,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール京都桂川店",
+      "handle": "raku_kazuragawa",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 282,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンタウン姶良店",
+      "handle": "raku_aira",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 283,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール土浦店",
+      "handle": "raku_tsuchiura",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 284,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール神戸北店",
+      "handle": "raku_kobekita",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 285,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座黒崎店",
+      "handle": "raKu_KurosaKi",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 286,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 させぼ五番街店",
+      "handle": "raku_sasebo5",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 287,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座くりえいと宗像店",
+      "handle": "Raku_Munakata",
+      "status": "followed",
+      "date": "2026-12-18"
+    },
+    {
+      "n": 288,
+      "cat": "楽市楽座",
+      "name": "楽市楽座 福重店",
+      "handle": "raku_fukushige",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 289,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール四條畷店",
+      "handle": "raku_shizyoun",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 290,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオンモール甲府店",
+      "handle": "raku_kofu",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 291,
+      "cat": "楽市楽座",
+      "name": "楽市楽座 210久留米店",
+      "handle": "raku_kurume",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 292,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座イオンモール今治店",
+      "handle": "imabari_R",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 293,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオン甘木店",
+      "handle": "raku_amagi",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 294,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 イオン錦店",
+      "handle": "raku_nishiki",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 295,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座 サンリブ宗像店",
+      "handle": "raku_sunlive",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 296,
+      "cat": "楽市楽座",
+      "name": "【公式】楽市楽座砂津店",
+      "handle": "RAKU_SUNATU",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 297,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームパニック大高",
+      "handle": "GPoodaka",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 298,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームパニックつくば",
+      "handle": "gp_tsukuba",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 299,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "ゲームパニック三郷",
+      "handle": "GP_MISATO",
+      "status": "followed",
+      "date": "2026-12-19"
+    },
+    {
+      "n": 300,
+      "cat": "ゲームセンター・店内コーナー",
+      "name": "めちゃトレめっちゃゲームパークMECHA久居店",
+      "handle": "MECHA_hisai",
+      "status": "followed",
+      "date": "2026-12-19"
+    }
+  ],
+  "followbackSkip": [
+    "nenene_i1",
+    "felixfbxn",
+    "gNkQgOxjUmXRtkJ",
+    "ren__muscle",
+    "ZentraAI0",
+    "ArdenAI07",
+    "lassetur_n",
+    "NovixAI0",
+    "BeliaFloy90845",
+    "Tomoki87ohisama",
+    "minid708",
+    "AltheaMela30632",
+    "wicnases",
+    "ElmaLyn26763",
+    "y_takenaka0525",
+    "false_notfound",
+    "soccer_stalaa",
+    "kabu_marukyu",
+    "SvU5VXOL7m3jtnh",
+    "haisinshadayon",
+    "pokepara_tohoku",
+    "TomikoMary62301",
+    "ZoraidaNat64564",
+    "Ryokan_Taipei",
+    "1000000000JPY",
+    "DolonusNFT",
+    "nihonpatriot",
+    "Sakura200300_",
+    "fxmasa_dashin",
+    "0x_nation",
+    "Gheefted_01",
+    "0xNickHL",
+    "jewel_soudan",
+    "BrianaHoffa",
+    "boolink",
+    "ShemikaCon33051",
+    "JBL0297",
+    "aqbdegozai",
+    "XCosmosOfficial",
+    "BKatharyn43227",
+    "margarete73774",
+    "MWynell35375",
+    "reoreo_Cafe",
+    "martian_gem",
+    "SmileForeverJa",
+    "0xPeggy_",
+    "ziadul",
+    "pakakkkkboy",
+    "MIYABInccj",
+    "TMdouga_",
+    "getderby",
+    "4aSEwnH7Ed44Xy3",
+    "akimigo1126",
+    "fukuharahiroaki",
+    "musashi1089",
+    "vivienne8316",
+    "Providenci70778",
+    "phe0or",
+    "i2WUktRud740557",
+    "lupin9221",
+    "Zale258",
+    "dezrz16114592",
+    "zig20040902",
+    "tsukasa5698",
+    "parallelworkmot",
+    "Singerly2020",
+    "gorikinarime",
+    "gannsun",
+    "dynam_00126",
+    "thachvosiuu",
+    "H_Inazuki",
+    "yr_fuku0",
+    "GRN_gurume0",
+    "fluxprofiler",
+    "ashfopx",
+    "rahulsldr",
+    "QuinnLuo_Unis",
+    "pbbuq78431187",
+    "Shinonome_MSR",
+    "face__1000",
+    "NorbertRicaud",
+    "Flowerpotpibe",
+    "DISK741229",
+    "i5slNA9sQW53051",
+    "Eren200300",
+    "ik_manab",
+    "Iba_Tiger777",
+    "OREO_smile_",
+    "Aris1565391"
+  ],
+  "followbackHistory": [
+    {
+      "date": "2026-12-09",
+      "slot": "22:15",
+      "handles": [
+        "quake_staff7",
+        "yuuna_cosgame",
+        "nakamotodaisuki",
+        "nec17092942",
+        "sakura_kurioshi",
+        "TomoCamp555",
+        "katchan_tred",
+        "NeroTsugaru",
+        "dandy_j_",
+        "dice_pokego",
+        "Lc2808_baseball",
+        "0324_yaleyale",
+        "dice_shirop",
+        "ezc7sppk4",
+        "gTPBzXtoAQ24155"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "06:15",
+      "handles": [
+        "beastman_jp",
+        "xsFG4cghdk62997",
+        "jyana01111452",
+        "Umapro_ryo",
+        "rpaka1125",
+        "kinukawa_2",
+        "gmaru7755",
+        "U5wGgfyJs31141",
+        "NIYAKKUMA5555",
+        "koko006343",
+        "ptx_003c_sp1"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "18:15",
+      "handles": [
+        "PMafia2025",
+        "d_wd33",
+        "HinoyaAkihabara",
+        "n1c3_2fly",
+        "konami2539",
+        "k_ak_a_sub"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "19:15",
+      "handles": [
+        "7nanairo_rose",
+        "k_ak_ak_akkk"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "09:15",
+      "handles": [
+        "Tsunoda_Entre",
+        "MASATO__515",
+        "Gauron500",
+        "sasapanda_2025",
+        "jinjinjin1103",
+        "buo11august",
+        "nagisakun10055"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "11:15",
+      "handles": [
+        "Rnyrg",
+        "HIROMI26v",
+        "sumikko2215",
+        "otapo_Marugame",
+        "o_oyamaprize",
+        "sayamirage"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "12:15",
+      "handles": [
+        "98pvb"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "14:20",
+      "handles": [
+        "1988hiroki0114",
+        "qrojd",
+        "medousa1969"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "15:20",
+      "handles": [
+        "hm34BL91OwbOlsC",
+        "BRANDNEWSHINc",
+        "ohnuki_hobby",
+        "genkai_zoo"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "16:20",
+      "handles": [
+        "6SILhWM0QT57416"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "17:20",
+      "handles": [
+        "tapiwokasuki"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "18:20",
+      "handles": [
+        "red_kiritan"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "19:20",
+      "handles": [
+        "a1FJf9IvmO84778",
+        "Gstage_Iizuka",
+        "GiGO_takenotuka"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "21:20",
+      "handles": [
+        "cjixkv"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "22:20",
+      "handles": [
+        "aeumjg",
+        "ijpw39391"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "15:20",
+      "handles": [
+        "garigarichefcat",
+        "taikichi7777",
+        "kktabo",
+        "iuta22",
+        "Yummyrecipes153",
+        "matsusen4132",
+        "ramin107070"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "16:20",
+      "handles": [
+        "musuuneko"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "17:20",
+      "handles": [
+        "HippoCo_Guitars",
+        "sjmgadm",
+        "tkimura89186174"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "19:20",
+      "handles": [
+        "Mello2ndStudio",
+        "Itte_Kaeri"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "21:20",
+      "handles": [
+        "k_e_sharp2"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "09:20",
+      "handles": [
+        "sa10booh",
+        "kojika0429",
+        "rxs_2",
+        "X9HgoGIm7ebIyTG",
+        "PChan_2026",
+        "littlebardchan",
+        "ria_love_log"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "11:20",
+      "handles": [
+        "gaudivita"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "12:20",
+      "handles": [
+        "shiori_hibi_",
+        "htest001"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "13:20",
+      "handles": [
+        "acaciadot77",
+        "fiwwVFqzyOSyo6n"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "14:20",
+      "handles": [
+        "pReBEtBIlr33032"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "15:20",
+      "handles": [
+        "BEEPRS_G"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "17:20",
+      "handles": [
+        "Tj_re_bell"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "18:20",
+      "handles": [
+        "bonten3150",
+        "kuwachallekz",
+        "3lpl5WFSlrY0Z9T"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "19:20",
+      "handles": [
+        "onmononxy",
+        "isRQN"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "22:20",
+      "handles": [
+        "YOU_THE_PARTY",
+        "momoncha__n",
+        "chi1173611"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "06:20",
+      "handles": [
+        "rm9um",
+        "ikasama_hobby",
+        "torororone"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "09:20",
+      "handles": [
+        "zjianyuan510",
+        "pjtu57"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "10:20",
+      "handles": [
+        "jawaniigata",
+        "uosan_fishing"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "11:20",
+      "handles": [
+        "CafeaulaitLabo"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "14:20",
+      "handles": [
+        "oyabakahoikusi"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "17:20",
+      "handles": [
+        "RqUKsloKAcik4Bu",
+        "Roi_1027",
+        "simplestjp",
+        "gcmn3"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "18:20",
+      "handles": [
+        "Noah86817075",
+        "suneraku_0210"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "19:20",
+      "handles": [
+        "zannenknegative"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "20:20",
+      "handles": [
+        "kymoonji",
+        "333too3",
+        "QpitUsa55547",
+        "Phenick_origin"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "21:20",
+      "handles": [
+        "saka3y8f"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "22:20",
+      "handles": [
+        "mpp324"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "06:20",
+      "handles": [
+        "sendai_ramenman",
+        "Ricky62057321",
+        "d4dp7vVMiBU2ytS",
+        "yurisanvenus"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "09:20",
+      "handles": [
+        "masabatu",
+        "sakanchu_ch"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "10:20",
+      "handles": [
+        "avancierl"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "12:20",
+      "handles": [
+        "yajyuuy"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "19:20",
+      "handles": [
+        "odake555"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "20:20",
+      "handles": [
+        "SchiehallionG",
+        "noraneko_pj",
+        "ichibanKUJIshop",
+        "you_chan0120"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "22:20",
+      "handles": [
+        "makokutuna"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "06:20",
+      "handles": [
+        "dragonngt",
+        "back_ground_man"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "08:20",
+      "handles": [
+        "M0M0O14",
+        "KMP5707"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "13:20",
+      "handles": [
+        "J_Jyolly"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "15:20",
+      "handles": [
+        "Takkyu_Restran"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "17:20",
+      "handles": [
+        "shiropo65433180"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "06:20",
+      "handles": [
+        "6968baka",
+        "kawaii_reachan"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "07:20",
+      "handles": [
+        "nagi_amamiya04"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "09:20",
+      "handles": [
+        "serayozora"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "12:20",
+      "handles": [
+        "Taro10926040"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "16:20",
+      "handles": [
+        "Locus_Forestier"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "17:20",
+      "handles": [
+        "uchineko_onimai"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "20:20",
+      "handles": [
+        "vp4m6a",
+        "teishiro_alpaca"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "22:20",
+      "handles": [
+        "ayappe0605",
+        "ad5yix",
+        "AiYurumohusedo3"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "06:20",
+      "handles": [
+        "Nattchan723",
+        "mikifrc"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "07:20",
+      "handles": [
+        "zudon500",
+        "medimochi"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "12:20",
+      "handles": [
+        "ozutti_2",
+        "muji1105"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "15:20",
+      "handles": [
+        "dollnesia",
+        "shinoofficial5"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "16:20",
+      "handles": [
+        "tencho_nakayama"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "17:20",
+      "handles": [
+        "kayavzs"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "18:20",
+      "handles": [
+        "ns1980917"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "19:20",
+      "handles": [
+        "acsach_skoike"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "20:20",
+      "handles": [
+        "yosuke__torii",
+        "nanos_vasi",
+        "hinohisato"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "21:20",
+      "handles": [
+        "ryuichi19730707"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "06:20",
+      "handles": [
+        "jirorian75123",
+        "take1979t",
+        "doumousibainu"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "12:20",
+      "handles": [
+        "PD6JR4zEZV79083",
+        "haku_sumi",
+        "AIjcex_Art"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "14:20",
+      "handles": [
+        "OgameCEO",
+        "CHACKma_",
+        "bunny_danchou"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "18:20",
+      "handles": [
+        "ORI2024202463"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "19:20",
+      "handles": [
+        "tamagawa24kawa"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "20:20",
+      "handles": [
+        "GeorgeTeruya"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "22:20",
+      "handles": [
+        "DailyArtWithM"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "06:20",
+      "handles": [
+        "kyoto_ramen123",
+        "YRAJKNibG92696"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "11:20",
+      "handles": [
+        "soyosoyomogmog"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "12:20",
+      "handles": [
+        "shokunohakken"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "14:20",
+      "handles": [
+        "S13_SpeedStars"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "21:20",
+      "handles": [
+        "okako09181"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "22:20",
+      "handles": [
+        "yasutama118"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "06:20",
+      "handles": [
+        "budousagiu",
+        "hayapi_1208",
+        "sekimoti",
+        "REBOOT72318730",
+        "ai_com_diary"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "12:20",
+      "handles": [
+        "luoyike2003"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "14:20",
+      "handles": [
+        "toreyoreking"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "17:20",
+      "handles": [
+        "makoshoji"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "21:20",
+      "handles": [
+        "sun_flowers25"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "14:20",
+      "handles": [
+        "in_field_ec"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "16:20",
+      "handles": [
+        "PlanetNatureOnX"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "09:20",
+      "handles": [
+        "68sJo"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "10:20",
+      "handles": [
+        "otaku_training"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "20:20",
+      "handles": [
+        "toodocoo02"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "06:20",
+      "handles": [
+        "Bizmanga_",
+        "niwasedashika"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "08:20",
+      "handles": [
+        "ShintaronH"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "16:20",
+      "handles": [
+        "amagaseyu_ri07"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "18:20",
+      "handles": [
+        "jiroo_ch"
+      ]
+    }
+  ],
+  "likerFollowHistory": [
+    {
+      "date": "2026-12-24",
+      "slot": "18:20",
+      "post": "2135857983389331701",
+      "handles": [
+        "2vmAFMCnVU51958",
+        "Rhap_amakusa3",
+        "mao_madobe"
+      ]
+    }
+  ]
 }
