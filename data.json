@@ -9310,7 +9310,24 @@
           "f": 1169
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "foryou": 60,
+      "following": 20,
+      "search": 0,
+      "followers": 1171,
+      "followingCount": 1156,
+      "likesReceived": 0,
+      "runs": [
+        {
+          "t": "07:07",
+          "fy": 60,
+          "fl": 20,
+          "f": 1171
+        }
+      ]
     }
   ],
-  "updated": "2026-12-24 21:07"
+  "updated": "2026-12-25 07:07"
 }
