@@ -2999,7 +2999,8 @@
     "Aris1565391",
     "dynam_00340",
     "JapanRacingAho",
-    "koreabuldak"
+    "koreabuldak",
+    "market_girls_jp"
   ],
   "followbackHistory": [
     {
@@ -3837,6 +3838,13 @@
       "handles": [
         "sunrise_care_s"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "12:20",
+      "handles": [
+        "kaede608103"
+      ]
     }
   ],
   "likerFollowHistory": [
@@ -3848,6 +3856,14 @@
         "2vmAFMCnVU51958",
         "Rhap_amakusa3",
         "mao_madobe"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "12:20",
+      "post": "2136295883675480241",
+      "handles": [
+        "yosojinji"
       ]
     }
   ]
