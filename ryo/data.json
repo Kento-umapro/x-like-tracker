@@ -9138,10 +9138,10 @@
     },
     {
       "date": "2026-12-25",
-      "foryou": 480,
-      "following": 160,
+      "foryou": 540,
+      "following": 180,
       "search": 0,
-      "followers": 1011,
+      "followers": 1012,
       "followingCount": null,
       "runs": [
         {
@@ -9191,9 +9191,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1011
+        },
+        {
+          "t": "15:20",
+          "fy": 60,
+          "fl": 20,
+          "f": 1012
         }
       ]
     }
   ],
-  "updated": "2026-12-25 14:28"
+  "updated": "2026-12-25 15:31"
 }
