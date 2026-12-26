@@ -1,7 +1,7 @@
 {
   "note": "フォロワーが10の倍数（nextAt）に届くたびに、上から10件フォローする。status: pending / followed（押した・もともとフォロー済み）/ skip（存在しない・凍結・鍵など）",
   "perStep": 10,
-  "nextAt": 220,
+  "nextAt": 230,
   "history": [
     {
       "date": "2026-12-02",
@@ -305,6 +305,23 @@
         "r1_yachiyo",
         "r1nagano",
         "r1_amagasaki"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "17:00",
+      "followers": 220,
+      "followed": [
+        "r1_takarazuka",
+        "r1_ashikaga",
+        "namco_umeda",
+        "namco_pombashi",
+        "namco_hakata",
+        "namco_ike296",
+        "namco_naha",
+        "namco_odaka",
+        "namco_hikarino",
+        "namco_matsudo"
       ]
     }
   ],
@@ -1997,77 +2014,87 @@
       "cat": "ラウンドワン",
       "name": "ラウンドワン宝塚店",
       "handle": "r1_takarazuka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 217,
       "cat": "ラウンドワン",
       "name": "ラウンドワン足利店",
       "handle": "r1_ashikaga",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 218,
       "cat": "ラウンドワン",
       "name": "ラウンドワン_柏店",
       "handle": "r1_kashiwa",
-      "status": "pending"
+      "status": "skip"
     },
     {
       "n": 219,
       "cat": "namco",
       "name": "namco梅田店",
       "handle": "namco_umeda",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 220,
       "cat": "namco",
       "name": "namco大阪日本橋店",
       "handle": "namco_pombashi",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 221,
       "cat": "namco",
       "name": "namco博多ﾊﾞｽﾀｰﾐﾅﾙ店",
       "handle": "namco_hakata",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 222,
       "cat": "namco",
       "name": "namco池袋店",
       "handle": "namco_ike296",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 223,
       "cat": "namco",
       "name": "namco那覇メインプレイス店",
       "handle": "namco_naha",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 224,
       "cat": "namco",
       "name": "namcoイオンモール大高店【公式】",
       "handle": "namco_odaka",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 225,
       "cat": "namco",
       "name": "namcoゆめタウン光の森店",
       "handle": "namco_hikarino",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 226,
       "cat": "namco",
       "name": "namco松戸店",
       "handle": "namco_matsudo",
-      "status": "pending"
+      "status": "followed",
+      "date": "2026-12-26"
     },
     {
       "n": 227,
@@ -3216,6 +3243,13 @@
       "handles": [
         "dokuhunt",
         "ichiro_Advisor"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "17:00",
+      "handles": [
+        "LibertyVi133936"
       ]
     }
   ]
