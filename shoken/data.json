@@ -9165,11 +9165,11 @@
     },
     {
       "date": "2026-12-27",
-      "foryou": 50,
+      "foryou": 100,
       "following": 0,
-      "search": 30,
-      "followers": 603,
-      "followingCount": 606,
+      "search": 60,
+      "followers": 604,
+      "followingCount": 607,
       "runs": [
         {
           "t": "07:52",
@@ -9178,9 +9178,17 @@
           "s": 30,
           "q": "建設業・AI",
           "f": 603
+        },
+        {
+          "t": "08:52",
+          "fy": 50,
+          "fl": 0,
+          "s": 30,
+          "q": "建設業・AI",
+          "f": 604
         }
       ]
     }
   ],
-  "updated": "2026-12-27 07:52"
+  "updated": "2026-12-27 08:52"
 }
