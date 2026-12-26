@@ -9402,11 +9402,11 @@
     },
     {
       "date": "2026-12-26",
-      "foryou": 420,
-      "following": 140,
+      "foryou": 480,
+      "following": 160,
       "search": 0,
       "followers": 1184,
-      "followingCount": 1163,
+      "followingCount": 1164,
       "likesReceived": 0,
       "runs": [
         {
@@ -9450,9 +9450,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1184
+        },
+        {
+          "t": "14:07",
+          "fy": 60,
+          "fl": 20,
+          "f": 1184
         }
       ]
     }
   ],
-  "updated": "2026-12-26 13:07"
+  "updated": "2026-12-26 14:07"
 }
