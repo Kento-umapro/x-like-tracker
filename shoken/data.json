@@ -9027,11 +9027,11 @@
     },
     {
       "date": "2026-12-26",
-      "foryou": 349,
+      "foryou": 399,
       "following": 0,
-      "search": 209,
-      "followers": 596,
-      "followingCount": 602,
+      "search": 239,
+      "followers": 598,
+      "followingCount": 603,
       "runs": [
         {
           "t": "07:52",
@@ -9088,9 +9088,17 @@
           "s": 30,
           "q": "図面・CAD",
           "f": 596
+        },
+        {
+          "t": "15:52",
+          "fy": 50,
+          "fl": 0,
+          "s": 30,
+          "q": "図面・CAD",
+          "f": 598
         }
       ]
     }
   ],
-  "updated": "2026-12-26 14:52"
+  "updated": "2026-12-26 15:52"
 }
