@@ -9362,10 +9362,10 @@
     },
     {
       "date": "2026-12-27",
-      "foryou": 420,
-      "following": 140,
+      "foryou": 480,
+      "following": 160,
       "search": 0,
-      "followers": 1052,
+      "followers": 1054,
       "followingCount": null,
       "runs": [
         {
@@ -9409,9 +9409,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1052
+        },
+        {
+          "t": "14:21",
+          "fy": 60,
+          "fl": 20,
+          "f": 1054
         }
       ]
     }
   ],
-  "updated": "2026-12-27 13:31"
+  "updated": "2026-12-27 14:32"
 }
