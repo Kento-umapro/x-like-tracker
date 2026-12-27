@@ -2712,11 +2712,11 @@
     },
     {
       "date": "2026-12-27",
-      "foryou": 1120,
-      "following": 210,
+      "foryou": 1200,
+      "following": 230,
       "search": 0,
-      "followers": 379,
-      "followingCount": 625,
+      "followers": 380,
+      "followingCount": 626,
       "runs": [
         {
           "t": "06:20",
@@ -2801,9 +2801,15 @@
           "fy": 80,
           "fl": 20,
           "f": 379
+        },
+        {
+          "t": "20:20",
+          "fy": 80,
+          "fl": 20,
+          "f": 380
         }
       ]
     }
   ],
-  "updated": "2026-12-27 19:33"
+  "updated": "2026-12-27 20:33"
 }
