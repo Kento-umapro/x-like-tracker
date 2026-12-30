@@ -9848,10 +9848,10 @@
     },
     {
       "date": "2026-12-30",
-      "foryou": 540,
-      "following": 180,
+      "foryou": 600,
+      "following": 200,
       "search": 0,
-      "followers": 1192,
+      "followers": 1193,
       "followingCount": 1175,
       "likesReceived": 0,
       "runs": [
@@ -9908,9 +9908,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1192
+        },
+        {
+          "t": "17:07",
+          "fy": 60,
+          "fl": 20,
+          "f": 1193
         }
       ]
     }
   ],
-  "updated": "2026-12-30 16:07"
+  "updated": "2026-12-30 17:07"
 }
