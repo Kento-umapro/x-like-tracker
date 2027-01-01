@@ -9922,10 +9922,10 @@
     },
     {
       "date": "2027-01-01",
-      "foryou": 120,
-      "following": 40,
+      "foryou": 180,
+      "following": 60,
       "search": 0,
-      "followers": 1117,
+      "followers": 1116,
       "followingCount": null,
       "runs": [
         {
@@ -9939,9 +9939,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1117
+        },
+        {
+          "t": "09:21",
+          "fy": 60,
+          "fl": 20,
+          "f": 1116
         }
       ]
     }
   ],
-  "updated": "2027-01-01 08:33"
+  "updated": "2027-01-01 09:31"
 }
