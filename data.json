@@ -10080,11 +10080,11 @@
     },
     {
       "date": "2027-01-01",
-      "foryou": 360,
-      "following": 120,
+      "foryou": 420,
+      "following": 140,
       "search": 0,
-      "followers": 1194,
-      "followingCount": 1179,
+      "followers": 1192,
+      "followingCount": 1178,
       "likesReceived": 0,
       "runs": [
         {
@@ -10122,9 +10122,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1194
+        },
+        {
+          "t": "14:08",
+          "fy": 60,
+          "fl": 20,
+          "f": 1192
         }
       ]
     }
   ],
-  "updated": "2027-01-01 13:08"
+  "updated": "2027-01-01 14:08"
 }
