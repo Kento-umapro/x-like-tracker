@@ -3126,10 +3126,10 @@
     },
     {
       "date": "2027-01-01",
-      "foryou": 250,
-      "following": 69,
+      "foryou": 300,
+      "following": 86,
       "search": 0,
-      "followers": 260,
+      "followers": 259,
       "followingCount": 508,
       "runs": [
         {
@@ -3161,9 +3161,15 @@
           "fy": 50,
           "fl": 13,
           "f": 260
+        },
+        {
+          "t": "13:00",
+          "fy": 50,
+          "fl": 17,
+          "f": 259
         }
       ]
     }
   ],
-  "updated": "2027-01-01 12:09"
+  "updated": "2027-01-01 13:09"
 }
