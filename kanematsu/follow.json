@@ -3554,6 +3554,14 @@
       "handles": [
         "a_t__3_jp"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "18:00",
+      "handles": [
+        "Itte_Kaeri",
+        "ym_msc_inc"
+      ]
     }
   ]
 }
