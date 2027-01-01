@@ -10184,7 +10184,24 @@
           "f": 1196
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "foryou": 60,
+      "following": 20,
+      "search": 0,
+      "followers": 1196,
+      "followingCount": 1180,
+      "likesReceived": 0,
+      "runs": [
+        {
+          "t": "07:08",
+          "fy": 60,
+          "fl": 20,
+          "f": 1196
+        }
+      ]
     }
   ],
-  "updated": "2027-01-01 23:08"
+  "updated": "2027-01-02 07:08"
 }
