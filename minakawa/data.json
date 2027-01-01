@@ -3313,11 +3313,11 @@
     },
     {
       "date": "2027-01-02",
-      "foryou": 160,
-      "following": 40,
+      "foryou": 240,
+      "following": 60,
       "search": 0,
-      "followers": 519,
-      "followingCount": 756,
+      "followers": 521,
+      "followingCount": 759,
       "runs": [
         {
           "t": "06:20",
@@ -3330,9 +3330,15 @@
           "fy": 80,
           "fl": 20,
           "f": 519
+        },
+        {
+          "t": "08:20",
+          "fy": 80,
+          "fl": 20,
+          "f": 521
         }
       ]
     }
   ],
-  "updated": "2027-01-02 07:35"
+  "updated": "2027-01-02 08:35"
 }
