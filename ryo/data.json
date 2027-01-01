@@ -9922,8 +9922,8 @@
     },
     {
       "date": "2027-01-01",
-      "foryou": 180,
-      "following": 60,
+      "foryou": 240,
+      "following": 80,
       "search": 0,
       "followers": 1116,
       "followingCount": null,
@@ -9945,9 +9945,15 @@
           "fy": 60,
           "fl": 20,
           "f": 1116
+        },
+        {
+          "t": "10:21",
+          "fy": 60,
+          "fl": 20,
+          "f": 1116
         }
       ]
     }
   ],
-  "updated": "2027-01-01 09:31"
+  "updated": "2027-01-01 10:33"
 }
