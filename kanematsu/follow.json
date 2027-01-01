@@ -3562,6 +3562,13 @@
         "Itte_Kaeri",
         "ym_msc_inc"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "19:00",
+      "handles": [
+        "Senapapa0146"
+      ]
     }
   ]
 }
