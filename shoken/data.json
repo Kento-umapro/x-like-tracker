@@ -9895,11 +9895,11 @@
     },
     {
       "date": "2027-01-01",
-      "foryou": 600,
+      "foryou": 650,
       "following": 0,
-      "search": 357,
-      "followers": 625,
-      "followingCount": 659,
+      "search": 385,
+      "followers": 628,
+      "followingCount": 661,
       "runs": [
         {
           "t": "07:52",
@@ -9996,9 +9996,17 @@
           "s": 30,
           "q": "図面・CAD",
           "f": 625
+        },
+        {
+          "t": "19:53",
+          "fy": 50,
+          "fl": 0,
+          "s": 28,
+          "q": "図面・CAD",
+          "f": 628
         }
       ]
     }
   ],
-  "updated": "2027-01-01 18:51"
+  "updated": "2027-01-01 19:53"
 }
