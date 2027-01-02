@@ -10041,11 +10041,11 @@
     },
     {
       "date": "2027-01-02",
-      "foryou": 100,
+      "foryou": 150,
       "following": 0,
-      "search": 60,
-      "followers": 633,
-      "followingCount": 666,
+      "search": 90,
+      "followers": 634,
+      "followingCount": 668,
       "runs": [
         {
           "t": "07:54",
@@ -10062,9 +10062,17 @@
           "s": 30,
           "q": "建設業・AI",
           "f": 633
+        },
+        {
+          "t": "09:52",
+          "fy": 50,
+          "fl": 0,
+          "s": 30,
+          "q": "建設業・AI",
+          "f": 634
         }
       ]
     }
   ],
-  "updated": "2027-01-02 08:50"
+  "updated": "2027-01-02 09:52"
 }
